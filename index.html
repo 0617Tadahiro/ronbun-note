@@ -208,7 +208,7 @@
   .info dl{margin:0 0 12px;font-size:14px;line-height:1.7;color:#333}.info dt{color:#777;font-size:12.5px;font-weight:700;margin-top:8px}.info dd{margin:0}
   .btn:focus-visible,.langsw button:focus-visible,a:focus-visible{outline:2px solid #2d5a9a;outline-offset:2px}
 
-  .cattabs button{font-size:13px;padding:6px 13px}
+  .htop{padding-bottom:12px}
   .wk{font-size:13px;font-weight:700;color:#666;margin:22px 0 0;padding-bottom:6px;border-bottom:1px solid var(--line)}
   .item{width:100%;text-align:left}
   .item .lead{font-size:14px;line-height:1.7;color:#666;margin:0 0 8px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
@@ -234,7 +234,6 @@
 <body>
 <header>
   <div class="htop"><div class="brand">論文ノート</div><div class="up" id="updated"></div></div>
-  <div class="cattabs" id="cattabs"></div>
 </header>
 <div class="list" id="list"></div>
 <div class="detail" id="detail">
@@ -247,8 +246,8 @@
 <div class="toast" id="toast"></div>
 <script>
 /* 一覧は articles.json（全記事の見出しだけ）、本文は articles/<id>.json。過去の記事は消さない。 */
-const ALL="すべて", BASE="./";
-let LIST=[], BOOKS=[], mode="feed", cat=ALL, cur=null, listY=0, lastY=0;
+const BASE="./";
+let LIST=[], BOOKS=[], mode="feed", cur=null, listY=0, lastY=0;
 const MEM={};
 const lsGet=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}};
 const lsSet=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
@@ -363,15 +362,9 @@ async function load(show){
     render(); if(show)toast("最新に更新しました");
   }catch(e){ if(LIST.length)toast("更新できませんでした"); else $("list").innerHTML='<div class="empty">記事を読み込めませんでした。<br>通信環境を確認して「更新」を押してください。</div>'; }
 }
-function tabs(){
-  const el=$("cattabs"); el.style.display=mode==="feed"?"flex":"none"; if(mode!=="feed")return;
-  const c=[ALL,...new Set(LIST.flatMap(a=>a.fields||[]))]; if(!c.includes(cat))cat=ALL;
-  el.innerHTML=c.map(x=>`<button class="${x===cat?"on":""}" data-c="${esc(x)}">${esc(x)}</button>`).join("");
-}
 function row(a){
   const s=saved.includes(a.id), r=read.includes(a.id);
   return `<div class="item ${r?"read":""}" data-id="${esc(a.id)}" role="button" tabindex="0"><div class="txt">
-    <div class="chips">${(a.fields||[]).map(f=>`<span class="bookchip">${esc(f)}</span>`).join("")}</div>
     <h3 class="ttl">${esc(a.headline)}</h3><p class="lead">${esc(a.summary)}</p>
     <div class="sub"><span class="rg">${esc(a.kind)}</span><span>${esc(a.journal)}　${esc(a.year)}</span>${r?"<span>読んだ</span>":""}<button class="save-mini ${s?"on":""}" data-save="${esc(a.id)}">${s?"保存済み":"保存"}</button></div></div></div>`;
 }
@@ -382,11 +375,11 @@ function bookRow(b){
     ${b.card?`<a class="cardbtn" href="https://0617tadahiro.github.io/reading-cards/?id=${encodeURIComponent(b.card)}" target="_blank" rel="noopener">読書カードを開く</a>`:""}</div>`;
 }
 function render(){
-  tabs(); const el=$("list");
+  const el=$("list");
   document.querySelectorAll("#bnav [data-m]").forEach(b=>b.classList.toggle("on",b.dataset.m===mode));
   if(mode==="books"){ el.innerHTML=BOOKS.length?BOOKS.map(bookRow).join(""):'<div class="empty">本はまだありません。</div>'; return; }
   if(mode==="saved"){ const s=saved.map(id=>LIST.find(a=>a.id===id)).filter(Boolean); el.innerHTML=s.length?s.map(row).join(""):'<div class="empty">まだ保存した記事はありません。<br>記事の「保存」で後から読めます。</div>'; return; }
-  let w="",h=""; LIST.filter(a=>cat===ALL||(a.fields||[]).includes(cat)).forEach(a=>{ if(a.week!==w){w=a.week;h+=`<div class="wk">${day(w)}の週</div>`} h+=row(a); });
+  let w="",h=""; LIST.forEach(a=>{ if(a.week!==w){w=a.week;h+=`<div class="wk">${day(w)}の週</div>`} h+=row(a); });
   el.innerHTML=h||'<div class="empty">記事を準備中です。</div>';
 }
 /* 論文の数字から自作したグラフ。chart.after で始まる段落の後ろに入れる */
@@ -400,7 +393,6 @@ async function openArticle(id,push){
   cur=id; const p=a.paper;
   const news=(a.news||[]).map(n=>`<div class="ritem"><span class="rsec">${esc(n.app)}　${day(n.date)}号</span><p><b>${esc(n.headline)}</b></p><p class="tie">${esc(n.why)}</p><p class="lk">${ext(n.app_url,n.app+"を開く")}${ext(n.source_url,"元の出典："+n.source_name)}</p></div>`).join("");
   $("detailBody").innerHTML=`<div class="dcontent">
-    <div class="fields">${(a.fields||[]).map(f=>`<span class="bookchip">${esc(f)}</span>`).join("")}</div>
     <h1 class="dtitle">${esc(a.headline)}</h1><div class="otitle">原題：${esc(p.title)}</div>
     <div class="dmeta">${esc(a.kind)}　${esc(a.journal)}　${esc(a.year)}</div>
     <div class="body">${md(a.body,a)}</div>
@@ -425,7 +417,6 @@ $("backBtn").onclick=()=>{ if(history.state&&history.state.id)history.back(); el
 window.addEventListener("popstate",e=>{ const id=e.state&&e.state.id; if(id)openArticle(id,false); else if(cur)closeArticle(); });
 $("list").onclick=e=>{ const s=e.target.closest("[data-save]"); if(s){flip("s",s.dataset.save);return} const o=e.target.closest("[data-open]")||e.target.closest("[data-id]"); if(o)openArticle(o.dataset.open||o.dataset.id); };
 $("list").onkeydown=e=>{ if(e.key==="Enter"&&e.target.matches("[data-id]"))openArticle(e.target.dataset.id); };
-$("cattabs").onclick=e=>{ const b=e.target.closest("[data-c]"); if(b){cat=b.dataset.c;render();window.scrollTo(0,0)} };
 $("bnav").onclick=e=>{ const b=e.target.closest("[data-m]"); if(b){mode=b.dataset.m;render();window.scrollTo(0,0)} };
 $("reload").onclick=()=>load(true);
 window.addEventListener("scroll",()=>{ if(cur)return; const y=window.scrollY; if(y>lastY+8&&y>120)$("bnav").classList.add("hide"); else if(y<lastY-8)$("bnav").classList.remove("hide"); lastY=y; },{passive:true});
