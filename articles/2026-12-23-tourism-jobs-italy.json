@@ -1,0 +1,115 @@
+{
+ "id": "2026-12-23-tourism-jobs-italy",
+ "week": "2026-12-20",
+ "headline": "観光が伸びても地域の雇用に明確な増加なし、例外は高失業の地域",
+ "summary": "イタリアの611地域を12年間で比べた研究。観光業の雇用は増えても地域全体では変化が見えず、失業率の高かった地域だけで全体の雇用も増えた。",
+ "fields": [
+  "観光と地域"
+ ],
+ "kind": "新しい論文",
+ "journal": "IZA Discussion Paper",
+ "year": "2025年",
+ "doi": "10.2139/ssrn.5282299",
+ "body": "## 結論\n\nイタリア全土を611の地域に分けて12年間の変化を比べると、観光の魅力が高まった地域では宿泊と観光業の雇用が増えた。しかし、地域全体の雇用には、はっきりした増加が見られなかった。例外は、もともと失業率が高かった地域だ。\n\n## 論文の背景\n\n著者は、イタリア銀行（中央銀行）、英エセックス大学、キングス・カレッジ・ロンドンの研究者4人。労働経済学の研究所IZAから、2025年5月に討議用の論文として公開された。学術誌に載る前の段階の原稿で、査読を経た版が出たかどうかは確かめられなかった。観光で地域を元気にするという話は多いが、国全体で効果を測った研究は少ない。公的な調査をもとにした大きなデータを使っているので、新しい論文の1本として選んだ。\n\nイタリアは観光の大国で、新型コロナの前には、観光が国内総生産の6%以上を直接生み、約350万人分の仕事を支えていた。外国からの旅行者も、2000年代の半ばから5割近く増えている。\n\n## 問いとデータ\n\n問いは「観光客が増えると、地域の雇用と賃金はどう変わるのか」。2007年と2019年の間の変化を調べた。外国人旅行者の支出と宿泊は、イタリア銀行が国境で行っている調査から取った。雇用は農業を除く民間企業の全数の記録、賃金は社会保険の約100万人分の記録を使う。この期間、平均的な地域の雇用は約5%減っていた。\n\n**用語**：〈地域労働市場〉住む場所と働く場所がだいたい同じ範囲に収まるように区切った地域。市町村よりも、仕事への影響を見るのに向いている。\n\n## 分析の方法\n\n観光客と雇用が同時に増えていても、観光が雇用を増やしたとは限らない。景気の良い地域に、店やホテルが増え、観光客も集まっただけかもしれないからだ。\n\nそこで著者は、国の統計機関が市町村を海、山、湖、芸術の街、温泉など14種類に分けた分類を使った。たとえば海の町への外国人の支出が全国で伸びれば、海の町が多い地域ほど魅力が高まったとみなす。その地域自身の支出は、全国の伸びから除いて計算する。海や歴史のある街並みは昔から決まっているので、最近の地域の事情に左右されにくい。\n\n**用語**：〈シフトシェア法〉全国で起きた変化に、地域がもともと持っている構成の割合を掛けて、その地域が外から受けた影響の大きさを見積もる方法。\n\n**用語**：〈標準偏差〉地域ごとのばらつきの大きさを表す数。この記事で「魅力が一段上がる」と書くのは、魅力の伸びが標準偏差1つ分大きいことを指し、平均的な伸びの約半分にあたる。\n\n## 明らかになったこと\n\n外国人の支出が最も伸びた主な行き先は海の町で、山や文化の街も増えた。反対に、丘陵地や温泉地では減っていた。この違いが、地域ごとの魅力の差になる。\n\nまず、すべての地域で見る。魅力が一段上がると、宿泊数は17%、旅行者の支出は10%、観光業の雇用は1%多く伸びた。ただし支出と雇用の結果は、宿泊数に比べると確かさが弱い。そして地域全体の雇用には、はっきりした変化がなかった。著者は、観光業に人が移ってほかの業種の雇用が減った可能性などを挙げている。\n\n結果が違ったのは、2007年の失業率が上位2割に入る地域だ。魅力が一段上がると、観光業の雇用は2.7%、地域全体の雇用も約2%多く伸びた。食品、小売、文化など観光と関わりのある産業は2.2%、主に地元の客を相手にする産業は2.1%の増加で、波及も確かめられた。働きたい人が余っているため、ほかの業種と人を取り合わずに済んだのではないか、と著者は見る。\n\n論文が例として図に示した、失業率が高く雇用も観光も伸びた地域は、すべて南イタリアにある。海の保養地もあれば、歴史的な街並みや遺跡で知られる所もある。\n\n賃金の伸びには、失業率の高い地域でも、はっきりした変化がなかった。増えたのが、技能をあまり必要としない賃金の低い仕事だったからかもしれないという。ただ、このデータでは地域の平均賃金しか分からず、確かめられていない。\n\n効果が出るまでの時間も長い。失業率の高い地域でも、比べる期間を8年までにすると雇用の増加ははっきりせず、9年以上で初めて見えた。\n\n## 結果の確かさ\n\n著者は、魅力が高まった地域で、2007年より前から雇用が伸びていたわけではないことを確かめている。それでも、くじで決めた実験ではない。魅力の測り方は外国人客が基準で、国内の旅行者は直接には入っていない。民泊の影響は、データのあるトスカーナとベネトの2州で調べただけで、観光の伸びを説明する証拠は見つからなかった。計算には、その地域の人口、宿泊施設のベッド数、都市部の割合なども入れて、条件の違いをならしている。家賃や混雑など、住民の暮らしへの影響は測っていない。\n\nほかの国の結果は分かれている。論文の紹介によれば、スペインの研究では、同じように観光業の雇用だけが増え、全体は変わらなかった。一方、メキシコの海沿いを調べた研究では、地域の経済が大きく潤い、平均賃金も上がっていた。2019年の欧州文化首都に選ばれた南イタリアのマテーラでも、別の研究が、旅行者、雇用、所得、住宅価格の大きな上昇を報告している。1つの街の成功と、国全体の平均は分けて考える必要がある。\n\n研究費は英国のリーバーヒューム財団が出し、著者のうち2人はイタリア銀行に勤めている。\n\n## 実務への示唆\n\n論文が示すのは、観光客を増やす効果が、その地域に働き手の余裕があるかどうかで変わるということだ。著者は、観光が地域を豊かにするという意見にも、生産性の低い仕事に人が移るだけだという意見にも、合う結果と合わない結果があると述べている。観光業の雇用が増えたことだけを見て、地域全体の仕事が増えたとは言えない。\n\n**補足**：〈Claudeの考え（論文には書かれていない）〉ホテルの開業で雇用が何人生まれるという発表を見たら、その地域の失業率と人手不足の状況を並べて見ると、意味が変わってくる。人手が足りない地域では、新しい仕事が増えるより、近くの宿や店との人の取り合いになりやすいと考えられる。日本の観光地には人手不足の所が多いので、この論文の「すべての地域」の結果に近くなるかもしれないが、日本で確かめたものではない。効果が出るまで9年ほどかかったことも、数年で成果を求められる観光の計画を読むときに思い出したい。",
+ "en": {
+  "level": 1,
+  "headline": "Tourism grew, but total local jobs did not, except in areas with high unemployment",
+  "body": "## Conclusion\n\nThe authors divided all of Italy into 611 areas. They studied changes over 12 years. Where an area became more attractive to tourists, hotel nights and tourism jobs grew.{{イタリア全土を611の地域に分けて12年間の変化を比べると、観光の魅力が高まった地域では宿泊と観光業の雇用が増えた。}} But there was no clear growth in total jobs.{{しかし、地域全体の雇用には、はっきりした増加が見られなかった。}} The [[exception|例外|ɪkˈsepʃən]] was areas where [[unemployment|失業|ˌʌnɪmˈplɔɪmənt]] was high from the start.{{例外は、もともと失業率が高かった地域だ。}}\n\n## Background of the paper\n\nThe four authors work at the Bank of Italy, the University of Essex and King's College London. The Bank of Italy is the country's [[central bank|中央銀行|ˈsentrəl bæŋk]].{{著者は、イタリア銀行（中央銀行）、英エセックス大学、キングス・カレッジ・ロンドンの研究者4人。}} IZA, a research [[institute|研究所|ˈɪnstətuːt]] for labor economics, released it as a [[discussion paper|討議用の論文（学術誌に載る前の原稿）|dɪˈskʌʃən ˈpeɪpər]] in May 2025.{{労働経済学の研究所IZAから、2025年5月に討議用の論文として公開された。}} It is a [[draft|原稿、下書き|dræft]] before journal publication. We could not confirm that a [[peer-reviewed|査読を受けた（ほかの研究者の審査を通った）|ˌpɪr rɪˈvjuːd]] version exists.{{学術誌に載る前の段階の原稿で、査読を経た版が出たかどうかは確かめられなかった。}} Many people say tourism can help local areas. But few studies measure this across a whole country.{{観光で地域を元気にするという話は多いが、国全体で効果を測った研究は少ない。}} We chose it as a new paper because it uses large data from official surveys.{{公的な調査をもとにした大きなデータを使っているので、新しい論文の1本として選んだ。}}\n\nItaly is a major tourist country. Before COVID-19, tourism directly made up more than 6% of its [[GDP|国内総生産（国の中で生み出された価値の合計）|ˌdʒiː diː ˈpiː]]. It supported about 3.5 million full-time jobs.{{イタリアは観光の大国で、新型コロナの前には、観光が国内総生産の6%以上を直接生み、約350万人分の仕事を支えていた。}} Foreign arrivals have also grown by almost 50% since the mid-2000s.{{外国からの旅行者も、2000年代の半ばから5割近く増えている。}}\n\n## Question and data\n\nThe question is this. When more tourists come, what happens to local jobs and [[wages|賃金|ˈweɪdʒɪz]]?{{問いは「観光客が増えると、地域の雇用と賃金はどう変わるのか」。}} The authors looked at changes between 2007 and 2019.{{2007年と2019年の間の変化を調べた。}} The Bank of Italy surveys foreign travelers at the [[border|国境|ˈbɔːrdər]]. This gave data on spending and nights.{{外国人旅行者の支出と宿泊は、イタリア銀行が国境で行っている調査から取った。}} Job data cover all private companies outside farming. Wage data come from [[social security|社会保険|ˈsoʊʃəl sɪˈkjʊrəti]] records of about one million workers.{{雇用は農業を除く民間企業の全数の記録、賃金は社会保険の約100万人分の記録を使う。}} In this period, total jobs in an average area fell by about 5%.{{この期間、平均的な地域の雇用は約5%減っていた。}}\n\n**Term**: 〈Local labor market〉This is an area where most people both live and work.{{住む場所と働く場所がだいたい同じ範囲に収まるように区切った地域。}} It is better than a single town for studying effects on jobs.{{市町村よりも、仕事への影響を見るのに向いている。}}\n\n## Method\n\nTourists and jobs may grow together. That does not prove that tourism created the jobs.{{観光客と雇用が同時に増えていても、観光が雇用を増やしたとは限らない。}} Maybe the local [[economy|経済。ここでは景気|ɪˈkɑːnəmi]] was already strong. Then more shops and hotels opened, and tourists came too.{{景気の良い地域に、店やホテルが増え、観光客も集まっただけかもしれないからだ。}}\n\nSo the authors used official groups. The national [[statistics office|統計機関|stəˈtɪstɪks ˈɔːfɪs]] puts towns into 14 types, such as sea, mountain, lake, art city and hot spring.{{そこで著者は、国の統計機関が市町村を海、山、湖、芸術の街、温泉など14種類に分けた分類を使った。}} Suppose foreign spending in seaside towns grows across the country. Then areas with many seaside towns are counted as more attractive.{{たとえば海の町への外国人の支出が全国で伸びれば、海の町が多い地域ほど魅力が高まったとみなす。}} Spending in the area itself is left out of the national growth.{{その地域自身の支出は、全国の伸びから除いて計算する。}} The sea and old city centers have been there for a long time. So recent local events hardly affect this measure.{{海や歴史のある街並みは昔から決まっているので、最近の地域の事情に左右されにくい。}}\n\n**Term**: 〈Shift-share method〉Take a change that happened across the country. [[Multiply|〜を掛ける|ˈmʌltɪplaɪ]] it by the mix each area already had. The result shows how strongly each area was affected from outside.{{全国で起きた変化に、地域がもともと持っている構成の割合を掛けて、その地域が外から受けた影響の大きさを見積もる方法。}}\n\n**Term**: 〈Standard deviation〉This number shows how much areas differ from each other.{{地域ごとのばらつきの大きさを表す数。}} In this article, \"one step up\" means one standard deviation more growth in [[attractiveness|魅力|əˈtræktɪvnəs]]. That is about half of the average growth.{{この記事で「魅力が一段上がる」と書くのは、魅力の伸びが標準偏差1つ分大きいことを指し、平均的な伸びの約半分にあたる。}}\n\n## Findings\n\nAmong the main types, seaside towns had the largest growth in foreign spending. Mountain and culture towns also grew.{{外国人の支出が最も伸びた主な行き先は海の町で、山や文化の街も増えた。}} In contrast, spending fell in hill towns and hot spring towns.{{反対に、丘陵地や温泉地では減っていた。}} These differences make some areas more attractive than others.{{この違いが、地域ごとの魅力の差になる。}}\n\nFirst, look at all areas.{{まず、すべての地域で見る。}} With one step up, tourist nights grew 17% more. Spending grew 10% more, and tourism jobs grew 1% more.{{魅力が一段上がると、宿泊数は17%、旅行者の支出は10%、観光業の雇用は1%多く伸びた。}} But the results for spending and jobs are less certain than the result for nights.{{ただし支出と雇用の結果は、宿泊数に比べると確かさが弱い。}} And total jobs showed no clear change.{{そして地域全体の雇用には、はっきりした変化がなかった。}} The authors give possible reasons. For example, workers may have moved into tourism, so other [[industries|産業、業種|ˈɪndəstriz]] lost jobs.{{著者は、観光業に人が移ってほかの業種の雇用が減った可能性などを挙げている。}}\n\nThe results were different in some areas. These were the top 20% by unemployment in 2007.{{結果が違ったのは、2007年の失業率が上位2割に入る地域だ。}} With one step up, tourism jobs grew 2.7% more. Total jobs also grew about 2% more.{{魅力が一段上がると、観光業の雇用は2.7%、地域全体の雇用も約2%多く伸びた。}} Related industries, such as food, [[retail|小売|ˈriːteɪl]] and culture, grew 2.2% more. Industries that mainly serve local customers grew 2.1% more. So the effect spread.{{食品、小売、文化など観光と関わりのある産業は2.2%、主に地元の客を相手にする産業は2.1%の増加で、波及も確かめられた。}} The authors think many people there were looking for work. So tourism did not need to take workers from other industries.{{働きたい人が余っているため、ほかの業種と人を取り合わずに済んだのではないか、と著者は見る。}}\n\nThe paper shows some examples on a map. Unemployment was high there, and jobs and tourism both grew. All of them are in southern Italy.{{論文が例として図に示した、失業率が高く雇用も観光も伸びた地域は、すべて南イタリアにある。}} Some are beach resorts. Others are known for old towns or historic sites.{{海の保養地もあれば、歴史的な街並みや遺跡で知られる所もある。}}\n\nWage growth showed no clear change, even in areas with high unemployment.{{賃金の伸びには、失業率の高い地域でも、はっきりした変化がなかった。}} The authors say the new jobs may have been [[low-skill|技能をあまり必要としない|ˌloʊ ˈskɪl]] jobs with low pay.{{増えたのが、技能をあまり必要としない賃金の低い仕事だったからかもしれないという。}} But the data show only the average wage in each area. So they could not test this idea.{{ただ、このデータでは地域の平均賃金しか分からず、確かめられていない。}}\n\nThe effect also takes a long time.{{効果が出るまでの時間も長い。}} Even in areas with high unemployment, job growth was not clear within eight years. It appeared only after nine years or more.{{失業率の高い地域でも、比べる期間を8年までにすると雇用の増加ははっきりせず、9年以上で初めて見えた。}}\n\n## How sure are the results?\n\nThe authors checked the years before 2007. Areas that later became more attractive were not already gaining more jobs.{{著者は、魅力が高まった地域で、2007年より前から雇用が伸びていたわけではないことを確かめている。}} Still, this was not an experiment with groups chosen by chance.{{それでも、くじで決めた実験ではない。}} The measure is based on foreign tourists. [[Domestic|国内の|dəˈmestɪk]] travelers are not directly included.{{魅力の測り方は外国人客が基準で、国内の旅行者は直接には入っていない。}} The role of [[Airbnb|民泊の仲介サイト|ˈer biː en ˈbiː]] was checked in only two regions, Tuscany and Veneto. There was no evidence that it explained the growth in tourism.{{民泊の影響は、データのあるトスカーナとベネトの2州で調べただけで、観光の伸びを説明する証拠は見つからなかった。}} The calculations also include population, the number of hotel beds and the share of city areas. This makes different areas easier to compare.{{計算には、その地域の人口、宿泊施設のベッド数、都市部の割合なども入れて、条件の違いをならしている。}} The study does not measure effects on daily life, such as [[rent|家賃|rent]] or crowds.{{家賃や混雑など、住民の暮らしへの影響は測っていない。}}\n\nResults from other countries are mixed.{{ほかの国の結果は分かれている。}} The paper describes a study of Spain. There too, tourism jobs grew, but total jobs did not change.{{論文の紹介によれば、スペインの研究では、同じように観光業の雇用だけが増え、全体は変わらなかった。}} On the other hand, a study of the coast of Mexico found large gains for the local economy. Average wages rose too.{{一方、メキシコの海沿いを調べた研究では、地域の経済が大きく潤い、平均賃金も上がっていた。}} Matera, in southern Italy, was the European Capital of Culture in 2019. Another study found large rises there in visitors, jobs, income and house prices.{{2019年の欧州文化首都に選ばれた南イタリアのマテーラでも、別の研究が、旅行者、雇用、所得、住宅価格の大きな上昇を報告している。}} So we should not mix the success of one town with the average for a whole country.{{1つの街の成功と、国全体の平均は分けて考える必要がある。}}\n\nThe Leverhulme Trust, a British [[foundation|財団|faʊnˈdeɪʃən]], gave money for the research. Two of the authors work at the Bank of Italy.{{研究費は英国のリーバーヒューム財団が出し、著者のうち2人はイタリア銀行に勤めている。}}\n\n## Lessons for work\n\nThe paper shows that the effect of tourism depends on the area. The key is whether the area has people who need work.{{論文が示すのは、観光客を増やす効果が、その地域に働き手の余裕があるかどうかで変わるということだ。}} Some people say tourism makes areas richer. Others say it only moves people into less [[productive|生産性の高い|prəˈdʌktɪv]] jobs. The authors say their results partly support both views and partly question both.{{著者は、観光が地域を豊かにするという意見にも、生産性の低い仕事に人が移るだけだという意見にも、合う結果と合わない結果があると述べている。}} Tourism jobs may grow. That alone does not mean the area has more jobs in total.{{観光業の雇用が増えたことだけを見て、地域全体の仕事が増えたとは言えない。}}\n\n**Note**: 〈Claude's view (not in the paper)〉You may read that a new hotel will create many jobs. Check local unemployment and [[labor shortages|人手不足|ˈleɪbər ˈʃɔːrtɪdʒɪz]] too. Then the news may look different.{{ホテルの開業で雇用が何人生まれるという発表を見たら、その地域の失業率と人手不足の状況を並べて見ると、意味が変わってくる。}} Where workers are few, a new hotel may not add jobs. It may simply [[compete|競争する|kəmˈpiːt]] with nearby hotels and shops for the same people.{{人手が足りない地域では、新しい仕事が増えるより、近くの宿や店との人の取り合いになりやすいと考えられる。}} Many tourist areas in Japan lack workers. So they may be closer to the \"all areas\" result here. But this has not been tested in Japan.{{日本の観光地には人手不足の所が多いので、この論文の「すべての地域」の結果に近くなるかもしれないが、日本で確かめたものではない。}} Also remember that it took about nine years. Many tourism plans are expected to show results in just a few years.{{効果が出るまで9年ほどかかったことも、数年で成果を求められる観光の計画を読むときに思い出したい。}}"
+ },
+ "charts": [
+  {
+   "after": {
+    "ja": "結果が違ったのは",
+    "en": "The results were different"
+   },
+   "plain": true,
+   "title": {
+    "ja": "全体の雇用も増えたのは、失業率の高い地域だけ",
+    "en": "Total jobs grew only where unemployment was high"
+   },
+   "unit": {
+    "ja": "魅力が一段上がったときの、雇用の伸びの差（%）",
+    "en": "Extra job growth when attractiveness is one step higher (%)"
+   },
+   "series": [
+    {
+     "ja": "すべての地域",
+     "en": "All areas"
+    },
+    {
+     "ja": "失業率の高い地域",
+     "en": "High unemployment"
+    }
+   ],
+   "groups": [
+    {
+     "label": {
+      "ja": "観光業の雇用",
+      "en": "Tourism jobs"
+     },
+     "values": [
+      1.1,
+      2.7
+     ]
+    },
+    {
+     "label": {
+      "ja": "地域全体の雇用",
+      "en": "Total jobs"
+     },
+     "values": [
+      0.4,
+      2.0
+     ],
+     "unclear": [
+      1,
+      0
+     ]
+    }
+   ],
+   "source": {
+    "ja": "論文の表2・表3の数字をもとに計算して作成",
+    "en": "Calculated for this article from Tables 2 and 3 of the paper"
+   }
+  }
+ ],
+ "paper": {
+  "title": "Tourism and Growth in the Local Labor Market",
+  "info": [
+   [
+    "著者",
+    "Laura Conti、Giulio Papini（イタリア銀行）、Marco Francesconi（エセックス大学）、Michel Serafinelli（キングス・カレッジ・ロンドン）"
+   ],
+   [
+    "雑誌",
+    "IZA Discussion Paper No. 17933（討議用の論文。査読を経て学術誌に載ったかは確かめられなかった）"
+   ],
+   [
+    "発表",
+    "2025年5月"
+   ],
+   [
+    "読んだ版",
+    "IZAが公開している2025年5月の全文（43ページ）。ドイツの研究所CESifoからも同じ題名で出ている。学術誌に載るときに数字が変わる可能性がある。"
+   ],
+   [
+    "資金",
+    "リーバーヒューム財団（Serafinelli氏への助成）"
+   ],
+   [
+    "ライセンス",
+    "明記なし。論文の図表は載せず、グラフは数字をもとに作った。"
+   ]
+  ],
+  "links": [
+   [
+    "論文（全文無料、PDF）",
+    "https://docs.iza.org/dp17933.pdf"
+   ],
+   [
+    "IZAの紹介ページ",
+    "https://www.iza.org/publications/dp/17933"
+   ]
+  ]
+ }
+}

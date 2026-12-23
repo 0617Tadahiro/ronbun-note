@@ -1,0 +1,130 @@
+{
+ "id": "2026-12-23-management-india",
+ "week": "2026-12-20",
+ "headline": "インドの織物工場、基本の管理を入れて生産性17%増",
+ "summary": "くじで選んだ工場に、品質や在庫を毎日見直す基本の管理を入れた実験。1年で生産性が上がり、約9年後も比べた工場との差は残っていた。",
+ "fields": [
+  "組織とリーダーシップ",
+  "経営戦略と競争"
+ ],
+ "kind": "有名な論文",
+ "journal": "The Quarterly Journal of Economics",
+ "year": "2013年",
+ "doi": "10.1093/qje/qjs044",
+ "body": "## 結論\n\nインドの大きな織物工場に、品質や在庫を毎日記録して見直すといった基本の管理手法を入れると、1年で生産性が約17%上がった。約9年後に再び調べると、入れた手法の一部はやめられていたが、比べる相手の工場との差は残っていた。\n\n## 論文の背景\n\n著者はスタンフォード大学のニコラス・ブルーム氏ら5人。経済学で最も評価の高い学術誌の一つ、The Quarterly Journal of Economicsの2013年2月号に、査読を経て載った。論文データベースのOpenAlexでは、約2,000件の研究に引用されている。\n\n会社によって生産性が大きく違う理由として、経営の差は昔から挙げられてきた。ただ、経営の良い会社ほど成績が良いと分かっても、経営が成績を上げたのか、余裕のある会社が経営に力を入れたのかは区別できない。この論文は、大きな会社を相手に実験をして、そこを確かめた。経営の効果を考えるときの土台になる1本として選んだ。\n\n## 問いとデータ\n\n問いは「経営のやり方を変えると、会社の成績は本当に良くなるのか」。対象は、ムンバイ近くの綿織物の会社17社が持つ28工場だ。1社あたりの従業員は平均約270人、売上は年約750万ドルで、すべて家族が経営している。このうち20工場では、品質・在庫・生産量などの細かい記録を集めた。\n\n入れたのは、38の基本的な手法だ。機械が止まった理由を記録する、不良を種類ごとに数えて毎日見直す、糸の在庫を基準の量と比べる、働きに応じて報いる、といった内容である。著者によれば、どれも米国・欧州・日本の工場ではほぼ当たり前のものだ。\n\n## 分析の方法\n\n20工場のうち、くじで選んだ14工場を「実施する組」、6工場を「比べる組」にした。どちらも国際的なコンサルティング会社による1か月の診断を受けた。実施する組だけは、その後さらに4か月、手法が定着するまでの手伝いを受けた。普通に頼めば25万ドルほどかかる内容で、費用は研究費から出し、工場には無料にした。\n\n**用語**：〈ランダム化比較試験〉くじのように偶然で組を分け、片方にだけ対策を行い、結果を比べる方法。組どうしの条件がもともと似るので、後から出た差を対策の効果と考えやすい。\n\n## 明らかになったこと\n\n1つ目は、手法が実際に使われるようになったことだ。38の手法のうち使っているものの割合は、実施する組で約26%から約63%に上がった。診断だけを受けた比べる組は、12ポイントの上昇にとどまった。\n\n**用語**：〈生産性〉この論文では、人手や設備の量が同じときに、どれだけ多くの価値を生み出せたかを指す。\n\n2つ目は、成績だ。最終版の結果を著者自身がまとめた2018年の論文によると、比べる組より生産量が9.4%、生産性が16.6%高くなった。利益は1工場あたり年約32万5,000ドル増えたと推計している。不良が減って捨てる布が少なくなり、手入れで機械の止まる時間が減り、余分な糸の在庫も減ったからだ。\n\n改善は、手伝いを受けた工場の外にも広がった。同じ会社が持つ別の工場でも、社長たちがやり方をまねて、手法を使う割合が17.5ポイント上がった。\n\n3つ目は、社長が仕事を任せるようになったことだ。典型的には、毎日だった工場通いが週3回ほどに減り、織工の採用や小さな賞与は工場長が決めるようになった。コンサルタントは、これを勧めていない。著者は、毎日の数字で工場の様子が見えるようになり、不正を心配せずに任せられるようになったためと見ている。\n\nでは、もうかる手法をなぜ使っていなかったのか。始める前の時点で、38の手法のうち約15%は、存在を知らないために使われていなかった。さらに45%あまりは、知ってはいても「うちでは得にならない」と誤解されていた。品質の記録を勧められた社長は、地元の他社より良いので必要ないと答えることが多かった。お金が足りなくて入れられないという証拠は、見つからなかった。\n\n経営のまずい会社が競争で消えない理由も調べている。どの会社も大事な決定を身内だけで行うため、会社の大きさは、経営の良さよりも、社長の兄弟や息子の人数と強く結びついていた。経営の良い会社も、任せられる身内がいなければ大きくなれない。\n\n## 結果の確かさ\n\nくじで分けた実験なので、手法を入れたことが原因だと言いやすい。ただし、会社は17社しかない。声をかけた66社のうち参加したのは26%で、地域も業種も一つに限られる。記録を集めたのも、助言をしたのと同じコンサルティング会社で、料金を通常の半額にして協力していた。\n\n**補足**：〈数字の読み方：版によって違う〉2010年に公開された版では、生産性の上昇は約11%、利益の増加は約23万ドルだった。会社が会計の数字を見せなかったため、利益は、品質や在庫の改善などから計算した推計である。最終版の利益も、推計と書かれている。\n\nその後、著者らは2017年に17社すべてを再び調べ、2020年に別の学術誌で発表した。実施する組が新しく取り入れた手法のうち、約半分はやめられていた。それでも比べる組との差は約20ポイントのまま残り、従業員1人が受け持つ織機の台数から見た生産性は35%高かった。やめた理由で目立ったのは、工場長の交代と、経営者の時間不足だ。残りやすかったのは、不良を種類ごとに記録する、古い在庫を処分する、機械を故障の前に手入れする、といった効果がすぐ見えるものだった。反対に、手順を書いた掲示や、品質について毎日開く打ち合わせは、やめられやすかった。\n\n研究費は、スタンフォード大学、世界銀行、複数の財団などが出している。\n\n## 実務への示唆\n\n論文から読み取れるのは、記録があることと、記録を使うことは別だという点だ。実施する組の93%は、始める前から不良を記録していたが、毎日見ていたのは29%で、分析して対策につなげる決まった仕組みはどこにもなかった。\n\n**補足**：〈Claudeの考え（論文には書かれていない）〉ホテルで試すなら、清掃のやり直しや設備の故障を種類ごとに数え、毎日の短い打ち合わせで担当と期限を決めるところから始められる。他社より良いから必要ない、という返事が出たら、比べる相手が地元だけになっていないかを確かめたい。責任者が替わると手法が消えやすいので、引き継ぎの項目に入れておくのも有効そうだ。ただし、織物工場での17%という数字を、ホテルにそのまま当てはめることはできない。",
+ "en": {
+  "level": 1,
+  "headline": "Basic management raised productivity 17% at Indian textile plants",
+  "body": "## Conclusion\n\nLarge [[textile|織物の、繊維の|ˈtekstaɪl]] plants in India started to use basic management methods. For example, they recorded quality and [[stock|在庫|stɑːk]] every day and checked the records. In one year, [[productivity|生産性（同じ人手や設備からどれだけ多く生み出せるか）|ˌproʊdʌkˈtɪvəti]] rose by about 17%.{{インドの大きな織物工場に、品質や在庫を毎日記録して見直すといった基本の管理手法を入れると、1年で生産性が約17%上がった。}} The authors came back about nine years later. Some methods had been dropped. But the gap with the [[comparison plants|比べる相手の工場|kəmˈpærɪsn plænts]] was still there.{{約9年後に再び調べると、入れた手法の一部はやめられていたが、比べる相手の工場との差は残っていた。}}\n\n## Background of the paper\n\nThe five authors include Nicholas Bloom of Stanford University.{{著者はスタンフォード大学のニコラス・ブルーム氏ら5人。}} The paper appeared in the February 2013 issue of The Quarterly Journal of Economics. It is one of the most respected journals in economics, and the paper was [[peer-reviewed|査読を受けた（ほかの研究者の審査を通った）|ˌpɪr rɪˈvjuːd]].{{経済学で最も評価の高い学術誌の一つ、The Quarterly Journal of Economicsの2013年2月号に、査読を経て載った。}} In OpenAlex, a database of papers, about 2,000 studies [[cite|〜を引用する|saɪt]] it.{{論文データベースのOpenAlexでは、約2,000件の研究に引用されている。}}\n\nSome companies are far more productive than others. People have long said that management is one reason.{{会社によって生産性が大きく違う理由として、経営の差は昔から挙げられてきた。}} Well-managed companies often do better. But that does not show the direction. Did good management raise results? Or did rich companies simply spend more effort on management?{{ただ、経営の良い会社ほど成績が良いと分かっても、経営が成績を上げたのか、余裕のある会社が経営に力を入れたのかは区別できない。}} This paper tested the question with an experiment on large companies.{{この論文は、大きな会社を相手に実験をして、そこを確かめた。}} We chose it because it is a good base for thinking about what management can do.{{経営の効果を考えるときの土台になる1本として選んだ。}}\n\n## Question and data\n\nThe question is this. If a company changes how it is managed, do its results really improve?{{問いは「経営のやり方を変えると、会社の成績は本当に良くなるのか」。}} The authors studied 28 plants owned by 17 cotton [[fabric|布|ˈfæbrɪk]] companies near Mumbai.{{対象は、ムンバイ近くの綿織物の会社17社が持つ28工場だ。}} On average, a company had about 270 workers and sales of about $7.5 million a year. All were run by families.{{1社あたりの従業員は平均約270人、売上は年約750万ドルで、すべて家族が経営している。}} At 20 of these plants, they collected detailed records on quality, stock, [[output|生産量|ˈaʊtpʊt]] and more.{{このうち20工場では、品質・在庫・生産量などの細かい記録を集めた。}}\n\nThe plants were asked to use 38 basic methods.{{入れたのは、38の基本的な手法だ。}} They recorded why machines stopped. They counted [[defects|不良、欠陥|ˈdiːfekts]] by type and checked them daily. They compared the stock of [[yarn|糸（織物の材料）|jɑːrn]] with a target level. They also rewarded good work.{{機械が止まった理由を記録する、不良を種類ごとに数えて毎日見直す、糸の在庫を基準の量と比べる、働きに応じて報いる、といった内容である。}} The authors say almost all plants in the U.S., Europe and Japan already do these things.{{著者によれば、どれも米国・欧州・日本の工場ではほぼ当たり前のものだ。}}\n\n## Method\n\nThe 20 plants were split [[by chance|偶然に、くじのように|baɪ tʃæns]]. Fourteen were in the [[treatment group|実施する組（対策を受ける組）|ˈtriːtmənt ɡruːp]], and six were in the comparison group.{{20工場のうち、くじで選んだ14工場を「実施する組」、6工場を「比べる組」にした。}} An international [[consulting firm|コンサルティング会社（会社に助言する会社）|kənˈsʌltɪŋ fɜːrm]] studied both groups for one month.{{どちらも国際的なコンサルティング会社による1か月の診断を受けた。}} Then only the treatment group got four more months of help, until the methods became part of daily work.{{実施する組だけは、その後さらに4か月、手法が定着するまでの手伝いを受けた。}} This service would normally cost about $250,000. The research budget paid for it, so it was free for the plants.{{普通に頼めば25万ドルほどかかる内容で、費用は研究費から出し、工場には無料にした。}}\n\n**Term**: 〈Randomized controlled trial〉People or companies are put into groups by chance, as in a [[lottery|くじ引き|ˈlɑːtəri]]. Only one group gets the new treatment. Then the results are compared.{{くじのように偶然で組を分け、片方にだけ対策を行い、結果を比べる方法。}} The groups are similar from the start. So a later gap is likely to come from the treatment.{{組どうしの条件がもともと似るので、後から出た差を対策の効果と考えやすい。}}\n\n## Findings\n\nFirst, the plants really began to use the methods.{{1つ目は、手法が実際に使われるようになったことだ。}} In the treatment group, the share of the 38 methods in use rose from about 26% to about 63%.{{38の手法のうち使っているものの割合は、実施する組で約26%から約63%に上がった。}} The comparison group got only the one-month study. Its share rose by just 12 [[percentage points|ポイント（パーセントどうしの差）|pərˈsentɪdʒ pɔɪnts]].{{診断だけを受けた比べる組は、12ポイントの上昇にとどまった。}}\n\n**Term**: 〈Productivity〉In this paper, it means how much value a plant creates with the same workers and machines.{{この論文では、人手や設備の量が同じときに、どれだけ多くの価値を生み出せたかを指す。}}\n\nSecond, results improved.{{2つ目は、成績だ。}} In 2018, the authors wrote a summary of the final results. Output was 9.4% higher than in the comparison group. Productivity was 16.6% higher.{{最終版の結果を著者自身がまとめた2018年の論文によると、比べる組より生産量が9.4%、生産性が16.6%高くなった。}} They [[estimate|推計する、見積もる|ˈestɪmeɪt]] that profit rose by about $325,000 a year per plant.{{利益は1工場あたり年約32万5,000ドル増えたと推計している。}} There were fewer defects, so less fabric was thrown away. Regular care kept the machines running. The plants also held less extra yarn.{{不良が減って捨てる布が少なくなり、手入れで機械の止まる時間が減り、余分な糸の在庫も減ったからだ。}}\n\nThe improvement also spread beyond the plants that got help.{{改善は、手伝いを受けた工場の外にも広がった。}} The same companies owned other plants. Owners copied the methods there, and the share in use rose by 17.5 points.{{同じ会社が持つ別の工場でも、社長たちがやり方をまねて、手法を使う割合が17.5ポイント上がった。}}\n\nThird, owners began to trust managers with more work.{{3つ目は、社長が仕事を任せるようになったことだ。}} Typically, owners had visited the plant every day. Now they came about three times a week. Plant managers could hire workers and give small [[bonuses|賞与、特別な手当|ˈboʊnəsɪz]].{{典型的には、毎日だった工場通いが週3回ほどに減り、織工の採用や小さな賞与は工場長が決めるようになった。}} The [[consultants|コンサルタント（助言をする専門家）|kənˈsʌltənts]] did not suggest this.{{コンサルタントは、これを勧めていない。}} The authors think daily numbers made the plant easier to see from outside. So owners worried less about being [[cheated|だまされた、不正をされた|ˈtʃiːtɪd]].{{著者は、毎日の数字で工場の様子が見えるようになり、不正を心配せずに任せられるようになったためと見ている。}}\n\nSo why had they not used these methods before?{{では、もうかる手法をなぜ使っていなかったのか。}} Before the project, about 15% of the 38 methods were not used because the companies did not know about them.{{始める前の時点で、38の手法のうち約15%は、存在を知らないために使われていなかった。}} Another 45% or so were known. But the owners wrongly believed the methods would not pay in their own plants.{{さらに45%あまりは、知ってはいても「うちでは得にならない」と誤解されていた。}} Many owners were told to record quality. They often said there was no need, because they were already better than other local companies.{{品質の記録を勧められた社長は、地元の他社より良いので必要ないと答えることが多かった。}} The authors found no evidence that a lack of money was the direct reason.{{お金が足りなくて入れられないという証拠は、見つからなかった。}}\n\nThey also asked why badly managed companies do not lose and disappear.{{経営のまずい会社が競争で消えない理由も調べている。}} In every company, only family members made the big decisions. So size was linked more closely to the number of the owner's brothers and sons than to good management.{{どの会社も大事な決定を身内だけで行うため、会社の大きさは、経営の良さよりも、社長の兄弟や息子の人数と強く結びついていた。}} Even a well-managed company cannot grow without family members to run it.{{経営の良い会社も、任せられる身内がいなければ大きくなれない。}}\n\n## How sure are the results?\n\nThe groups were chosen by chance. So it is fairly safe to say the methods were the cause.{{くじで分けた実験なので、手法を入れたことが原因だと言いやすい。}} But there were only 17 companies.{{ただし、会社は17社しかない。}} The team contacted 66 companies, and only 26% joined. The study covers one area and one [[industry|産業、業種|ˈɪndəstri]].{{声をかけた66社のうち参加したのは26%で、地域も業種も一つに限られる。}} The firm that gave advice also collected the data. It joined the project at half its normal price.{{記録を集めたのも、助言をしたのと同じコンサルティング会社で、料金を通常の半額にして協力していた。}}\n\n**Note**: 〈Reading the numbers: versions differ〉A version released in 2010 gave smaller numbers. Productivity rose about 11%, and profit rose about $230,000.{{2010年に公開された版では、生産性の上昇は約11%、利益の増加は約23万ドルだった。}} The companies did not show their [[accounts|会計の記録|əˈkaʊnts]]. So profit is an estimate, based on better quality, lower stock and other gains. The final profit number is also described as an estimate.{{会社が会計の数字を見せなかったため、利益は、品質や在庫の改善などから計算した推計である。最終版の利益も、推計と書かれている。}}\n\nIn 2017, the authors studied all 17 companies again. They published the results in another journal in 2020.{{その後、著者らは2017年に17社すべてを再び調べ、2020年に別の学術誌で発表した。}} In the treatment group, about half of the newly added methods had been dropped.{{実施する組が新しく取り入れた手法のうち、約半分はやめられていた。}} Still, the gap with the comparison group stayed at about 20 points. Productivity was 35% higher. This was estimated from the number of [[looms|織機（布を織る機械）|luːmz]] per worker.{{それでも比べる組との差は約20ポイントのまま残り、従業員1人が受け持つ織機の台数から見た生産性は35%高かった。}} Two reasons stood out. The plant manager had changed, or the owners had no time.{{やめた理由で目立ったのは、工場長の交代と、経営者の時間不足だ。}} Methods with quick, clear results lasted. Plants kept recording defects by type and clearing old stock. They kept caring for machines before they broke down.{{残りやすかったのは、不良を種類ごとに記録する、古い在庫を処分する、機械を故障の前に手入れする、といった効果がすぐ見えるものだった。}} In contrast, written signs about work steps were often dropped. So were daily meetings about quality.{{反対に、手順を書いた掲示や、品質について毎日開く打ち合わせは、やめられやすかった。}}\n\nStanford University, the World Bank, several [[foundations|財団|faʊnˈdeɪʃənz]] and others paid for the research.{{研究費は、スタンフォード大学、世界銀行、複数の財団などが出している。}}\n\n## Lessons for work\n\nThe paper shows that having records is not the same as using them.{{論文から読み取れるのは、記録があることと、記録を使うことは別だという点だ。}} In the treatment group, 93% already recorded defects before the project. But only 29% looked at them daily. None had a fixed system to study them and act.{{実施する組の93%は、始める前から不良を記録していたが、毎日見ていたのは29%で、分析して対策につなげる決まった仕組みはどこにもなかった。}}\n\n**Note**: 〈Claude's view (not in the paper)〉A hotel could start small. Count cleaning mistakes and broken [[equipment|設備|ɪˈkwɪpmənt]] by type. Then hold a short daily meeting, and decide who will fix each one and by when.{{ホテルで試すなら、清掃のやり直しや設備の故障を種類ごとに数え、毎日の短い打ち合わせで担当と期限を決めるところから始められる。}} Someone may say, \"We are better than others, so we do not need this.\" Then ask whether they are looking only at local [[rivals|競争相手|ˈraɪvlz]].{{他社より良いから必要ない、という返事が出たら、比べる相手が地元だけになっていないかを確かめたい。}} Methods often disappear when the manager changes. So it may help to put them on the [[handover|引き継ぎ|ˈhændoʊvər]] list.{{責任者が替わると手法が消えやすいので、引き継ぎの項目に入れておくのも有効そうだ。}} But the 17% comes from textile plants. We cannot simply use it for hotels.{{ただし、織物工場での17%という数字を、ホテルにそのまま当てはめることはできない。}}"
+ },
+ "charts": [
+  {
+   "after": {
+    "ja": "その後、著者らは2017年に",
+    "en": "In 2017, the authors studied"
+   },
+   "plain": true,
+   "title": {
+    "ja": "一部はやめられたが、差は残った",
+    "en": "Some methods were dropped, but the gap stayed"
+   },
+   "unit": {
+    "ja": "38の手法のうち使っている割合（%）",
+    "en": "Share of the 38 methods in use (%)"
+   },
+   "series": [
+    {
+     "ja": "比べる組",
+     "en": "Comparison"
+    },
+    {
+     "ja": "実施する組",
+     "en": "Treatment"
+    }
+   ],
+   "groups": [
+    {
+     "label": {
+      "ja": "始める前（2008年）",
+      "en": "Before (2008)"
+     },
+     "values": [
+      28,
+      25
+     ]
+    },
+    {
+     "label": {
+      "ja": "最初の調査の終わり（2011年）",
+      "en": "End of the first study (2011)"
+     },
+     "values": [
+      40,
+      60
+     ]
+    },
+    {
+     "label": {
+      "ja": "再び調べたとき（2017年）",
+      "en": "Second study (2017)"
+     },
+     "values": [
+      32,
+      46
+     ]
+    }
+   ],
+   "source": {
+    "ja": "追跡調査の論文（世界銀行、2018年版）の数字をもとに作成",
+    "en": "Made for this article from the 2018 World Bank version of the follow-up study"
+   }
+  }
+ ],
+ "paper": {
+  "title": "Does Management Matter? Evidence from India",
+  "info": [
+   [
+    "著者",
+    "Nicholas Bloom、Aprajit Mahajan、John Roberts（スタンフォード大学）、Benn Eifert（Overland Advisors）、David McKenzie（世界銀行）。所属は読んだ版による"
+   ],
+   [
+    "雑誌",
+    "The Quarterly Journal of Economics 128巻1号、1〜51ページ（査読あり）"
+   ],
+   [
+    "発表",
+    "2013年2月号（オンライン公開は2012年11月18日）"
+   ],
+   [
+    "読んだ版",
+    "2010年12月の全文（International Growth Centreの研究報告、ロンドン・スクール・オブ・エコノミクスが公開）と、最終版の結果をまとめた追跡調査の論文の全文（世界銀行、2018年）。雑誌の最終版は有料で、本文は確かめていない。生産量・生産性・利益の数字は2018年の論文、任せ方と、使っていなかった理由、会社の大きさの数字は2010年版のもの。追跡調査の「約半分」は、2020年に載った最終版の要旨による。"
+   ],
+   [
+    "資金",
+    "スタンフォード大学、世界銀行、アルフレッド・スローン財団、カウフマン財団、全米科学財団など"
+   ],
+   [
+    "ライセンス",
+    "最終版は出版社が権利を持つ。論文の図表は載せず、グラフは数字をもとに作った。"
+   ]
+  ],
+  "links": [
+   [
+    "最終版（DOI。全文は有料）",
+    "https://doi.org/10.1093/qje/qjs044"
+   ],
+   [
+    "読んだ全文（PDF、ロンドン・スクール・オブ・エコノミクス）",
+    "https://researchonline.lse.ac.uk/id/eprint/36366/1/Does_management_matter.pdf"
+   ],
+   [
+    "追跡調査の全文（PDF、世界銀行）",
+    "https://documents1.worldbank.org/curated/en/346001518549616744/pdf/WPS8339.pdf"
+   ],
+   [
+    "追跡調査の最終版（DOI）",
+    "https://doi.org/10.1257/app.20180369"
+   ]
+  ]
+ }
+}

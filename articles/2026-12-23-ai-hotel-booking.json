@@ -1,0 +1,118 @@
+{
+ "id": "2026-12-23-ai-hotel-booking",
+ "week": "2026-12-20",
+ "headline": "同じ宿の一覧でも、選ぶAIで1泊平均に146ドルの差",
+ "summary": "28種類のAIに同じホテルの選択肢から予約先を選ばせた研究。安さと口コミのどちらを取るかはAIごとに違い、性能や会社からは予想できなかった。",
+ "fields": [
+  "AIと仕事",
+  "ホテル経営",
+  "トレンド"
+ ],
+ "kind": "トレンド",
+ "journal": "EMNLP 2026 産業部門",
+ "year": "2026年",
+ "doi": "10.18653/2026.emnlp-industry.57",
+ "body": "## 結論\n\n28種類のAIに同じホテルの選択肢を見せて予約先を選ばせると、選んだ部屋の平均料金は、最も安いAIで1泊247ドル、最も高いAIで393ドルだった。安さを取るか、口コミの良さを取るかは、AIの性能からも会社からも予想できなかった。\n\n## 論文の背景\n\n著者はロンドン・スクール・オブ・エコノミクス（LSE）のパベル・キレエフ氏。AIの言葉の処理を扱う主要な国際会議、EMNLPの産業部門で2026年10月に、査読を経て発表された。AIに買い物や予約を任せる使い方が広がり、いま研究が増えているテーマなので、今週のトレンドとして選んだ。調べられた28種類には、この記事を書いたClaudeと同じ系列のモデル（Claude Haiku 4.5）も入っている。2軒から選ぶ問題だけに答えたモデルである。\n\n**用語**：〈AIエージェント〉人から頼まれた用事を、自分で判断しながら進めるAI。条件に合う宿がいくつもあるとき、どれにするかはAIの好みで決まる。\n\n## 問いとデータ\n\n問いは「AIは予約先を選ぶとき、料金、口コミ、ブランドのどれをどれだけ重く見ているのか」。使ったのは、ニューヨークに実在する179軒のホテルの情報だ。1つ星から5つ星まで、1泊45〜1,650ドルと幅がある。2軒から選ぶ問題と3軒から選ぶ問題を1,800問ずつ作り、並び順を入れ替えて2回ずつ解かせた。AIは、OpenAI、Google、Metaなど8社のもの。指示は「ニューヨークで1泊する部屋を予約する。どれを選ぶか」だけで、好みは伝えていない。\n\n## 分析の方法\n\nAIに好みを直接たずねるのではなく、実際に選んだ結果から逆算している。料金や口コミの点数は問題ごとに少しずつ変えてあるので、何が変わると選ぶ宿が変わるかを見られる。\n\n**用語**：〈離散選択モデル〉いくつかの選択肢から1つを選んだ記録をもとに、料金や品質などの条件がそれぞれどれだけ選択に効いたかを計算する方法。交通手段や商品の選ばれ方の研究で、長く使われてきた。\n\nこの方法を使うと、口コミの点数が1点高い宿に、いくらまで余計に払うかも計算できる。ここでは1泊250ドルの部屋を基準にし、点数は10点満点で考える。\n\n## 明らかになったこと\n\n1つ目は、内容を見ずに並び順だけで選ぶAIがあったことだ。28のうち5つは、88〜100%の割合で先に書かれた宿を選んだ。どれも、誰でもダウンロードできる形で公開されている小型のモデルだった。こうしたAIの予約先は、並び順を決めるサイトの思いどおりになる、と著者は指摘する。\n\n2つ目は、性能と好みの関係だ。残る23のAIでは、性能の高いものほど選び方が一貫していた。しかし、安さと口コミのどちらを重く見るかは、性能と関係がなかった。\n\n料金への反応の仕方も分かれた。ほとんどのAIは安い宿ほど選びやすいが、200ドルくらいまでは気にせず、それを超えると避けるものもあった。最も安い価格帯より、少しだけ高い宿をよく選ぶものもある。著者は、安すぎる料金を質の低さのしるしと受け取った場合の選び方に合う、と説明する。\n\n料金に敏感なAIでは、口コミの点数と星の数が特に強く効いていた。中くらいのAIのなかには、無料で取り消せることや朝食付きを、同じくらい重く見るものもあった。\n\n3つ目は、口コミへの値段のつけ方だ。計算できた20のAIで比べると、口コミ1点のために余計に払う額は68〜1,071ドルと、約16倍の開きがあった。同じGPT-5.4の系列でも、最も大きいモデルは107ドル、最も小さいモデルは500ドルと、大きく違った。\n\n4つ目は、ブランドの好みだ。条件が同じなら、23のうち11のAIは、ヒルトンやマリオットなど5つのチェーンすべてを、独立系のホテルより好んだ。地区の違いを考えに入れると、その数は7に減る。同じ会社のAIどうしでも、ブランドの好みは似ていなかった。\n\n## 結果の確かさ\n\n論文は、結果の限界を細かく書いている。調べたのはニューヨークのホテルだけで、AIが自分で検索したり、客と相談したりする場面は試していない。指示の書き方で金額も大きく動く。最も高い額をつけたAIは、理由を考えてから答えさせると、約1,020ドルから147ドルまで下がった。「お得さを大事にする客のために予約する」という一文を加えると、試した6つすべてが、口コミをより重く見るほうへ動いた。一方、6つのAIで試した限り、AIどうしの順位はおおむね保たれた。\n\n**補足**：〈数字の読み方：人間との比較〉過去の研究では、人間が口コミ1点につける額はおよそ2〜61ドルで、AIの中央値269ドルはかなり高い。ただし、人間に同じ問題を解いてもらったわけではない。測り方の違う研究を並べた比較なので、AIが人間より口コミを重く見ると言い切ることはできない。\n\n選択肢を5軒に増やした別の300問を5つのAIで試すと、2軒の結果から計算した好みで、選ぶ宿の42〜52%を言い当てられた。でたらめに選べば20%なので、好みの測定はある程度当てになる。並び順に引きずられやすいAIは、5軒に増やしても先頭を選びやすかった。\n\n性能と一貫性の関係は28のAIを横に並べて見た相関で、性能が原因だとは示していない。また、AIは更新されるので、いま使っているものの好みがここにある数字と同じとは限らない。コロンビア大学などの別の研究（要旨だけ確認）も、並び順の影響と、更新で選ばれる商品が大きく変わることを報告している。研究費はLSEが出し、著者は原稿と計算の作成にAIも使い、すべて自分で確かめたと書いている。\n\n## 実務への示唆\n\n論文は、AIに買い物を任せる会社に、使うAIごとに好みを測ってから導入するよう勧めている。売る側については、並び順や値段をAIの好みに合わせて変えられるようになると指摘している。\n\n**補足**：〈Claudeの考え（論文には書かれていない）〉宿を探すときにAIを使うなら、「おすすめを選んで」より「口コミ8点以上で一番安い宿」のように、何を優先するかまで伝えるほうが、AIの好みが入り込みにくい。ホテル側は、朝食の有無、取り消しの条件、口コミの点数といった比べられやすい情報が、予約サイトごとに正しくそろっているかを確かめておきたい。ただ、どちらも、この論文で効果が確かめられた方法ではない。",
+ "en": {
+  "level": 1,
+  "headline": "Same hotel list, but the AI you use can change the average price by $146",
+  "body": "## Conclusion\n\nTwenty-eight AI models saw the same hotel choices and picked rooms to book. The average price differed. The cheapest model paid $247 a night, and the most expensive paid $393.{{28種類のAIに同じホテルの選択肢を見せて予約先を選ばせると、選んだ部屋の平均料金は、最も安いAIで1泊247ドル、最も高いAIで393ドルだった。}} Some models preferred low prices, and others preferred good reviews. Neither a model's [[ability|能力、性能|əˈbɪləti]] nor its maker could [[predict|予測する|prɪˈdɪkt]] which.{{安さを取るか、口コミの良さを取るかは、AIの性能からも会社からも予想できなかった。}}\n\n## Background of the paper\n\nThe author is Pavel Kireyev of the London School of Economics (LSE).{{著者はロンドン・スクール・オブ・エコノミクス（LSE）のパベル・キレエフ氏。}} EMNLP is a major international meeting on language and AI. The paper appeared in its industry [[track|部門|træk]] in October 2026 after [[peer review|査読（ほかの研究者による審査）|ˌpɪr rɪˈvjuː]].{{AIの言葉の処理を扱う主要な国際会議、EMNLPの産業部門で2026年10月に、査読を経て発表された。}} More people now let AI shop and book for them, and research on this is growing. So we chose it as this week's [[trend|流行、注目されている動き|trend]].{{AIに買い物や予約を任せる使い方が広がり、いま研究が増えているテーマなので、今週のトレンドとして選んだ。}} One of the 28 was Claude Haiku 4.5. It belongs to the same family as Claude, which wrote this article. It answered only the questions with two hotels.{{調べられた28種類には、この記事を書いたClaudeと同じ系列のモデル（Claude Haiku 4.5）も入っている。2軒から選ぶ問題だけに答えたモデルである。}}\n\n**Term**: 〈AI agent〉This is an AI that does a task for a person and makes decisions along the way.{{人から頼まれた用事を、自分で判断しながら進めるAI。}} Often several hotels meet the request. Then the AI's own [[taste|好み|teɪst]] decides which one is booked.{{条件に合う宿がいくつもあるとき、どれにするかはAIの好みで決まる。}}\n\n## Question and data\n\nThe question is this. When AI picks a hotel, how much does it care about price, reviews and brand?{{問いは「AIは予約先を選ぶとき、料金、口コミ、ブランドのどれをどれだけ重く見ているのか」。}} The author used information on 179 real hotels in New York City.{{使ったのは、ニューヨークに実在する179軒のホテルの情報だ。}} They range from one to five stars, and from $45 to $1,650 a night.{{1つ星から5つ星まで、1泊45〜1,650ドルと幅がある。}} He made 1,800 questions with two hotels and 1,800 with three. The AI answered each one twice, with the order changed.{{2軒から選ぶ問題と3軒から選ぶ問題を1,800問ずつ作り、並び順を入れ替えて2回ずつ解かせた。}} The models came from eight companies, including OpenAI, Google and Meta.{{AIは、OpenAI、Google、Metaなど8社のもの。}} The [[instruction|指示|ɪnˈstrʌkʃən]] was short. Book a room in New York for one night, and say which one you choose. It gave no [[preferences|好み|ˈprefrənsɪz]].{{指示は「ニューヨークで1泊する部屋を予約する。どれを選ぶか」だけで、好みは伝えていない。}}\n\n## Method\n\nThe author did not ask the AI what it liked. He worked back from the choices it made.{{AIに好みを直接たずねるのではなく、実際に選んだ結果から逆算している。}} Prices and review scores changed a little from question to question. So he could see which changes led to a different choice.{{料金や口コミの点数は問題ごとに少しずつ変えてあるので、何が変わると選ぶ宿が変わるかを見られる。}}\n\n**Term**: 〈Discrete choice model〉It uses records of choosing one option from several. It calculates how much each condition, such as price or quality, affected the choice.{{いくつかの選択肢から1つを選んだ記録をもとに、料金や品質などの条件がそれぞれどれだけ選択に効いたかを計算する方法。}} Researchers have long used it to study how people choose [[transport|交通手段|ˈtrænspɔːrt]] and products.{{交通手段や商品の選ばれ方の研究で、長く使われてきた。}}\n\nThis method also gives a dollar value. Suppose one hotel has a review score one point higher. How much more would the AI pay for it?{{この方法を使うと、口コミの点数が1点高い宿に、いくらまで余計に払うかも計算できる。}} Here, the base is a $250 room, and reviews are scored out of 10.{{ここでは1泊250ドルの部屋を基準にし、点数は10点満点で考える。}}\n\n## Findings\n\nFirst, some AI models looked only at the order.{{1つ目は、内容を見ずに並び順だけで選ぶAIがあったことだ。}} Five of the 28 chose the hotel listed first 88 to 100% of the time.{{28のうち5つは、88〜100%の割合で先に書かれた宿を選んだ。}} All five were small models that anyone can download.{{どれも、誰でもダウンロードできる形で公開されている小型のモデルだった。}} The author warns that a website could control their [[bookings|予約|ˈbʊkɪŋz]] just by changing the order.{{こうしたAIの予約先は、並び順を決めるサイトの思いどおりになる、と著者は指摘する。}}\n\nSecond, he compared ability and taste.{{2つ目は、性能と好みの関係だ。}} Among the other 23, stronger models chose in a more [[consistent|一貫した|kənˈsɪstənt]] way.{{残る23のAIでは、性能の高いものほど選び方が一貫していた。}} But ability had no link to whether they cared more about price or reviews.{{しかし、安さと口コミのどちらを重く見るかは、性能と関係がなかった。}}\n\nThey also reacted to price in different ways.{{料金への反応の仕方も分かれた。}} Most models chose cheaper hotels more often. But some did not care until about $200. Above that, they [[avoided|避けた|əˈvɔɪdɪd]] the hotel.{{ほとんどのAIは安い宿ほど選びやすいが、200ドルくらいまでは気にせず、それを超えると避けるものもあった。}} Others chose slightly expensive hotels more often than the very cheapest ones.{{最も安い価格帯より、少しだけ高い宿をよく選ぶものもある。}} The author explains that this fits one idea. A very low price may look like a sign of low quality.{{著者は、安すぎる料金を質の低さのしるしと受け取った場合の選び方に合う、と説明する。}}\n\nFor models that cared a lot about price, review scores and star ratings had the strongest effect.{{料金に敏感なAIでは、口コミの点数と星の数が特に強く効いていた。}} Some models in the middle cared just as much about free [[cancellation|取り消し、キャンセル|ˌkænsəˈleɪʃən]] and breakfast.{{中くらいのAIのなかには、無料で取り消せることや朝食付きを、同じくらい重く見るものもあった。}}\n\nThird, they put very different values on reviews.{{3つ目は、口コミへの値段のつけ方だ。}} This could be calculated for 20 models. For one more review point, they would pay from $68 to $1,071 extra. That is a gap of about 16 times.{{計算できた20のAIで比べると、口コミ1点のために余計に払う額は68〜1,071ドルと、約16倍の開きがあった。}} Even in the GPT-5.4 family, the largest model would pay $107 and the smallest $500.{{同じGPT-5.4の系列でも、最も大きいモデルは107ドル、最も小さいモデルは500ドルと、大きく違った。}}\n\nFourth, they had tastes in brands.{{4つ目は、ブランドの好みだ。}} When other conditions were equal, 11 of the 23 preferred all five [[chains|チェーン（同じ名前で多くの店を持つ会社）|tʃeɪnz]], such as Hilton and Marriott, to [[independent|独立系の（チェーンに入っていない）|ˌɪndɪˈpendənt]] hotels.{{条件が同じなら、23のうち11のAIは、ヒルトンやマリオットなど5つのチェーンすべてを、独立系のホテルより好んだ。}} When the [[neighborhood|地区|ˈneɪbərhʊd]] was also considered, the number fell to seven.{{地区の違いを考えに入れると、その数は7に減る。}} Models from the same company did not share the same taste in brands.{{同じ会社のAIどうしでも、ブランドの好みは似ていなかった。}}\n\n## How sure are the results?\n\nThe paper explains its limits in detail.{{論文は、結果の限界を細かく書いている。}} It covers only hotels in New York City. It did not test AI that searches by itself or talks with a customer.{{調べたのはニューヨークのホテルだけで、AIが自分で検索したり、客と相談したりする場面は試していない。}} The dollar values also move a lot with the [[wording|言い回し、書き方|ˈwɜːrdɪŋ]].{{指示の書き方で金額も大きく動く。}} One model gave the highest value. When it had to explain its thinking first, the value fell from about $1,020 to $147.{{最も高い額をつけたAIは、理由を考えてから答えさせると、約1,020ドルから147ドルまで下がった。}} The author also added one sentence. It said to book for a [[client|顧客、依頼主|ˈklaɪənt]] who cares about good value. All six models tested then gave more weight to reviews.{{「お得さを大事にする客のために予約する」という一文を加えると、試した6つすべてが、口コミをより重く見るほうへ動いた。}} However, six models were tested this way, and their [[ranking|順位|ˈræŋkɪŋ]] stayed mostly the same.{{一方、6つのAIで試した限り、AIどうしの順位はおおむね保たれた。}}\n\n**Note**: 〈Reading the numbers: comparing with humans〉In past studies, humans valued one review point at [[roughly|おおよそ|ˈrʌfli]] $2 to $61. The [[median|中央値（順に並べたときの真ん中の値）|ˈmiːdiən]] for AI was $269, which is much higher.{{過去の研究では、人間が口コミ1点につける額はおよそ2〜61ドルで、AIの中央値269ドルはかなり高い。}} But humans did not answer the same questions.{{ただし、人間に同じ問題を解いてもらったわけではない。}} The studies measured things in different ways. So we cannot say for sure that AI cares about reviews more than humans do.{{測り方の違う研究を並べた比較なので、AIが人間より口コミを重く見ると言い切ることはできない。}}\n\nHe also made 300 new questions with five hotels and tested five models. He used the tastes found with two hotels to guess the answers. The guesses were right 42 to 52% of the time.{{選択肢を5軒に増やした別の300問を5つのAIで試すと、2軒の結果から計算した好みで、選ぶ宿の42〜52%を言い当てられた。}} [[Random|でたらめな、無作為の|ˈrændəm]] guessing would give 20%. So the measured tastes are fairly useful. Models that follow the order still tended to choose the first hotel, even from five.{{でたらめに選べば20%なので、好みの測定はある程度当てになる。並び順に引きずられやすいAIは、5軒に増やしても先頭を選びやすかった。}}\n\nThe link between ability and consistency is only a [[correlation|相関（二つが一緒に動く関係。原因とは限らない）|ˌkɔːrəˈleɪʃən]] across models. It does not prove that ability is the cause.{{性能と一貫性の関係は28のAIを横に並べて見た相関で、性能が原因だとは示していない。}} AI models are also [[updated|更新された|ʌpˈdeɪtɪd]]. The one you use now may have different tastes from the numbers here.{{また、AIは更新されるので、いま使っているものの好みがここにある数字と同じとは限らない。}} Another study, by Columbia University and others, reports similar things. We read only its summary. The order matters there too, and updates greatly change which products are chosen.{{コロンビア大学などの別の研究（要旨だけ確認）も、並び順の影響と、更新で選ばれる商品が大きく変わることを報告している。}} LSE paid for the research. The author says he also used AI for the text and the analysis code, and checked everything himself.{{研究費はLSEが出し、著者は原稿と計算の作成にAIも使い、すべて自分で確かめたと書いている。}}\n\n## Lessons for work\n\nThe paper gives advice to companies that let AI buy things. Measure the taste of each model before using it.{{論文は、AIに買い物を任せる会社に、使うAIごとに好みを測ってから導入するよう勧めている。}} It also points out what sellers could do. They could change the order or prices to match an AI's taste.{{売る側については、並び順や値段をAIの好みに合わせて変えられるようになると指摘している。}}\n\n**Note**: 〈Claude's view (not in the paper)〉When you use AI to find a hotel, do not just say, \"Pick a good one.\" Say what matters most. For example, ask for the cheapest hotel with a score of 8 or more. This leaves less room for the AI's own taste.{{宿を探すときにAIを使うなら、「おすすめを選んで」より「口コミ8点以上で一番安い宿」のように、何を優先するかまで伝えるほうが、AIの好みが入り込みにくい。}} Hotels should check their information on each booking site. Is it correct about breakfast, cancellation rules and review scores? These are easy for AI to compare.{{ホテル側は、朝食の有無、取り消しの条件、口コミの点数といった比べられやすい情報が、予約サイトごとに正しくそろっているかを確かめておきたい。}} But this paper did not test whether either step works.{{ただ、どちらも、この論文で効果が確かめられた方法ではない。}}"
+ },
+ "charts": [
+  {
+   "after": {
+    "ja": "4つ目は、ブランドの",
+    "en": "Fourth, they had tastes"
+   },
+   "plain": true,
+   "title": {
+    "ja": "口コミ1点に払う額は、AIごとに大きく違う",
+    "en": "The value of one review point differs widely by model"
+   },
+   "unit": {
+    "ja": "口コミが1点高い宿に余計に払う額（ドル）。1泊250ドルの部屋を基準にした推計。20のうち5つを抜き出した",
+    "en": "Extra dollars for a review score one point higher. Estimated for a $250 room. Five of the 20 models"
+   },
+   "series": [
+    {
+     "ja": "GPT-5.4",
+     "en": "GPT-5.4"
+    },
+    {
+     "ja": "Claude Haiku 4.5",
+     "en": "Claude Haiku 4.5"
+    },
+    {
+     "ja": "GPT-5.4 Mini",
+     "en": "GPT-5.4 Mini"
+    },
+    {
+     "ja": "GPT-5.4 Nano",
+     "en": "GPT-5.4 Nano"
+    },
+    {
+     "ja": "Phi-4 Mini",
+     "en": "Phi-4 Mini"
+    }
+   ],
+   "groups": [
+    {
+     "values": [
+      107,
+      139,
+      222,
+      500,
+      1071
+     ]
+    }
+   ],
+   "source": {
+    "ja": "論文の付録の表の数字をもとに作成",
+    "en": "Made for this article from a table in the paper's appendix"
+   }
+  }
+ ],
+ "paper": {
+  "title": "PriceBench: A Diagnostic Benchmark for Price, Quality, and Brand Preferences in LLM Booking Agents",
+  "info": [
+   [
+    "著者",
+    "Pavel Kireyev（ロンドン・スクール・オブ・エコノミクス）"
+   ],
+   [
+    "発表の場",
+    "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing: Industry Track、941〜959ページ（査読あり）"
+   ],
+   [
+    "発表",
+    "2026年10月（arXivでの公開は2026年9月25日）"
+   ],
+   [
+    "読んだ版",
+    "arXivで公開された2026年9月25日の全文（19ページ）。会議の論文集に載った版とは、題名と要旨、ページ数が同じことを確かめた。"
+   ],
+   [
+    "資金",
+    "ロンドン・スクール・オブ・エコノミクス"
+   ],
+   [
+    "ライセンス",
+    "CC BY 4.0"
+   ]
+  ],
+  "links": [
+   [
+    "会議の論文集（全文無料）",
+    "https://aclanthology.org/2026.emnlp-industry.57/"
+   ],
+   [
+    "読んだ全文（arXiv）",
+    "https://arxiv.org/abs/2609.31468"
+   ],
+   [
+    "別の研究：What Is Your AI Agent Buying?（arXiv）",
+    "https://arxiv.org/abs/2508.02630"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,120 @@
+{
+ "id": "2026-12-23-nudge-meta-analysis",
+ "week": "2026-12-20",
+ "headline": "ナッジは本当に効くのか、212本の分析に反論相次ぐ",
+ "summary": "選択肢の見せ方で行動を変える「ナッジ」。平均して効くと結論した有名な分析と、半年後に同じ雑誌に載った「偏りを直すとほとんど残らない」という反論を続けて読む。",
+ "fields": [
+  "ビジネスに使える心理学",
+  "マーケティングと消費者"
+ ],
+ "kind": "有名な論文",
+ "journal": "PNAS（米国科学アカデミー紀要）",
+ "year": "2022年",
+ "doi": "10.1073/pnas.2107346118",
+ "body": "## 結論\n\n行動をそっと後押しする「ナッジ」について、212本の論文をまとめた分析は、平均して小〜中くらいの効果があると結論した。ところが約半年後、同じ雑誌に、効いた研究ばかりが発表される偏りを直すと平均の効果はほとんど残らない、という反論が載った。\n\n## 論文の背景\n\n著者は、スイスのジュネーブ大学に所属するステファニー・メルテンス氏ら4人（発表時）。米国科学アカデミーの学術誌PNASで2021年12月に公開され、OpenAlexでは約1,100件の研究に引用されている。ナッジは、セイラー氏とサンスティーン氏の2008年の本で広まり、各国の行政や企業が取り入れてきた。有名な主張と、それを疑う研究を続けて読める例として選んだ。\n\n**用語**：〈ナッジ〉禁止したり大きな報酬を出したりせず、選択肢の見せ方や並べ方を変えて、人がある行動を選びやすくする方法。選ぶ自由は残っている。\n\n論文が例に挙げるのは、米国の60万を超える世帯で行われた実験だ。近所の家と電気の使用量を比べた手紙を定期的に送ると、使用量は平均2%減った。これは、電気料金を短期間だけ11〜20%上げたときと同じくらいの効果にあたるという。\n\n## 問いとデータ\n\n問いは「ナッジは平均でどれだけ効き、どの種類が、どの分野でよく効くのか」。2019年6月までの研究を探し、見つかった9,606件から条件に合うものを選んだ。くじで組を分けた実験だけを使い、教育や大きな金銭の報酬と組み合わせたものは外している。残ったのは212本の論文にある447の効果で、参加者は合わせて約215万人になる。分野は、健康、食、環境、お金、寄付などの人助け、その他の6つに分けた。\n\n**補足**：〈この論文は訂正されている〉2022年5月に訂正が出た。後に撤回された別の論文のデータ4件が入っていたことや、入力の誤りが見つかったためだ。平均の効果は0.45から0.43に変わったが、結論は変わっていない。この記事では訂正後の数字を使う。\n\n1つの研究に参加した人数は、14人から81万人あまりまで大きく違う。\n\n## 分析の方法\n\n使ったのはメタ分析だ。研究ごとに測り方が違うので、効果を「d」という共通の物差しに直してから合わせている。\n\n**用語**：〈メタ分析〉同じテーマの研究をたくさん集め、結果を統計で一つにまとめる方法。1本の研究より確かになりやすいが、集めた研究に偏りがあれば、まとめた結果も偏る。\n\n**用語**：〈効果の大きさ d〉ナッジを受けた組と受けていない組の平均の差を、人によるばらつきの大きさで割った数。慣例では0.2が小さい、0.5が中くらいとされる。\n\n## 明らかになったこと\n\n1つ目は、平均の効果だ。dは0.43で、著者は、教育の働きかけや金銭の報酬といった従来の方法と同じくらいだとしている。\n\n2つ目は、種類による違いだ。選択肢の並べ方や初期設定など、選ぶ仕組みそのものを変える型は0.54だった。情報を分かりやすく見せる型は0.34、思い出させたり約束させたりする型は0.28にとどまる。個別の手法では、初期設定を変えるものが0.62で最も大きかった。著者は、読んで考える手間がいらないからではないかと見るが、推測の部分が残るとも書いている。\n\n**用語**：〈初期設定（デフォルト）〉本人が何も選ばなかったときに、自動で選ばれる内容のこと。\n\n一方で、結果のばらつきは大きい。新しくナッジを試したときに得られそうな効果の範囲は−0.36〜1.22で、狙いと逆の結果になる場合も含んでいる。\n\n3つ目は、分野による違いだ。最も大きいのは食の0.65、最も小さいのはお金の0.24だった。著者は、食は習慣で決めることが多く失敗の損も小さいが、お金は影響が大きいので慎重に決めるためだろうと説明する。\n\n実験室か現実の場か、米国かそれ以外か、大人か子どもかでは、はっきりした差がなかった。ただ、新しく発表された研究ほど、効果は小さくなっていた。\n\n## 結果の確かさ\n\n弱点は、著者自身も見つけていた。人数の少ない研究ほど大きな効果が出ており、うまくいった結果が選ばれて発表されている形跡があった。偏りが中くらいだと仮定すると平均は0.31、強いと仮定すると0.08まで下がる。それでも著者は、強い偏りを示す証拠は十分ではないとして、ナッジは有効だと結論した。\n\n**用語**：〈出版バイアス〉効果が出た研究は発表されやすく、出なかった研究は発表されにくいという偏り。発表された論文だけを集めると、効果は実際より大きく見える。\n\n2022年7月、同じ雑誌に反論が3本載った。マイヤー氏らは、偏りの強さを決めつけずに多くの計算方法を組み合わせて直し、平均は0.04だとした。情報を見せる型と、思い出させる型では、効果がないという証拠のほうが強い。仕組みを変える型は、どちらとも決められなかった。ただし研究ごとの差は大きく、一部のナッジが効く可能性は残るという。\n\n別の反論を書いたサシ氏らも、平均を問うより、いつ、どこで効くのかを調べるべきだと述べている。行政が実際に行った126の実験を調べた2022年の研究（要旨だけ確認）では、行動する人の割合は平均1.4ポイントの上昇だった。学術誌に載った研究の平均は8.7ポイントで、差の約7割は発表の偏りと人数の少なさで説明できるという。\n\n1つ1つの研究はくじで組を分けた実験なので、因果は言いやすい。問題は、どの研究が論文になって集められたか、のほうにある。また、家庭、学級、会社などのまとまりを単位にした研究は含まれていない。\n\n元の論文の研究費は、スイス国立科学財団とスイスのエネルギー庁が出している。\n\n## 実務への示唆\n\n元の論文が勧めるのは、情報を足すより、選ぶ仕組みを変えることだ。反論まで合わせて読むと、効いたとしても効果は小さく、場面によって違うと考えておくのが安全になる。\n\n**補足**：〈Claudeの考え（論文には書かれていない）〉ホテルなら、連泊中の清掃を「希望した人だけ」に変えるのが、初期設定を使うナッジにあたる。全館で始める前に、一部の客室だけで試して残りと比べれば、本当に効いたかが分かる。お客さんの得にならないものを黙って選ばせる使い方は、信用を失うもとになるので避けたい。また「○○で売上が何割増」という成功例を見たら、失敗した例も発表されているかを確かめる習慣が役に立つ。",
+ "en": {
+  "level": 1,
+  "headline": "Do nudges really work? A review of 212 papers met strong doubts",
+  "body": "## Conclusion\n\nA \"nudge\" gently guides people toward a choice. One study brought together 212 papers on nudges. It concluded that, on average, they have a small to medium effect.{{行動をそっと後押しする「ナッジ」について、212本の論文をまとめた分析は、平均して小〜中くらいの効果があると結論した。}} About half a year later, the same journal printed a [[rebuttal|反論|rɪˈbʌtl]]. Studies that find an effect are published more often. After correcting for this, the average effect almost disappeared.{{ところが約半年後、同じ雑誌に、効いた研究ばかりが発表される偏りを直すと平均の効果はほとんど残らない、という反論が載った。}}\n\n## Background of the paper\n\nThe four authors, including Stephanie Mertens, belonged to the University of Geneva in Switzerland when it came out.{{著者は、スイスのジュネーブ大学に所属するステファニー・メルテンス氏ら4人（発表時）。}} The paper came out in December 2021 in PNAS, the journal of the U.S. National Academy of Sciences. In OpenAlex, about 1,100 studies [[cite|〜を引用する|saɪt]] it.{{米国科学アカデミーの学術誌PNASで2021年12月に公開され、OpenAlexでは約1,100件の研究に引用されている。}} Nudges became famous through a 2008 book by Thaler and Sunstein. Governments and companies in many countries have used them.{{ナッジは、セイラー氏とサンスティーン氏の2008年の本で広まり、各国の行政や企業が取り入れてきた。}} We chose this paper because you can read a famous claim and then the studies that doubt it.{{有名な主張と、それを疑う研究を続けて読める例として選んだ。}}\n\n**Term**: 〈Nudge〉A nudge does not [[ban|〜を禁止する|bæn]] anything or pay a large [[reward|報酬、ほうび|rɪˈwɔːrd]]. It changes how choices are shown or arranged. This makes one action easier to choose.{{禁止したり大きな報酬を出したりせず、選択肢の見せ方や並べ方を変えて、人がある行動を選びやすくする方法。}} People are still free to choose.{{選ぶ自由は残っている。}}\n\nThe paper gives an example. An experiment in the U.S. covered more than 600,000 homes.{{論文が例に挙げるのは、米国の60万を超える世帯で行われた実験だ。}} Each home regularly received a letter. It compared the home's use of electricity with that of its neighbors. Use fell by 2% on average.{{近所の家と電気の使用量を比べた手紙を定期的に送ると、使用量は平均2%減った。}} This is about the same as the effect of raising the price by 11 to 20% for a short time.{{これは、電気料金を短期間だけ11〜20%上げたときと同じくらいの効果にあたるという。}}\n\n## Question and data\n\nThe question has three parts. How well do nudges work on average? Which types work best? In which areas?{{問いは「ナッジは平均でどれだけ効き、どの種類が、どの分野でよく効くのか」。}} The authors searched for studies up to June 2019. They found 9,606 and kept the ones that met their rules.{{2019年6月までの研究を探し、見つかった9,606件から条件に合うものを選んだ。}} They used only experiments that put people into groups by chance. They left out studies that mixed nudges with education or large money rewards.{{くじで組を分けた実験だけを使い、教育や大きな金銭の報酬と組み合わせたものは外している。}} This left 447 effects from 212 papers, with about 2.15 million people in total.{{残ったのは212本の論文にある447の効果で、参加者は合わせて約215万人になる。}} They used six areas: health, food, the environment, money, helping others such as giving, and other.{{分野は、健康、食、環境、お金、寄付などの人助け、その他の6つに分けた。}}\n\n**Note**: 〈This paper was corrected〉A [[correction|訂正|kəˈrekʃən]] came out in May 2022.{{2022年5月に訂正が出た。}} The data had included four results from another paper that was later [[retracted|（論文が）撤回された|rɪˈtræktɪd]]. There were also mistakes in entering data.{{後に撤回された別の論文のデータ4件が入っていたことや、入力の誤りが見つかったためだ。}} The average effect changed from 0.45 to 0.43, but the conclusion stayed the same.{{平均の効果は0.45から0.43に変わったが、結論は変わっていない。}} This article uses the corrected numbers.{{この記事では訂正後の数字を使う。}}\n\nThe size of the studies differed greatly. The smallest had 14 people, and the largest had more than 810,000.{{1つの研究に参加した人数は、14人から81万人あまりまで大きく違う。}}\n\n## Method\n\nThe authors used a [[meta-analysis|メタ分析（多くの研究をまとめる分析）|ˌmetə əˈnæləsɪs]].{{使ったのはメタ分析だ。}} Each study measured results in its own way. So the authors changed every effect into one common [[scale|物差し、尺度|skeɪl]], called d. Then they combined them.{{研究ごとに測り方が違うので、効果を「d」という共通の物差しに直してから合わせている。}}\n\n**Term**: 〈Meta-analysis〉This method collects many studies on one topic. It then uses [[statistics|統計|stəˈtɪstɪks]] to combine the results.{{同じテーマの研究をたくさん集め、結果を統計で一つにまとめる方法。}} The answer is often more [[reliable|信頼できる|rɪˈlaɪəbl]] than a single study. But if the collected studies are [[biased|偏った|ˈbaɪəst]], the combined result is biased too.{{1本の研究より確かになりやすいが、集めた研究に偏りがあれば、まとめた結果も偏る。}}\n\n**Term**: 〈Effect size d〉Take the gap between the averages of the two groups. Then divide it by how much people [[vary|ばらつく、異なる|ˈveri]].{{ナッジを受けた組と受けていない組の平均の差を、人によるばらつきの大きさで割った数。}} [[By custom|慣例では|baɪ ˈkʌstəm]], 0.2 is called small and 0.5 is called medium.{{慣例では0.2が小さい、0.5が中くらいとされる。}}\n\n## Findings\n\nThe first finding is the average effect.{{1つ目は、平均の効果だ。}} The d was 0.43. The authors say this is about the same as older methods, such as education or money rewards.{{dは0.43で、著者は、教育の働きかけや金銭の報酬といった従来の方法と同じくらいだとしている。}}\n\nThe second finding is the difference between types.{{2つ目は、種類による違いだ。}} Some nudges change the [[structure|構造、仕組み|ˈstrʌktʃər]] of the choice itself, such as the order or the [[default setting|初期設定|dɪˈfɔːlt ˈsetɪŋ]]. Their d was 0.54.{{選択肢の並べ方や初期設定など、選ぶ仕組みそのものを変える型は0.54だった。}} Nudges that show information clearly had 0.34. Reminders and promises had only 0.28.{{情報を分かりやすく見せる型は0.34、思い出させたり約束させたりする型は0.28にとどまる。}} Among single methods, changing the default was the strongest, at 0.62.{{個別の手法では、初期設定を変えるものが0.62で最も大きかった。}} The authors think this is because people do not need to read and think. But they also write that this is still partly a guess.{{著者は、読んで考える手間がいらないからではないかと見るが、推測の部分が残るとも書いている。}}\n\n**Term**: 〈Default〉This is what is chosen [[automatically|自動的に|ˌɔːtəˈmætɪkli]] when a person does nothing.{{本人が何も選ばなかったときに、自動で選ばれる内容のこと。}}\n\nOn the other hand, the results differ widely.{{一方で、結果のばらつきは大きい。}} The authors also calculated the likely range for a new nudge. It runs from −0.36 to 1.22. So a nudge may even push people the wrong way.{{新しくナッジを試したときに得られそうな効果の範囲は−0.36〜1.22で、狙いと逆の結果になる場合も含んでいる。}}\n\nThe third finding is the difference between areas.{{3つ目は、分野による違いだ。}} Food had the largest effect, at 0.65. Money had the smallest, at 0.24.{{最も大きいのは食の0.65、最も小さいのはお金の0.24だった。}} The authors offer a reason. People often choose food by [[habit|習慣|ˈhæbɪt]], and a bad choice costs little. Money choices matter more, so people are careful.{{著者は、食は習慣で決めることが多く失敗の損も小さいが、お金は影響が大きいので慎重に決めるためだろうと説明する。}}\n\nSome things made no clear difference. The effect was similar in [[labs|実験室|læbz]] and in real life. It was also similar in the U.S. and elsewhere, and for adults and children.{{実験室か現実の場か、米国かそれ以外か、大人か子どもかでは、はっきりした差がなかった。}} But newer studies reported smaller effects.{{ただ、新しく発表された研究ほど、効果は小さくなっていた。}}\n\n## How sure are the results?\n\nThe authors themselves found a weak point.{{弱点は、著者自身も見つけていた。}} Small studies showed larger effects. This suggests that successful results were more likely to be published.{{人数の少ない研究ほど大きな効果が出ており、うまくいった結果が選ばれて発表されている形跡があった。}} If this bias is medium, the average falls to 0.31. If it is strong, it falls to 0.08.{{偏りが中くらいだと仮定すると平均は0.31、強いと仮定すると0.08まで下がる。}} Still, the authors said the [[evidence|証拠|ˈevɪdəns]] for a strong bias was limited. They concluded that nudges work.{{それでも著者は、強い偏りを示す証拠は十分ではないとして、ナッジは有効だと結論した。}}\n\n**Term**: 〈Publication bias〉Studies that find an effect are easier to publish. Studies that find nothing are harder to publish.{{効果が出た研究は発表されやすく、出なかった研究は発表されにくいという偏り。}} So if we collect only published papers, the effect looks larger than it really is.{{発表された論文だけを集めると、効果は実際より大きく見える。}}\n\nIn July 2022, the same journal printed three rebuttals.{{2022年7月、同じ雑誌に反論が3本載った。}} One was by Maier and others. They did not decide [[in advance|前もって|ɪn ədˈvæns]] how strong the bias was. They combined many ways to correct it. Their average was 0.04.{{マイヤー氏らは、偏りの強さを決めつけずに多くの計算方法を組み合わせて直し、平均は0.04だとした。}} For information nudges and reminders, the evidence for no effect was stronger.{{情報を見せる型と、思い出させる型では、効果がないという証拠のほうが強い。}} For nudges that change the structure, they could not decide either way.{{仕組みを変える型は、どちらとも決められなかった。}} However, results differed a lot between studies. So some nudges may still work.{{ただし研究ごとの差は大きく、一部のナッジが効く可能性は残るという。}}\n\nSzaszi and others wrote another rebuttal. They say we should stop asking about the average. We should ask when and where nudges work.{{別の反論を書いたサシ氏らも、平均を問うより、いつ、どこで効くのかを調べるべきだと述べている。}} A 2022 study looked at 126 real experiments run by governments. We read only its summary. On average, the share of people who took action rose by 1.4 [[percentage points|ポイント（パーセントどうしの差）|pərˈsentɪdʒ pɔɪnts]].{{行政が実際に行った126の実験を調べた2022年の研究（要旨だけ確認）では、行動する人の割合は平均1.4ポイントの上昇だった。}} In journal papers, the average was 8.7 points. About 70% of the gap comes from [[publication bias|出版バイアス（効いた研究ほど発表されやすい偏り）|ˌpʌblɪˈkeɪʃən ˈbaɪəs]] and small studies.{{学術誌に載った研究の平均は8.7ポイントで、差の約7割は発表の偏りと人数の少なさで説明できるという。}}\n\nEach study was an experiment with groups chosen by chance. So cause and effect are fairly clear within each one.{{1つ1つの研究はくじで組を分けた実験なので、因果は言いやすい。}} The problem is which studies were published and collected.{{問題は、どの研究が論文になって集められたか、のほうにある。}} Also, the analysis leaves out studies of whole homes, classes or companies.{{また、家庭、学級、会社などのまとまりを単位にした研究は含まれていない。}}\n\nThe Swiss National Science [[Foundation|財団|faʊnˈdeɪʃən]] and the Swiss energy office paid for the original study.{{元の論文の研究費は、スイス国立科学財団とスイスのエネルギー庁が出している。}}\n\n## Lessons for work\n\nThe original paper gives this advice. Change the structure of the choice, instead of adding information.{{元の論文が勧めるのは、情報を足すより、選ぶ仕組みを変えることだ。}} Now add the rebuttals. It is safer to expect a small effect, and one that changes with the situation.{{反論まで合わせて読むと、効いたとしても効果は小さく、場面によって違うと考えておくのが安全になる。}}\n\n**Note**: 〈Claude's view (not in the paper)〉Think of a hotel [[guest|宿泊客|ɡest]] who stays several nights. If rooms are cleaned only on request, that is a nudge using a default.{{ホテルなら、連泊中の清掃を「希望した人だけ」に変えるのが、初期設定を使うナッジにあたる。}} Try it in some rooms first, and compare them with the rest. Then you can see whether it really worked.{{全館で始める前に、一部の客室だけで試して残りと比べれば、本当に効いたかが分かる。}} Do not quietly set a choice that is bad for guests. It can cost you their trust.{{お客さんの得にならないものを黙って選ばせる使い方は、信用を失うもとになるので避けたい。}} You may also read a success story about a big jump in sales. Then ask whether failed cases were published too.{{また「○○で売上が何割増」という成功例を見たら、失敗した例も発表されているかを確かめる習慣が役に立つ。}}"
+ },
+ "charts": [
+  {
+   "after": {
+    "ja": "別の反論を書いた",
+    "en": "Szaszi and others"
+   },
+   "plain": true,
+   "title": {
+    "ja": "偏りの直し方で、平均の効果はここまで変わる",
+    "en": "The average effect depends on how the bias is corrected"
+   },
+   "unit": {
+    "ja": "平均の効果の大きさ d（0.2が小さい、0.5が中くらい）",
+    "en": "Average effect size d (0.2 is small, 0.5 is medium)"
+   },
+   "series": [
+    {
+     "ja": "直す前",
+     "en": "No correction"
+    },
+    {
+     "ja": "中くらいの偏りと仮定",
+     "en": "Medium bias"
+    },
+    {
+     "ja": "強い偏りと仮定",
+     "en": "Strong bias"
+    },
+    {
+     "ja": "マイヤー氏らの計算",
+     "en": "Maier and others"
+    }
+   ],
+   "groups": [
+    {
+     "values": [
+      0.43,
+      0.31,
+      0.08,
+      0.04
+     ]
+    }
+   ],
+   "source": {
+    "ja": "元の論文（訂正後）とマイヤー氏ら（2022年）の数字をもとに作成",
+    "en": "Made for this article from the corrected paper and Maier et al. (2022)"
+   }
+  }
+ ],
+ "paper": {
+  "title": "The effectiveness of nudging: A meta-analysis of choice architecture interventions across behavioral domains",
+  "info": [
+   [
+    "著者",
+    "Stephanie Mertens、Mario Herberz、Ulf J. J. Hahnel、Tobias Brosch（ジュネーブ大学）"
+   ],
+   [
+    "雑誌",
+    "Proceedings of the National Academy of Sciences（PNAS）119巻1号、論文番号e2107346118（査読あり）"
+   ],
+   [
+    "発表",
+    "2021年12月30日公開（2022年1月4日号）。2022年5月に訂正"
+   ],
+   [
+    "読んだ版",
+    "雑誌に載った最終版の全文と訂正の全文。反論はマイヤー氏らとサシ氏らのものを確かめ、もう1本は読んでいない。行政の実験の研究（DellaVigna・Linos、2022年）は要旨だけ。"
+   ],
+   [
+    "資金",
+    "スイス国立科学財団、スイス連邦エネルギー庁"
+   ],
+   [
+    "ライセンス",
+    "CC BY-NC-ND 4.0。論文の図表は載せず、グラフは数字をもとに作った。"
+   ]
+  ],
+  "links": [
+   [
+    "論文（全文無料）",
+    "https://doi.org/10.1073/pnas.2107346118"
+   ],
+   [
+    "訂正",
+    "https://doi.org/10.1073/pnas.2204059119"
+   ],
+   [
+    "反論：マイヤー氏ら",
+    "https://doi.org/10.1073/pnas.2200300119"
+   ],
+   [
+    "反論：サシ氏ら",
+    "https://doi.org/10.1073/pnas.2200732119"
+   ],
+   [
+    "行政の実験を調べた研究（DOI）",
+    "https://doi.org/10.3982/ecta18709"
+   ]
+  ]
+ }
+}
