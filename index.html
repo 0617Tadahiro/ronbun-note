@@ -429,14 +429,14 @@ function closeArticle(){ $("detail").classList.remove("on"); $("bnav").classList
 $("backBtn").onclick=()=>{ if(history.state&&history.state.id)history.back(); else { try{history.replaceState(null,"",location.pathname)}catch(e){} closeArticle(); } };
 window.addEventListener("popstate",e=>{ const id=e.state&&e.state.id; if(id)openArticle(id,false); else if(cur)closeArticle(); });
 let hold=0, hx=0, hy=0;
-const askDel=t=>{ clearTimeout(hold); held=true; const d=$("delBox"); if(d.open)return; $("delText").textContent="『"+t+"』を一覧から削除しますか？"; d.dataset.t=t; d.t0=Date.now(); d.showModal(); };
+const askDel=t=>{ clearTimeout(hold); held=true; const d=$("delBox"); if(d.open)return; $("delText").textContent="『"+t+"』を一覧から削除しますか？"; d.dataset.t=t; d.showModal(); };
 $("list").addEventListener("pointerdown",e=>{ held=false; const b=e.target.closest(".bk"); clearTimeout(hold); if(!b||e.button)return; hx=e.clientX; hy=e.clientY; hold=setTimeout(()=>askDel(b.dataset.book),500); });
 $("list").addEventListener("pointermove",e=>{ if(Math.hypot(e.clientX-hx,e.clientY-hy)>10)clearTimeout(hold); });
 ["pointerup","pointercancel","pointerleave"].forEach(n=>$("list").addEventListener(n,()=>clearTimeout(hold)));
 $("list").addEventListener("contextmenu",e=>{ const b=e.target.closest(".bk"); if(b){e.preventDefault();askDel(b.dataset.book)} });
 $("delNo").onclick=()=>$("delBox").close();
 $("delYes").onclick=()=>{ const d=$("delBox"); d.close(); delBook(d.dataset.t); };
-$("delBox").onclick=e=>{ if(e.target===e.currentTarget&&Date.now()-$("delBox").t0>400)e.currentTarget.close(); };
+$("delBox").onpointerdown=e=>{ if(e.target===e.currentTarget)e.currentTarget.close(); };
 $("undoBtn").onclick=()=>{ gone=gone.filter(x=>x!==lastGone); lsSet(GONE,gone); lastGone=null; render(); undoBar(); };
 $("list").onclick=e=>{ if(held){held=false;return}  const o=e.target.closest("[data-open]")||e.target.closest("[data-id]"); if(o)openArticle(o.dataset.open||o.dataset.id); };
 $("list").onkeydown=e=>{ if(e.key==="Enter"&&e.target.matches("[data-id]"))openArticle(e.target.dataset.id); if(e.key==="Delete"&&e.target.matches("[data-book]"))askDel(e.target.dataset.book); };
