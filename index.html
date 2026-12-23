@@ -363,10 +363,10 @@ async function load(show){
   }catch(e){ if(LIST.length)toast("更新できませんでした"); else $("list").innerHTML='<div class="empty">記事を読み込めませんでした。<br>通信環境を確認して「更新」を押してください。</div>'; }
 }
 function row(a){
-  const s=saved.includes(a.id), r=read.includes(a.id);
+  const r=read.includes(a.id);
   return `<div class="item ${r?"read":""}" data-id="${esc(a.id)}" role="button" tabindex="0"><div class="txt">
     <h3 class="ttl">${esc(a.headline)}</h3><p class="lead">${esc(a.summary)}</p>
-    <div class="sub"><span class="rg">${esc(a.kind)}</span><span>${esc(a.journal)}　${esc(a.year)}</span>${r?"<span>読んだ</span>":""}<button class="save-mini ${s?"on":""}" data-save="${esc(a.id)}">${s?"保存済み":"保存"}</button></div></div></div>`;
+    <div class="sub"><span class="rg">${esc(a.kind)}</span><span>${esc(a.journal)}　${esc(a.year)}</span>${r?"<span>読んだ</span>":""}</div></div></div>`;
 }
 function bookRow(b){
   return `<div class="bk"><span class="st ${b.card?"done":""}">${b.card?"読了":"未読"}</span><h3>『${esc(b.title)}』</h3>
@@ -378,7 +378,7 @@ function render(){
   const el=$("list");
   document.querySelectorAll("#bnav [data-m]").forEach(b=>b.classList.toggle("on",b.dataset.m===mode));
   if(mode==="books"){ el.innerHTML=BOOKS.length?BOOKS.map(bookRow).join(""):'<div class="empty">本はまだありません。</div>'; return; }
-  if(mode==="saved"){ const s=saved.map(id=>LIST.find(a=>a.id===id)).filter(Boolean); el.innerHTML=s.length?s.map(row).join(""):'<div class="empty">まだ保存した記事はありません。<br>記事の「保存」で後から読めます。</div>'; return; }
+  if(mode==="saved"){ const s=saved.map(id=>LIST.find(a=>a.id===id)).filter(Boolean); el.innerHTML=s.length?s.map(row).join(""):'<div class="empty">まだ保存した記事はありません。<br>記事を開いて「保存する」を押すと、ここに並びます。</div>'; return; }
   let w="",h=""; LIST.forEach(a=>{ if(a.week!==w){w=a.week;h+=`<div class="wk">${day(w)}の週</div>`} h+=row(a); });
   el.innerHTML=h||'<div class="empty">記事を準備中です。</div>';
 }
@@ -415,7 +415,7 @@ function flip(k,id){
 function closeArticle(){ $("detail").classList.remove("on"); $("bnav").classList.remove("hide"); document.querySelectorAll(".dhead .langsw").forEach(x=>x.remove()); cur=null; render(); lastY=listY; window.scrollTo(0,listY); }
 $("backBtn").onclick=()=>{ if(history.state&&history.state.id)history.back(); else { try{history.replaceState(null,"",location.pathname)}catch(e){} closeArticle(); } };
 window.addEventListener("popstate",e=>{ const id=e.state&&e.state.id; if(id)openArticle(id,false); else if(cur)closeArticle(); });
-$("list").onclick=e=>{ const s=e.target.closest("[data-save]"); if(s){flip("s",s.dataset.save);return} const o=e.target.closest("[data-open]")||e.target.closest("[data-id]"); if(o)openArticle(o.dataset.open||o.dataset.id); };
+$("list").onclick=e=>{ const o=e.target.closest("[data-open]")||e.target.closest("[data-id]"); if(o)openArticle(o.dataset.open||o.dataset.id); };
 $("list").onkeydown=e=>{ if(e.key==="Enter"&&e.target.matches("[data-id]"))openArticle(e.target.dataset.id); };
 $("bnav").onclick=e=>{ const b=e.target.closest("[data-m]"); if(b){mode=b.dataset.m;render();window.scrollTo(0,0)} };
 $("reload").onclick=()=>load(true);
