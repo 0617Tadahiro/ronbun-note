@@ -201,6 +201,7 @@
   .bars .bx{display:flex;align-items:center;gap:7px}
   .bars i{display:block;height:18px;background:#b9c2cc;flex:none}.bars .sp i{background:var(--navy)}
   .bars b{font-size:14px;color:#333;font-variant-numeric:tabular-nums;white-space:nowrap}.bars em{font-style:normal;font-size:12px;color:#777}
+  .bars svg{display:block;width:100%;max-width:440px;height:auto;font-size:13px;margin:0 0 6px}
   .bars figcaption{font-size:12px;color:#777;line-height:1.6}
   .shared .ritem p+p{margin-top:6px}.shared .tie{color:#555!important;font-size:14.5px!important}
   .shared .lk a{display:block;font-size:14px;color:#2d5a9a;padding:5px 0}
@@ -398,7 +399,17 @@ function render(){
   el.innerHTML=h||'<div class="empty">記事を準備中です。</div>';
 }
 /* 論文の数字から自作したグラフ。chart.after で始まる段落の後ろに入れる */
+function lineHTML(c,en){
+  const t=x=>esc(x[en?"en":"ja"]), W=350, H=196, L=26, Rr=en?94:86, T=20, B=42, g=c.groups, xs=g.map(k=>k.x), x0=Math.min(...xs), x1=Math.max(...xs);
+  const hi=Math.max(...g.flatMap(k=>k.values))*1.12, X=v=>L+(v-x0)/(x1-x0)*(W-L-Rr), Y=v=>H-B-v/hi*(H-B-T);
+  const col=["#8a96a3","var(--navy)"];
+  return `<figure class="bars"><p class="bt">${t(c.title)}</p><p class="bs">${t(c.unit)}</p><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${t(c.title)}"><path d="M${L-14} ${H-B}H${W-Rr+14}" stroke="#ccc"/>`+
+    g.map(k=>`<text x="${X(k.x)}" y="${H-B+18}" text-anchor="middle" fill="#333">${k.x}</text><text x="${X(k.x)}" y="${H-B+34}" text-anchor="middle" fill="#777" font-size="11">${t(k.label)}</text>`).join("")+
+    c.series.map((q,i)=>`<path d="M${g.map(k=>X(k.x)+" "+Y(k.values[i])).join("L")}" fill="none" stroke="${col[i]}" stroke-width="2.5"/>`+g.map(k=>{ const up=k.values[i]>=Math.max(...k.values); return `<circle cx="${X(k.x)}" cy="${Y(k.values[i])}" r="4" fill="${col[i]}"/><text x="${X(k.x)}" y="${Y(k.values[i])+(up?-9:18)}" text-anchor="middle" font-weight="700" fill="#333">${k.values[i]}</text>`; }).join("")+
+      `<text x="${X(x1)+12}" y="${Y(g[g.length-1].values[i])+4}" fill="${i?col[i]:"#5f6b77"}">${t(q)}</text>`).join("")+`</svg><figcaption>${t(c.source)}</figcaption></figure>`;
+}
 function chartHTML(c,en){
+  if(c.type==="line")return lineHTML(c,en);
   const t=x=>esc(x[en?"en":"ja"]), max=Math.max(...c.groups.flatMap(g=>g.values.map(Math.abs)),c.plain?0:1), plus=v=>c.plain||v<=0?"":"+";
   return `<figure class="bars"><p class="bt">${t(c.title)}</p><p class="bs">${t(c.unit)}</p>`+c.groups.map(g=>`<div class="bg">${g.label?`<p class="bl">${t(g.label)}</p>`:""}`+
     g.values.map((v,i)=>`<div class="br ${i||!g.label?"sp":""}"><span>${t(c.series[i])}</span><span class="bx"><i style="width:${Math.max(v,0)/max*58}%"></i><b>${v<0?"−":plus(v)}${Math.abs(v).toLocaleString("en-US")}</b>${g.unclear&&g.unclear[i]?`<em>${en?"no clear difference":"はっきりした差なし"}</em>`:""}</span></div>`).join("")+`</div>`).join("")+`<figcaption>${t(c.source)}</figcaption></figure>`;

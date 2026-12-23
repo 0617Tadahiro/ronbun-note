@@ -23,7 +23,7 @@
     "ja": "その後、著者らは2017年に",
     "en": "In 2017, the authors studied"
    },
-   "plain": true,
+   "type": "line",
    "title": {
     "ja": "一部はやめられたが、差は残った",
     "en": "Some methods were dropped, but the gap stayed"
@@ -44,9 +44,10 @@
    ],
    "groups": [
     {
+     "x": 2008,
      "label": {
-      "ja": "始める前（2008年）",
-      "en": "Before (2008)"
+      "ja": "始める前",
+      "en": "Before"
      },
      "values": [
       28,
@@ -54,9 +55,10 @@
      ]
     },
     {
+     "x": 2011,
      "label": {
-      "ja": "最初の調査の終わり（2011年）",
-      "en": "End of the first study (2011)"
+      "ja": "最初の調査",
+      "en": "First study"
      },
      "values": [
       40,
@@ -64,9 +66,10 @@
      ]
     },
     {
+     "x": 2017,
      "label": {
-      "ja": "再び調べたとき（2017年）",
-      "en": "Second study (2017)"
+      "ja": "追跡調査",
+      "en": "Follow-up"
      },
      "values": [
       32,
