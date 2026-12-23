@@ -1,0 +1,31 @@
+#!/usr/bin/env python3
+"""公開前の点検。python3 tools/check.py で全記事を調べる。問題があれば PROB を出して終了コード1。"""
+import json, os, re, sys
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(R, "tools"))
+from en_check import check_en, HEADS
+L = lambda p: json.load(open(os.path.join(R, p), encoding="utf-8"))
+bad = []
+arts, books = L("articles.json")["articles"], L("books.json")["books"]
+ids = [a["id"] for a in arts]
+for k in ("id", "doi"):
+    v = [a[k] for a in arts if a.get(k)]
+    bad += ["%s が重なっている: %s" % (k, x) for x in set(v) if v.count(x) > 1]
+files = {f[:-5] for f in os.listdir(os.path.join(R, "articles")) if f.endswith(".json")}
+bad += ["一覧と本文ファイルが合わない: %s" % x for x in files ^ set(ids)]
+for h in arts:
+    if h["id"] not in files: continue
+    a = L("articles/%s.json" % h["id"]); b = a["body"]
+    bad += ["%s: %s" % (h["id"], x) for x in check_en(a)]
+    bad += ["%s: 一覧と本文で %s が違う" % (h["id"], k) for k in h if h[k] != a.get(k)]
+    if re.findall(r"^## (.+)$", b, re.M) != list(HEADS): bad.append(h["id"] + ": 見出しの並びが決まりと違う")
+    n = len(re.sub(r"\s|\*\*", "", re.sub(r"^## .*$", "", b, flags=re.M)))
+    print(h["id"], "本文%d字" % n)
+    if not 2400 <= n <= 3100: bad.append("%s: 本文 %d字（2,500〜3,000字）" % (h["id"], n))
+    for c in a.get("charts", []):
+        if not any(l.startswith(c["after"]["ja"]) for l in b.split("\n")): bad.append(h["id"] + ": グラフの位置が見つからない")
+t = [x["title"] for x in books]
+bad += ["本が重なっている: " + x for x in set(t) if t.count(x) > 1]
+bad += ["本『%s』のつながる論文が無い: %s" % (x["title"], l["id"]) for x in books for l in x["links"] if l["id"] not in ids]
+for x in bad: print("PROB", x)
+print("問題 %d件" % len(bad)); sys.exit(bool(bad))
