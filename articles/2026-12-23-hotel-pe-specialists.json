@@ -87,26 +87,6 @@
    }
   }
  ],
- "news": [
-  {
-   "app": "読書カード新聞",
-   "date": "2026-12-20",
-   "headline": "リーガロイヤル大阪、関電・三井住友銀系が取得　カナダ系ファンドは出口",
-   "why": "ファンドが改装して3年あまりで売った例。論文では、ファンドがホテルを持つ期間は平均5.0年だった。",
-   "app_url": "https://0617tadahiro.github.io/reading-cards/news/",
-   "source_name": "三井住友銀行・関西電力の発表（PDF）",
-   "source_url": "https://www.smbc.co.jp/news/pdf/j20261218_01.pdf"
-  },
-  {
-   "app": "Hotel Insight",
-   "date": "2026-12-11",
-   "headline": "家主から損益を負う側へ　ギリシャの1,316室、北欧勢に15年運営委託",
-   "why": "持ち主が「貸すだけ」から運営の損益に関わる側へ移る話。専門型の「運営に手を入れて稼ぐ」考え方と近い。",
-   "app_url": "https://0617tadahiro.github.io/mybiz-news-data/hotel/",
-   "source_name": "Fortune Greece",
-   "source_url": "https://www.fortunegreece.com/article/premia-exagora-3-xenodoxeion-akti-se-rodo-kai-ko-enanti-2338-ekat-evro/"
-  }
- ],
  "paper": {
   "title": "Specialization and performance in private equity: Evidence from the hotel industry",
   "info": [
