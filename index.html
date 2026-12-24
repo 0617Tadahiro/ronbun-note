@@ -49,7 +49,10 @@
   .detail{display:none;background:#fff;position:fixed;inset:0;overflow-y:auto;z-index:60;-webkit-overflow-scrolling:touch}
   .detail.on{display:block}
   .dhead{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line);padding:calc(env(safe-area-inset-top) + 10px) 12px 10px;display:flex;align-items:center;gap:8px}
-  .back{border:0;background:#f0f2f5;border-radius:10px;padding:8px 13px;font-size:14px;font-weight:700;cursor:pointer}
+  .back{display:flex;align-items:center;justify-content:center;width:44px;height:40px;margin:-4px 0 -4px -8px;padding:0;border:0;background:none;color:var(--ink,#222);cursor:pointer;-webkit-tap-highlight-color:transparent}
+  .back::before{content:"";width:11px;height:11px;margin-left:5px;border-left:2.2px solid currentColor;border-bottom:2.2px solid currentColor;transform:rotate(45deg)}
+  .detail{touch-action:pan-y pinch-zoom}
+  .detail.slide{box-shadow:-10px 0 26px rgba(0,0,0,.18);will-change:transform}
   .dwrap{max-width:720px;margin:0 auto;padding:0 0 60px}
   .dimg{width:100%;height:220px;object-fit:cover;display:block;background:#e6e9ee}
   .dph{width:100%;height:170px;display:flex;align-items:flex-end;padding:16px;color:#fff}
@@ -248,7 +251,7 @@
 </header>
 <div class="list" id="list"></div>
 <div class="detail" id="detail">
-  <div class="dhead"><button class="back" id="backBtn">一覧へ戻る</button></div>
+  <div class="dhead"><button class="back" id="backBtn" aria-label="戻る"></button></div>
   <div class="dwrap" id="detailBody"></div>
 </div>
 <div class="bnav" id="bnav">
@@ -527,8 +530,23 @@ function flip(k,id){
   if(k==="s"){saved=N;lsSet("ronbun_saved_v1",N);toast(on?"保存しました":"保存を解除しました")} else {read=N;lsSet("ronbun_read_v1",N);toast(on?"「読んだ」にしました":"「読んだ」を取り消しました")}
   marks2(); render();
 }
-function closeArticle(){ wpClose(); $("detail").classList.remove("on"); $("bnav").classList.remove("hide"); document.querySelectorAll(".dhead .langsw").forEach(x=>x.remove()); cur=null; render(); lastY=listY; window.scrollTo(0,listY); }
+function closeArticle(){ wpClose(); $("detail").classList.remove("on"); slideReset(); $("bnav").classList.remove("hide"); document.querySelectorAll(".dhead .langsw").forEach(x=>x.remove()); cur=null; render(); lastY=listY; window.scrollTo(0,listY); }
 $("backBtn").onclick=()=>{ if(history.state&&history.state.id)history.back(); else { try{history.replaceState(null,"",location.pathname)}catch(e){} closeArticle(); } };
+/* 記事を右へスライドすると戻る（3つのアプリで同じ作り）。縦に動かし始めた指では動かさない */
+function slideReset(){ const d=document.getElementById("detail"); d.classList.remove("slide"); d.style.transition=d.style.transform=""; }
+(function(){
+  const d=document.getElementById("detail"); let sx=0, sy=0, st=0, dx=0, m="none";
+  const sideways=el=>{ for(;el&&el!==d;el=el.parentElement){ if(/(auto|scroll)/.test(getComputedStyle(el).overflowX)&&el.scrollWidth>el.clientWidth+2) return true; } return false; };
+  const put=(x,anim)=>{ d.style.transition=anim?"transform .2s ease-out":"none"; d.style.transform="translateX("+x+"px)"; };
+  d.addEventListener("touchstart",e=>{ if(m==="done") return; m="none"; if(e.touches.length!==1||sideways(e.target)) return; const t=e.touches[0]; sx=t.clientX; sy=t.clientY; st=Date.now(); dx=0; m=""; },{passive:true});
+  d.addEventListener("touchmove",e=>{ if(m==="done"){ if(e.cancelable) e.preventDefault(); return; } if(m==="none") return; const t=e.touches[0], x=t.clientX-sx, y=t.clientY-sy;
+    if(!m){ if(Math.abs(x)<10&&Math.abs(y)<10) return; if(e.touches.length>1||x<0||x<Math.abs(y)*1.4){ m="none"; return; } m="h"; wpClose(); d.classList.add("slide"); }
+    if(e.cancelable) e.preventDefault(); dx=Math.max(0,x); put(dx,false); },{passive:false});
+  const end=ok=>{ if(m!=="h"){ if(m!=="done") m="none"; return; }
+    if(ok&&(dx>innerWidth*.3||(dx>40&&Date.now()-st<260))){ m="done"; put(innerWidth,true); setTimeout(()=>{ m="none"; document.getElementById("backBtn").click(); setTimeout(()=>{ if(d.classList.contains("slide")) slideReset(); },600); },200); }
+    else { m="none"; put(0,true); setTimeout(()=>{ if(m!=="h") slideReset(); },210); } };
+  d.addEventListener("touchend",()=>end(true),{passive:true}); d.addEventListener("touchcancel",()=>end(false),{passive:true});
+})();
 window.addEventListener("popstate",e=>{ const id=e.state&&e.state.id; if(id)openArticle(id,false); else if(cur)closeArticle(); });
 let hold=0, hx=0, hy=0;
 const askDel=t=>{ clearTimeout(hold); held=true; const d=$("delBox"); if(d.open)return; $("delText").textContent="『"+t+"』を一覧から削除しますか？"; d.dataset.t=t; d.showModal(); };
