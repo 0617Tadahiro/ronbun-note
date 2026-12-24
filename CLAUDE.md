@@ -7,6 +7,7 @@
 - `articles.json` … 全記事の一覧（新しい順）。`articles/<id>.json` … 記事1本。過去の記事は消さない
 - `books.json` … 本の一覧。`en_style.md` … 英語版の決まり
 - `tools/check.py` … 公開前に必ず通す。`tools/en_check.py` … 英語版だけの確認。`tools/article.py` … 日本語と英語を組で書いた原稿から記事のJSONを作る
+- 英語版の操作（2026-12-24から。読書カード新聞・Hotel Insight と同じ作りなので、直すときは3つともそろえる）：単語をタップすると辞書の意味が小窓に出る。文を長押し（パソコンは右クリック）すると、下に日本語の文が出る。どちらも、画面のどこを押しても消える。辞書 `dict/` は 0617Tadahiro/reading-cards の `tools/dict_build.py` で作ったもので、ここでは直さない（足したい語は reading-cards の `tools/dict_terms.txt` に書いて作り直し、index.html の `./dict/…?v=` を上げる）
 
 ## 論文の選び方
 - 週5本。目安は有名な論文2本、ここ1〜2年の新しい論文2本、その週のトレンド1本。1〜2本はホテル・不動産・ファンド

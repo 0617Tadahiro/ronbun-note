@@ -1,6 +1,6 @@
 """記事の原稿を日本語と英語の組で書き、articles/<id>.json にする。
 S=[H(見出し), P((日本語,英語),...), T(用語,英語名,(日,英)...), N(題,英題,(日,英)...)] を作り save() を呼ぶ。{{もとの日本語}} は自動で付く。
-G={"語":("意味","発音記号")} は、最初に出てくる所に意味を付ける。一覧（articles.json）と books.json は別に足す。"""
+G={"語":("意味","発音記号")} は、最初に出てくる所に意味を付ける（その論文だけの特別な意味の語だけ。ふつうは空でよい）。一覧（articles.json）と books.json は別に足す。"""
 import json,re,os
 H=lambda j:("h",j,"",[]); P=lambda *s:("p","","",list(s))
 T=lambda j,e,*s:("t",j,e,list(s)); N=lambda j,e,*s:("n",j,e,list(s))

@@ -6,14 +6,14 @@
   ほかのスクリプトからは check_en(記事, レベル) を呼ぶ（問題のリストを返す）。
 レベルは en_style.md の「現在のレベル: N」を読む。
 決まりは en_style.md。全記事に en を付け、日本語の本文の見出し・用語・補足の箱を同じ数だけ英語にする。
-英文のまとまりごとに、もとの日本語の文をそのまま {{ }} で後ろに付ける（アプリで英文をタップすると出る）。
+英文のまとまりごとに、もとの日本語の文をそのまま {{ }} で後ろに付ける（アプリで英文を長押し・右クリックすると出る）。
 問題があれば PROB 行を出して終了コード1。
 """
 import json, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-# レベルごと：1文の平均語数の上限, 1文の最長, 100語あたりの意味を付ける語の数（下限, 上限）
-LEVELS = {1: (15, 26, 2.0, 5.0), 2: (20, 32, 1.0, 2.5), 3: (25, 40, 0.8, 2.0), 4: (30, 50, 0.4, 1.5)}
+# レベルごと：1文の平均語数の上限, 1文の最長
+LEVELS = {1: (15, 26), 2: (20, 32), 3: (25, 40), 4: (30, 50)}
 HEADS = {"結論": "Conclusion", "論文の背景": "Background of the paper", "問いとデータ": "Question and data",
          "分析の方法": "Method", "明らかになったこと": "Findings",
          "結果の確かさ": "How sure are the results?", "実務への示唆": "Lessons for work"}
@@ -88,7 +88,7 @@ def check_en(a, lv=None):
     n = len(words(plain(body)))
     if n < 120:
         p.append("英語が %d語しかない（本文全体を英語にする）" % n)
-    avg_max, long_max, glo, ghi = LEVELS.get(lv, LEVELS[1])
+    avg_max, long_max = LEVELS.get(lv, LEVELS[1])
     ss = [len(words(s)) for para in plain(body).split("\n") for s in sentences(para)]
     if ss:
         avg = sum(ss) / len(ss)
@@ -97,9 +97,6 @@ def check_en(a, lv=None):
         longs = [x for x in ss if x > long_max]
         if longs:
             p.append("長すぎる文が%d個（%s語。レベル%dは%d語まで）" % (len(longs), ",".join(map(str, longs[:4])), lv, long_max))
-    per = len(gl) * 100 / max(n, 1)
-    if per < glo * 0.7 or per > ghi * 1.4:
-        p.append("意味を付けた語 %d個＝100語あたり%.1f（レベル%dは%.1f〜%.1f）" % (len(gl), per, lv, glo, ghi))
     for y in set(re.findall(r"\b(19\d\d|20\d\d)\b", plain(b))):
         if y not in jb:
             p.append("年 %s が日本語の本文に無い（数字を確かめる）" % y)
