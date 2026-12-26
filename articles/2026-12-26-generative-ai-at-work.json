@@ -1,0 +1,152 @@
+{
+ "id": "2026-12-26-generative-ai-at-work",
+ "week": "2026-12-20",
+ "headline": "生成AIで客対応が15%速く　伸びたのは新人、ベテランは質が低下",
+ "summary": "担当者5,172人と約300万件のやりとりを追った研究。2か月目の新人が半年の先輩に追いついた一方、できる人の答えの質はわずかに下がった。AIが止まったときの記録から、力がついたのかも調べている。",
+ "fields": [
+  "AIと仕事",
+  "組織とリーダーシップ"
+ ],
+ "kind": "新しい論文",
+ "journal": "The Quarterly Journal of Economics",
+ "year": "2025年",
+ "doi": "10.1093/qje/qjae044",
+ "body": "## 結論\n\n客の質問に文字で答える担当者に、返事の案を出す生成AIを使ってもらうと、1時間に解決できる件数が平均15%増えた。伸びたのは、経験の浅い人と成績の低い人だった。もともと成績の良い人は速さがほとんど変わらず、答えの質がわずかに下がった。1つの会社の1つの仕事での結果で、世の中全体の雇用が増えるか減るかを調べたものではない。\n\n## 論文の背景\n\n著者は、スタンフォード大学のエリック・ブリニョルフソン氏と、マサチューセッツ工科大学（MIT）のダニエル・リー氏、リンジー・レイモンド氏。経済学で最も評価の高い雑誌の一つ、The Quarterly Journal of Economicsの2025年5月号に載った。査読を通っていて、誰でも無料で読める。実際の職場で、5,000人を超える担当者を追った早い時期の研究なので選んだ。\n\n**補足**：〈著者のエリック・ブリニョルフソン氏とはどんな人か〉情報技術が会社の生産性や働き方をどう変えるかを、長く研究してきた経済学者。スタンフォード大学のデジタル経済研究所の所長で、アンドリュー・マカフィー氏との共著『ザ・セカンド・マシン・エイジ』で広く知られる。企業のAI活用を助ける会社、ワークヘリックスの共同創業者でもある。AIが広まると利益を得る立場にいることは、知っておきたい。\n\n### これまでの技術は、できる人を助けてきた\n\nコンピューターが得意なのは、手順をはっきり書ける作業だった。データの入力や帳簿づけは機械に置き換わり、機械を使いこなす分析や企画の仕事は、かえって求められるようになった。経済学では、情報技術は技能の高い人の味方で、賃金の差を広げてきた、という見方が主流になった。\n\n生成AIは、仕組みが違う。手順を教えなくても、大量の例から、うまくいくやり方を自分で見つける。怒っている客をどうなだめるか、どの順番で質問するかといった、本人も言葉にしにくいこつまで学べる可能性がある。そうであれば、助かるのは、こつをまだ知らない人かもしれない。\n\nしかし、それまでの証拠はまちまちだった。文章を書く、プログラムを組むといった実験では、AIを使うと速くなった。一方、100を超える実験をまとめた分析では、人とAIを組み合わせた成績は、人だけ、AIだけのうち良いほうに、平均で負けていた。この論文は、本物の職場で、何か月にもわたって何が起きるかを確かめた点が新しい。\n\n## 問いとデータ\n\n問いは「生成AIの助けがあると、働く人の成績はどう変わり、だれが得をするのか」。舞台は、小さな会社向けに業務用ソフトを売る米国の大企業だ。会社の名前は明かしていない。担当者5,172人の、約300万件のやりとりを使った。89%は米国の外で働き、多くはフィリピンにいる。\n\n### 1件に40分かかる仕事\n\n担当者は、給与の計算や税金、ログインできないといった質問に、文字のやりとりで答える。1件に平均40分かかり、その多くは、本当の原因を探る時間だ。客にどなられることも多く、この業界では、毎年6割の人が辞めるという推計もある。上司の指導は週に1度で、「対応が長い」と数字を注意されるだけのことも多かった。AIが入ったのは、おもに2020年の秋から2021年にかけての冬で、ChatGPTが公開される前にあたる。\n\n### AIは案を出すだけで、決めるのは人\n\nAIは、客とのやりとりを見ながら、担当者の画面に返事の案と、役に立つ社内の資料を出す。客には見えない。使うか、直すか、無視するかは担当者が決める。成績の良い担当者のやりとりを重く見て学ばせてあり、よくある案の一つは「すぐ直せるようお手伝いします」といった、安心させる言葉だ。例が少なくて学べていない話題では、何も出さない。\n\n## 分析の方法\n\nAIは、全員に同時には配られなかった。使い方の研修ができる人が2人しかおらず、予算にも限りがあったためだ。同じチームでも、早く使い始めた人と遅い人、最後まで使わなかった人がいる。この時期のずれを使い、同じ人の前後の変化を、同じ時期にまだ使っていない人の変化と比べた。本人の力、勤めた長さ、忙しい月かどうかの違いは、計算で取り除いている。\n\nだれに先に使わせるかは上司が決めたので、できる人が先に選ばれた可能性がある。実際、使った人は、使う前から少し成績が良かった。チームで最初に入った日だけを使う計算など、別の方法でも確かめ、伸びるという結論は変わらなかった。\n\n## 明らかになったこと\n\n### 1時間に解決する件数が15%増えた\n\nAIを使い始めた最初の月から成績は上がり、効果は最後まで続いた。内訳を見ると、1件にかかる時間が約9%短くなり、同時に相手をする客の数が増えている。解決できた割合と、客への調査で測った満足度は、ほとんど変わらなかった。平均で見れば、速くなった分だけ雑になったわけではない。\n\n### 2か月目の新人が、半年の先輩に追いついた\n\n5つに分けた成績のうち、いちばん下の組は36%伸びた。いちばん上の組は、はっきりした伸びがない。勤めた長さで見ても、入って1か月未満の人が最も伸び、1年を超えた人には効果が見られなかった。\n\n新人は最初、1時間に1.8件ほど解決する。AIなしでは、2.5件に届くまでに8〜10か月かかった。入社したときからAIがある人は、2か月で2.5件に届いている。\n\n### できる人は、質が少し下がった\n\n成績の良い組では、解決できた割合と客の満足度が、わずかだが下がった。著者は、AIの案が気を散らすか、自分で考えるより楽な案に乗ってしまうからではないか、と見る。それでも、できる人がAIの案を使う割合は、時間がたつほど上がっていった。この人たちのやりとりは、AIに学ばせる手本でもある。手本を作る人が考えなくなると、将来のAIの質が落ちるおそれがある、と論文は指摘する。\n\n### AIが止まっても、速いままだった\n\nAIに頼っているだけなのか、本人の力がついたのか。著者は、システムの故障でAIが止まった時間を調べた。たとえば2020年9月10日の朝は、技術者の試験が原因でシステムが止まり、ほとんどの案が出なくなった。\n\n使い始めて1か月の人は、AIが止まると、前とあまり変わらない速さに戻った。3か月使った人は、AIがなくても前より速かった。速いままだったのは、ふだんからAIの案をよく使っていた人で、無視しがちだった人には変化がない。案を試し、客の反応を見ることで、こつを覚えたのだろうと著者は考えている。ただ、故障はめったに起きないので、この部分の数字は不確かさが大きい。\n\n### いちばん効いたのは、ときどき来る質問\n\nよくある給与やログインの質問では、時間は約10%短くなった。効果が最も大きかったのは、ときどき来る質問で、約14%短くなっている。よくある質問は、担当者がもう答えを知っている。めったに来ない質問は、AIも例が足りない。AIがいちばん賢い場面と、いちばん役に立つ場面は同じではない、ということになる。\n\n### 客がやさしくなり、辞める新人が減った\n\n客の言葉づかいは、はっきり穏やかになった。「上司を出してほしい」と言われる割合も、約25%減っている。入って半年未満の人が辞める割合は、約4割低かった。ただし、辞める割合については、長く勤めそうな人を選んでAIを使わせた可能性が残り、著者も慎重に見るよう求めている。\n\n## 結果の確かさ\n\n300万件という記録の多さと、いくつもの計算方法で確かめた点は、この論文の強みだ。弱いのは、くじで分けた実験ではない点にある。本格的に広める前に約50人で、くじを使った試験も行われたが、比べる側の記録が残っていなかった。\n\nAIも仕事も一つだけなので、ほかの仕事に15%という数字を当てはめることはできない。製品や質問の種類が安定している職場だったことも、有利に働いたかもしれない。変化の速い分野では、古いやり方を広めてしまうおそれもある。使われたのは2020年ごろの古いAI（GPT-3）で、今のAIなら結果は違うかもしれない。研究費は、スタンフォード大学のデジタル経済研究所が出した。\n\n### 仕事は減るのか\n\nこの論文は、給料や採用がどう変わったかを調べられていない。単純に計算すると、同じ数の質問に、12%少ない労働時間で答えられることになる。人を減らすかもしれないし、待ち時間が短くなって質問する客が増え、かえって人が要るかもしれない。論文は、どちらになるかは分からないとしている。件数に応じた報酬も、目標が引き上げられれば、長くは増えないかもしれない。\n\n### 日本ではどうか\n\n日本では、横浜のタクシー運転手の研究がある。東京大学などの研究者が、客が見つかりやすい道を教えるAIの効果を調べ、2025年に査読のある雑誌Management Scienceで発表した。客を探す時間は平均で約5%短くなった。伸びたのは成績の低い運転手で、約7%。成績の良い運転手には、ほとんど効果がなかった。文章を作るAIではないが、差を縮めるという結果は同じ方向を向いている。一方で、助かるはずの成績の低い運転手の多くが、このAIを使っていなかった。配っただけでは広まらない、という注意になる。\n\n## 実務への示唆\n\n論文から読み取れるのは、この種のAIは、できる人のやり方を、ほかの人に素早く伝える道具として効くという点だ。新人の多い職場、人がよく辞める職場ほど、得るものが大きい。ベテランに同じ使い方を求めても、速くならず、質が落ちることがある。手本を作っている人の働きを、件数だけで測らないことも大切になる。\n\n**補足**：〈Claudeの考え（論文には書かれていない）〉ホテルなら、予約や問い合わせのメール、口コミへの返事が、この論文の仕事に近い。よく似た質問が多く、過去のやりとりが文字で残り、新人の入れ替わりも多いからだ。始めるなら、返事のうまい人のやりとりを集めて手本にし、送る前に必ず人が確かめる形がよさそうだ。\n\n**補足**：〈Claudeの考え（続き）：効いたかどうかの測り方〉全員に一度に配らず、店や組ごとに時期をずらすと、この論文と同じ方法で効果を測れる。平均だけを見ず、新人とベテランを分けて、速さと質の両方を確かめたい。",
+ "en": {
+  "level": 1,
+  "headline": "AI helped support staff solve 15% more, mostly the new ones",
+  "body": "## Conclusion\n\nSome workers answer customers' questions by online chat. When they got an AI tool that suggests replies, they solved 15% more problems an hour on average.{{客の質問に文字で答える担当者に、返事の案を出す生成AIを使ってもらうと、1時間に解決できる件数が平均15%増えた。}} The gains went to workers with little experience or low results.{{伸びたのは、経験の浅い人と成績の低い人だった。}} The best workers did not get much faster, and the quality of their answers fell slightly.{{もともと成績の良い人は速さがほとんど変わらず、答えの質がわずかに下がった。}} This is one job at one company. The study does not show whether AI raises or lowers employment as a whole.{{1つの会社の1つの仕事での結果で、世の中全体の雇用が増えるか減るかを調べたものではない。}}\n\n## Background of the paper\n\nThe authors are Erik Brynjolfsson of Stanford University, and Danielle Li and Lindsey Raymond of MIT.{{著者は、スタンフォード大学のエリック・ブリニョルフソン氏と、マサチューセッツ工科大学（MIT）のダニエル・リー氏、リンジー・レイモンド氏。}} The paper appeared in 2025 in The Quarterly Journal of Economics, one of the top journals in economics. It passed peer review, and anyone can read it for free.{{経済学で最も評価の高い雑誌の一つ、The Quarterly Journal of Economicsの2025年5月号に載った。査読を通っていて、誰でも無料で読める。}} We chose it because it is an early study of a real workplace, with more than 5,000 workers.{{実際の職場で、5,000人を超える担当者を追った早い時期の研究なので選んだ。}}\n\n**Note**: 〈Who is Erik Brynjolfsson?〉He is an economist. He has long studied how information technology changes companies and work.{{情報技術が会社の生産性や働き方をどう変えるかを、長く研究してきた経済学者。}} He leads the Digital Economy Lab at Stanford. He is well known for \"The Second Machine Age,\" a book he wrote with Andrew McAfee.{{スタンフォード大学のデジタル経済研究所の所長で、アンドリュー・マカフィー氏との共著『ザ・セカンド・マシン・エイジ』で広く知られる。}} He also co-founded Workhelix, a company that helps firms use AI. So he may gain if AI spreads. It is good to know this.{{企業のAI活用を助ける会社、ワークヘリックスの共同創業者でもある。AIが広まると利益を得る立場にいることは、知っておきたい。}}\n\n### Earlier technology helped skilled workers\n\nComputers were good at tasks with clear steps.{{コンピューターが得意なのは、手順をはっきり書ける作業だった。}} They replaced data entry and bookkeeping. At the same time, companies wanted more people for analysis and planning.{{データの入力や帳簿づけは機械に置き換わり、機械を使いこなす分析や企画の仕事は、かえって求められるようになった。}} So most economists came to think that information technology helps skilled workers and makes wage gaps wider.{{経済学では、情報技術は技能の高い人の味方で、賃金の差を広げてきた、という見方が主流になった。}}\n\nGenerative AI works in a different way.{{生成AIは、仕組みが違う。}} Nobody has to teach it the steps. It finds what works from a large number of examples.{{手順を教えなくても、大量の例から、うまくいくやり方を自分で見つける。}} It may even learn skills that people cannot easily explain. For example, how do you calm an angry customer? What should you ask first?{{怒っている客をどうなだめるか、どの順番で質問するかといった、本人も言葉にしにくいこつまで学べる可能性がある。}} If so, it may help people who do not have these skills yet.{{そうであれば、助かるのは、こつをまだ知らない人かもしれない。}}\n\nBut earlier evidence was mixed.{{しかし、それまでの証拠はまちまちだった。}} In experiments on writing and coding, people worked faster with AI.{{文章を書く、プログラムを組むといった実験では、AIを使うと速くなった。}} But one analysis put together more than 100 experiments. On average, people working with AI did worse than the better of the two alone.{{一方、100を超える実験をまとめた分析では、人とAIを組み合わせた成績は、人だけ、AIだけのうち良いほうに、平均で負けていた。}} This paper is new because it followed a real workplace for many months.{{この論文は、本物の職場で、何か月にもわたって何が起きるかを確かめた点が新しい。}}\n\n## Question and data\n\nThe question is this. When workers get help from generative AI, how do their results change, and who gains?{{問いは「生成AIの助けがあると、働く人の成績はどう変わり、だれが得をするのか」。}} The setting is a large U.S. company that sells business software to small firms. The authors do not name it.{{舞台は、小さな会社向けに業務用ソフトを売る米国の大企業だ。会社の名前は明かしていない。}} They used about three million chats by 5,172 workers.{{担当者5,172人の、約300万件のやりとりを使った。}} Of these workers, 89% were outside the U.S., mostly in the Philippines.{{89%は米国の外で働き、多くはフィリピンにいる。}}\n\n### Each chat takes 40 minutes\n\nThe workers answer questions about payroll, taxes and login trouble by chat.{{担当者は、給与の計算や税金、ログインできないといった質問に、文字のやりとりで答える。}} One chat takes 40 minutes on average. Much of that time goes into finding the real cause.{{1件に平均40分かかり、その多くは、本当の原因を探る時間だ。}} Customers often get angry. By one estimate, 60% of workers in this industry leave every year.{{客にどなられることも多く、この業界では、毎年6割の人が辞めるという推計もある。}} Managers gave advice once a week. Often they only said that the chats were too long.{{上司の指導は週に1度で、「対応が長い」と数字を注意されるだけのことも多かった。}} The AI tool was introduced mainly from fall 2020 to winter 2021. This was before ChatGPT came out.{{AIが入ったのは、おもに2020年の秋から2021年にかけての冬で、ChatGPTが公開される前にあたる。}}\n\n### The AI suggests, and the person decides\n\nThe AI watches the chat. It shows the worker possible replies and useful company documents.{{AIは、客とのやりとりを見ながら、担当者の画面に返事の案と、役に立つ社内の資料を出す。}} The customer cannot see this.{{客には見えない。}} The worker decides whether to use, change or ignore them.{{使うか、直すか、無視するかは担当者が決める。}} The AI learned mostly from chats by the best workers. It often suggests kind words, such as saying that the worker is happy to help fix the problem soon.{{成績の良い担当者のやりとりを重く見て学ばせてあり、よくある案の一つは「すぐ直せるようお手伝いします」といった、安心させる言葉だ。}} If it has too few examples of a topic, it shows nothing.{{例が少なくて学べていない話題では、何も出さない。}}\n\n## Method\n\nThe company did not give the AI to everyone at the same time.{{AIは、全員に同時には配られなかった。}} Only two people could give the training, and the budget was limited.{{使い方の研修ができる人が2人しかおらず、予算にも限りがあったためだ。}} So even in one team, some workers started early, some started late, and some never got it.{{同じチームでも、早く使い始めた人と遅い人、最後まで使わなかった人がいる。}} The authors used these gaps. They looked at how each worker changed after getting the AI. They compared this with workers who did not have it yet.{{この時期のずれを使い、同じ人の前後の変化を、同じ時期にまだ使っていない人の変化と比べた。}} They also removed the effects of each person's ability, time at the job, and busy months.{{本人の力、勤めた長さ、忙しい月かどうかの違いは、計算で取り除いている。}}\n\nBut managers chose who got the AI first, so they may have chosen better workers.{{だれに先に使わせるかは上司が決めたので、できる人が先に選ばれた可能性がある。}} In fact, workers who got it were already a little better before.{{実際、使った人は、使う前から少し成績が良かった。}} The authors checked with other methods, such as using only the date when each team first got the AI. The main result stayed the same.{{チームで最初に入った日だけを使う計算など、別の方法でも確かめ、伸びるという結論は変わらなかった。}}\n\n## Findings\n\n### 15% more problems solved an hour\n\nResults improved from the first month, and the effect lasted until the end of the study.{{AIを使い始めた最初の月から成績は上がり、効果は最後まで続いた。}} Each chat became about 9% shorter. Workers also handled more customers at the same time.{{内訳を見ると、1件にかかる時間が約9%短くなり、同時に相手をする客の数が増えている。}} The share of problems solved hardly changed. Neither did customer satisfaction in surveys.{{解決できた割合と、客への調査で測った満足度は、ほとんど変わらなかった。}} So on average, faster work did not mean worse work.{{平均で見れば、速くなった分だけ雑になったわけではない。}}\n\n### New workers caught up in two months\n\nThe authors split workers into five groups by results. The lowest group improved by 36%.{{5つに分けた成績のうち、いちばん下の組は36%伸びた。}} The top group showed no clear gain.{{いちばん上の組は、はっきりした伸びがない。}} The same was true for experience. Workers in their first month gained the most. Those with more than a year showed no effect.{{勤めた長さで見ても、入って1か月未満の人が最も伸び、1年を超えた人には効果が見られなかった。}}\n\nNew workers begin at about 1.8 problems an hour.{{新人は最初、1時間に1.8件ほど解決する。}} Without AI, it took them eight to ten months to reach 2.5.{{AIなしでは、2.5件に届くまでに8〜10か月かかった。}} Those who had AI from the beginning reached 2.5 in two months.{{入社したときからAIがある人は、2か月で2.5件に届いている。}}\n\n### The best workers lost a little quality\n\nIn the top group, the share of problems solved and customer satisfaction fell slightly.{{成績の良い組では、解決できた割合と客の満足度が、わずかだが下がった。}} The authors suggest two reasons. The suggestions may distract them. Or they may take an easy suggestion and not think for themselves.{{著者は、AIの案が気を散らすか、自分で考えるより楽な案に乗ってしまうからではないか、と見る。}} Even so, the best workers used the suggestions more and more over time.{{それでも、できる人がAIの案を使う割合は、時間がたつほど上がっていった。}} Their chats are also the examples that teach the AI. If they stop thinking for themselves, future AI may get worse, the paper warns.{{この人たちのやりとりは、AIに学ばせる手本でもある。手本を作る人が考えなくなると、将来のAIの質が落ちるおそれがある、と論文は指摘する。}}\n\n### They stayed fast even when the AI stopped\n\nDid workers only depend on the AI, or did they learn?{{AIに頼っているだけなのか、本人の力がついたのか。}} The authors looked at times when the AI system broke down.{{著者は、システムの故障でAIが止まった時間を調べた。}} For example, on the morning of September 10, 2020, a test by an engineer crashed the system. Almost no suggestions appeared.{{たとえば2020年9月10日の朝は、技術者の試験が原因でシステムが止まり、ほとんどの案が出なくなった。}}\n\nWorkers who had used the AI for one month went back to nearly their old speed.{{使い始めて1か月の人は、AIが止まると、前とあまり変わらない速さに戻った。}} Those who had used it for three months were still faster than before, even without it.{{3か月使った人は、AIがなくても前より速かった。}} This was true for people who often followed the suggestions. Those who mostly ignored them showed no change.{{速いままだったのは、ふだんからAIの案をよく使っていた人で、無視しがちだった人には変化がない。}} The authors think that workers learned by trying the suggestions and seeing how customers reacted.{{案を試し、客の反応を見ることで、こつを覚えたのだろうと著者は考えている。}} But breakdowns were rare, so these numbers are less certain.{{ただ、故障はめったに起きないので、この部分の数字は不確かさが大きい。}}\n\n### It helped most with less common questions\n\nFor common questions, such as payroll and login, chats were about 10% shorter.{{よくある給与やログインの質問では、時間は約10%短くなった。}} The largest effect was for questions that come only sometimes. Those chats were about 14% shorter.{{効果が最も大きかったのは、ときどき来る質問で、約14%短くなっている。}} Workers already know the answers to common questions. And for very rare questions, the AI has too few examples.{{よくある質問は、担当者がもう答えを知っている。めったに来ない質問は、AIも例が足りない。}} So AI is not most useful where it is smartest.{{AIがいちばん賢い場面と、いちばん役に立つ場面は同じではない、ということになる。}}\n\n### Customers were kinder, and fewer new workers left\n\nCustomers' messages became clearly kinder.{{客の言葉づかいは、はっきり穏やかになった。}} Requests to speak to a manager fell by about 25%.{{「上司を出してほしい」と言われる割合も、約25%減っている。}} Among workers with less than six months at the job, the share who left was about 40% lower.{{入って半年未満の人が辞める割合は、約4割低かった。}} But the authors ask readers to be careful here. The company may have given the AI to workers who seemed likely to stay.{{ただし、辞める割合については、長く勤めそうな人を選んでAIを使わせた可能性が残り、著者も慎重に見るよう求めている。}}\n\n## How sure are the results?\n\nThe study has two strengths. It uses three million chats, and it checks the results in many ways.{{300万件という記録の多さと、いくつもの計算方法で確かめた点は、この論文の強みだ。}} Its weakness is that most workers were not chosen by chance.{{弱いのは、くじで分けた実験ではない点にある。}} Before the main rollout, there was a small test with about 50 workers chosen by chance. But the records of the comparison group were not available.{{本格的に広める前に約50人で、くじを使った試験も行われたが、比べる側の記録が残っていなかった。}}\n\nThe study covers one AI tool and one job. So we cannot use the 15% for other jobs.{{AIも仕事も一つだけなので、ほかの仕事に15%という数字を当てはめることはできない。}} The products and questions there were stable, which may have helped. In fields that change fast, AI may spread old methods.{{製品や質問の種類が安定している職場だったことも、有利に働いたかもしれない。変化の速い分野では、古いやり方を広めてしまうおそれもある。}} The tool was built on GPT-3, an older AI from around 2020. Today's AI may give different results.{{使われたのは2020年ごろの古いAI（GPT-3）で、今のAIなら結果は違うかもしれない。}} Stanford's Digital Economy Lab paid for the research.{{研究費は、スタンフォード大学のデジタル経済研究所が出した。}}\n\n### Will there be fewer jobs?\n\nThe authors could not study changes in pay or hiring.{{この論文は、給料や採用がどう変わったかを調べられていない。}} By a simple calculation, the company could answer the same number of questions with 12% fewer hours of work.{{単純に計算すると、同じ数の質問に、12%少ない労働時間で答えられることになる。}} The company may cut jobs. Or waits may get shorter and more customers may ask questions, so it may need more people.{{人を減らすかもしれないし、待ち時間が短くなって質問する客が増え、かえって人が要るかもしれない。}} The paper says we do not know which will happen.{{論文は、どちらになるかは分からないとしている。}} Workers may also earn more bonus pay at first. But this may not last if the company raises its targets.{{件数に応じた報酬も、目標が引き上げられれば、長くは増えないかもしれない。}}\n\n### What about Japan?\n\nIn Japan, there is a study of taxi drivers in Yokohama.{{日本では、横浜のタクシー運転手の研究がある。}} Researchers at the University of Tokyo and others studied an AI that shows where drivers can find customers. It was published in 2025 in Management Science, a peer-reviewed journal.{{東京大学などの研究者が、客が見つかりやすい道を教えるAIの効果を調べ、2025年に査読のある雑誌Management Scienceで発表した。}} Drivers spent about 5% less time looking for customers on average.{{客を探す時間は平均で約5%短くなった。}} Drivers with low results improved by about 7%. The best drivers gained almost nothing.{{伸びたのは成績の低い運転手で、約7%。成績の良い運転手には、ほとんど効果がなかった。}} This AI does not write text. But the result is similar: it made the gap smaller.{{文章を作るAIではないが、差を縮めるという結果は同じ方向を向いている。}} But many of the low-result drivers did not use it, though it could have helped them. So just giving people a tool is not enough.{{一方で、助かるはずの成績の低い運転手の多くが、このAIを使っていなかった。配っただけでは広まらない、という注意になる。}}\n\n## Lessons for work\n\nThe paper suggests that this kind of AI works by quickly spreading the methods of the best workers.{{論文から読み取れるのは、この種のAIは、できる人のやり方を、ほかの人に素早く伝える道具として効くという点だ。}} Workplaces with many new workers, or where people often leave, gain the most.{{新人の多い職場、人がよく辞める職場ほど、得るものが大きい。}} If you ask your best people to use it in the same way, they may not get faster, and quality may fall.{{ベテランに同じ使い方を求めても、速くならず、質が落ちることがある。}} Also, do not judge these people only by the number of problems they solve. They are making the examples for the AI.{{手本を作っている人の働きを、件数だけで測らないことも大切になる。}}\n\n**Note**: 〈Claude's view (not in the paper)〉In a hotel, emails about bookings and replies to reviews are close to the work in this paper.{{ホテルなら、予約や問い合わせのメール、口コミへの返事が、この論文の仕事に近い。}} Many questions are similar, past messages are saved as text, and new staff come often.{{よく似た質問が多く、過去のやりとりが文字で残り、新人の入れ替わりも多いからだ。}} To start, collect messages by your best staff as examples. And have a person check every reply before it is sent.{{始めるなら、返事のうまい人のやりとりを集めて手本にし、送る前に必ず人が確かめる形がよさそうだ。}}\n\n**Note**: 〈Claude's view (continued): how to check the effect〉Do not give the tool to everyone at once. Start at different times in different teams. Then you can measure the effect as this paper did.{{全員に一度に配らず、店や組ごとに時期をずらすと、この論文と同じ方法で効果を測れる。}} Do not look only at the average. Check new and experienced staff separately, for both speed and quality.{{平均だけを見ず、新人とベテランを分けて、速さと質の両方を確かめたい。}}"
+ },
+ "charts": [
+  {
+   "after": {
+    "ja": "AIは、客とのやりとりを見ながら",
+    "en": "The AI watches the chat"
+   },
+   "type": "flow",
+   "title": {
+    "ja": "できる人のこつが、新人の画面に届く",
+    "en": "How the best workers' skills reach new workers"
+   },
+   "cols": [
+    {
+     "steps": [
+      {
+       "ja": "成績の良い人のやりとりを、AIに多く学ばせる",
+       "en": "The AI learns mostly from chats by the best workers"
+      },
+      {
+       "ja": "AIが、担当者の画面に返事の案を出す",
+       "en": "It shows possible replies on the worker's screen"
+      },
+      {
+       "ja": "担当者が、使うか、直すか、無視するかを決める",
+       "en": "The worker uses, changes or ignores them"
+      },
+      {
+       "ja": "客の反応を見て、担当者もこつを覚える",
+       "en": "The worker sees the reaction and learns",
+       "hl": 1
+      }
+     ]
+    }
+   ],
+   "source": {
+    "ja": "論文の説明をもとに作成",
+    "en": "Made for this article from the paper"
+   }
+  },
+  {
+   "after": {
+    "ja": "新人は最初、1時間に",
+    "en": "New workers begin at"
+   },
+   "plain": true,
+   "title": {
+    "ja": "1時間に2.5件を解決できるようになるまで（月）",
+    "en": "Months needed to solve 2.5 problems an hour"
+   },
+   "unit": {
+    "ja": "AIなしは8〜10か月の真ん中の値",
+    "en": "Without AI, it took 8 to 10 months. The bar shows 9."
+   },
+   "series": [
+    {
+     "ja": "かかった月数",
+     "en": "Months"
+    }
+   ],
+   "groups": [
+    {
+     "label": {
+      "ja": "AIなし（8〜10か月）",
+      "en": "Without AI (8 to 10 months)"
+     },
+     "values": [
+      9
+     ]
+    },
+    {
+     "label": {
+      "ja": "入社したときからAIあり",
+      "en": "With AI from the beginning"
+     },
+     "values": [
+      2
+     ]
+    }
+   ],
+   "source": {
+    "ja": "論文の図5の説明をもとに作成",
+    "en": "Made for this article from the text on Figure V"
+   }
+  }
+ ],
+ "paper": {
+  "title": "Generative AI at Work",
+  "info": [
+   [
+    "著者",
+    "Erik Brynjolfsson（スタンフォード大学）、Danielle Li（マサチューセッツ工科大学）、Lindsey Raymond（同）。所属は発表時"
+   ],
+   [
+    "雑誌",
+    "The Quarterly Journal of Economics 140巻2号、889〜942ページ（査読あり）"
+   ],
+   [
+    "発表",
+    "2025年"
+   ],
+   [
+    "読んだ版",
+    "雑誌に載った最終版の全文（マサチューセッツ工科大学が公開）。別冊の付録は見ていない。横浜のタクシーの研究は発表の記事で、人とAIの組み合わせの分析は雑誌の版で関係する箇所を確かめた。"
+   ],
+   [
+    "資金",
+    "スタンフォード大学デジタル経済研究所"
+   ],
+   [
+    "ライセンス",
+    "クリエイティブ・コモンズ 表示・非営利（CC BY-NC 4.0）。図表は載せず、グラフと図は自作した。"
+   ]
+  ],
+  "links": [
+   [
+    "論文の全文（PDF、マサチューセッツ工科大学）",
+    "https://economics.mit.edu/sites/default/files/2026-11/GenerativeAIatWork_qjae044.pdf"
+   ],
+   [
+    "雑誌のページ（DOI）",
+    "https://doi.org/10.1093/qje/qjae044"
+   ],
+   [
+    "人とAIの組み合わせの分析（全文、2024年）",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11659167/"
+   ],
+   [
+    "横浜のタクシーの研究の発表記事",
+    "https://www.eurekalert.org/news-releases/1086852"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,205 @@
+{
+ "id": "2026-12-26-founder-age",
+ "week": "2026-12-20",
+ "headline": "最も伸びた会社の創業者は平均45歳　「若いほど有利」は誤り",
+ "summary": "米国の創業者270万人の納税と雇用の記録を調べた研究。成功の基準を厳しくするほど創業者は年上になり、同じ業界で3年以上働いた人は、上位の成長に約2倍届きやすかった。",
+ "fields": [
+  "新規事業と起業"
+ ],
+ "kind": "有名な論文",
+ "journal": "American Economic Review: Insights",
+ "year": "2020年",
+ "doi": "10.1257/aeri.20180582",
+ "body": "## 結論\n\n大きく成長する会社を作るのは若い人だ、という見方は、米国の記録では当たっていなかった。最も伸びた0.1%の会社では、創業したときの年齢は平均45.0歳だった。同じように会社を始めても、50歳の人は30歳の人の約1.8倍、上位の成長をとげやすい。同じ業界で3年以上働いてから始めた人は、経験のない人の約2倍、上位に入りやすかった。\n\n## 論文の背景\n\n著者は、マサチューセッツ工科大学（MIT）のピエール・アズレ氏、ノースウェスタン大学のベンジャミン・ジョーンズ氏ら4人。2020年に、米国経済学会の雑誌American Economic Review: Insightsに載った。査読を通っている。ここで読んだのは、大学が公開している2018年4月の原稿で、最終版とは要旨と45.0歳という数字だけを照らした。国の納税と雇用の記録で、起業した人のほぼ全体を調べた、数少ない研究なので選んだ。\n\n**補足**：〈著者はどんな人たちか〉アズレ氏は、研究者や発明家がどうやって新しい成果を出すかを調べてきた。ジョーンズ氏は、年齢と独創性の関係の研究で知られ、科学の大きな発見が30代後半から40代に多いことを示してきた。共著者の1人は、当時、米国の国勢調査局に勤めていた。個人の納税の記録とつないだ分析ができたのは、そのためだ。\n\n### 「若いほうが賢い」という思い込み\n\n論文は、2人の有名人の言葉から始まる。フェイスブックを作ったマーク・ザッカーバーグ氏は、若い人のほうが単純に賢い、と話していた。起業家を育てるYコンビネーターのポール・グレアム氏は、投資家の頭の中の境目は32歳で、それを過ぎると疑いの目で見られ始める、と述べている。23歳未満で大学を辞めることを条件に、10万ドルを渡す投資家までいた。\n\n若さが有利だと言われる理由は、いくつもある。頭の回転が速く、家庭の責任が軽く、古いやり方にとらわれない。反対に、年を重ねるほど、経営の経験、業界の知識、人脈、お金がたまる。どちらの力が勝つのかは、調べてみなければ分からない。\n\n### それまでの調査は、答えがばらばらだった\n\n技術系の会社502社への電話調査では、創業者の平均は39歳だった。企業価値が10億ドルを超えた35社を調べると、31歳になる。ばらついた理由を、著者は、調べた相手の偏りだと見ている。電話調査に答えたのは4社に1社ほどで、10億ドルの会社の一覧には、若い人を好む投資家が選んだ会社が多い。\n\n著者自身も、世間の印象を数字にしている。有名な起業の賞をとった人は平均31歳、雑誌が「注目の起業家」に選んだ人は29歳だった。名高い投資会社のセコイアが出資した会社の創業者は34歳になる。この論文が新しいのは、選ばれた人ではなく、ほぼ全員の記録を使ったことだ。\n\n## 問いとデータ\n\n問いは「大きく成長する会社を始めるのは何歳の人か。年齢によって、成功しやすさは変わるか」。2007年から2014年に米国で始まり、人を1人以上雇った会社の、創業者270万人を調べた。個人事業は除いている。創業者とは、会社の持ち分があり、しかもそこで働いている人のことだ。一部の会社では持ち主が分からないので、最初の年の給料が多い3人で代えている。\n\n成功は、始めてから5年後の従業員の数で測った。上位10%、5%、1%、0.1%と、ほかの会社に買われたか上場したかを見ている。\n\n## 分析の方法\n\n2つの違う問いに分けて答えている。1つ目は「成功した会社の創業者は何歳か」。成功した会社だけを集めて、年齢の平均を出す。2つ目は「ある年齢で始めたら、どれだけ成功しやすいか」。年齢ごとに、始めた人のうち何人が成功したかを計算する。40代が多いのは、40代で始める人がもともと多いだけかもしれない。2つ目の計算をすれば、それを見分けられる。年齢が高い人ほど大きくなりやすい業種を選ぶ可能性もあるので、業種の違いも取り除いた。\n\n## 明らかになったこと\n\n### 伸びた会社ほど、創業者の年齢は高い\n\n会社を始めた人全体の平均は41.9歳だった。成長が上位5%の会社では42.1歳、上位1%では43.7歳、上位0.1%では45.0歳になる。会社を売るか上場させた人は、46.7歳だった。成功の基準を厳しくするほど、若い人が目立つのではなく、年上に寄っていく。\n\n### シリコンバレーでも、40歳前後\n\nIT業界なら若いはずだ、という反論も確かめている。創業者が最も若い技術系の業種は無線通信で38.5歳、ソフトウェアは39.8歳だった。平均が38歳を下回る業種は1つもない。起業の盛んな地域で、しかも投資会社から出資を受けた人に絞っても、39.5歳になる。ニュースで見る起業家より、10歳ほど年上だ。\n\n### 50歳の人は、30歳の人より成功しやすい\n\n年齢ごとの成功しやすさを見ると、25歳未満は、上位に入ることがめったにない。25歳から35歳まではほぼ横ばいで、35歳を過ぎると上がり、46歳でもう一段上がって、60歳近くまで続く。会社を売るか上場させる確率も、50歳は30歳の約2倍だった。ただし、もともとの確率はとても低い。売却か上場に届いたのは、創業者全体の0.15%ほどしかない。\n\n### 効いていたのは、同じ業界での経験\n\nよそ者のほうが新しいことを思いつく、という考えも確かめた。始めた会社と細かい分類まで同じ業種で3年以上働いていた人は、0.26%が上位0.1%の成長に届いた。経験のない人は、0.12%にとどまる。経験は、近い業種であるほど、長いほど効いている。1〜2年では、ほとんど差が出ない。経験の差を取り除いても、年齢の効果は残った。人脈やお金など、ほかの力も働いているとみられる。\n\n### ジョブズ氏やゲイツ氏は、どう考えるか\n\n20代で大成功した有名人は確かにいる。著者は、その人たち自身の、若いころと後の時期を比べた。会社の株価がその後の5年間で最も大きく伸びたのは、スティーブ・ジョブズ氏が48歳、ジェフ・ベゾス氏が45歳、ビル・ゲイツ氏が39歳のときだった。iPhoneが出たのは、アップルを作ってから約30年後になる。若くして成功した人は、若いから成功したのではなく、並外れた人が、若いうちからできてしまっただけではないか、と論文は言う。\n\n## 結果の確かさ\n\n国の記録で270万人を調べているので、年齢の平均は信頼できる。気をつけたいのは、年を取れば成功する、という意味ではないことだ。50歳で会社を始める人は、長く働いて力をつけ、それでも始めたいと思った人に限られる。同じ人が30歳で始めていたらどうなったかは、この記録からは分からない。\n\n成功を従業員の数で測っている点も、読むときに注意がいる。少ない人数で大きな利益を出す会社は、上位に入りにくい。売上で測っても結果は似ていたが、投資家のもうけは調べていない。対象は、始まりが2007年から2014年の会社で、伸びを測れたのは2009年までに始まったものになる。生成AIで少人数の会社が増えた今とは、条件が違う。これまでに会社を作った経験の効果も、記録が足りず、調べられていない。\n\n### 投資家は、なぜ若い人に出資するのか\n\n投資会社が出資した創業者は、地域によっては平均40歳を下回り、全体より若い。成功しやすい人を選んでいないように見える。論文は、見る目がない可能性のほかに、別の説明も挙げている。若い人ほど手持ちのお金が少なく、外からの出資を必要としている。若い人は株を安く譲るので、伸びる確率が低くても、投資としては割に合うのかもしれない。\n\n### ほかの研究とも合うのか\n\n年齢と起業の成功を調べた研究の、102の標本をまとめた分析が、2021年に査読のある雑誌に載っている。全体では、年上のほうが少しだけ成功しやすい、という弱い関係だった。会社の大きさや利益では年上が有利だが、成長の速さだけを見ると、年上のほうが遅い。この論文とは向きが違って見える。ふつうの会社の平均的な成長と、めったにない大成長では、効く力が違うのかもしれない。\n\n### 日本ではどうか\n\n日本政策金融公庫が融資した会社への2025年度の調査では、開業したときの年齢は平均43.9歳で、調査を始めてから最も高い。81.1%は、始めた事業に関係する仕事をした経験があり、その長さは平均15.3年だった。ただし、融資を受けた2,165社の答えなので、小さな店が多く、急成長した会社だけを調べたものではない。日本の急成長した会社で年齢の効果を同じように確かめた、査読を通った研究は、今回は見つけられなかった。\n\n## 実務への示唆\n\n論文から読み取れるのは、会社で働いた年月が、起業の回り道ではなく準備になりうることだ。効いていたのは、ただ長く働くことではなく、始めたい事業と同じ業界で3年以上働くことだった。投資する側なら、年齢の若さを成長の目印にしないほうがよい。\n\n**補足**：〈Claudeの考え（論文には書かれていない）〉新規事業を考える人にとっては、いつ始めるかより、どの業界で何を身につけてから始めるかを決めるほうが役に立つ。客の困りごと、値段の決まり方、規則、頼れる人は、中で働かないと見えにくいからだ。ホテルや不動産のように、土地や許可、人のつながりがものを言う業界では、なおさら経験の差が出やすいと思う。\n\n**補足**：〈Claudeの考え（続き）：若いうちに始めてはいけないのか〉この論文は、若い人に起業を止めているわけではない。失敗しても失うものが小さい時期に小さく試し、経験のある人と組むのも一つの方法になる。論文でも、最も伸びた会社では、創業した仲間のうち最も年上の人の年齢が、ほかの会社より高かった。",
+ "en": {
+  "level": 1,
+  "headline": "The founders of the fastest-growing companies were 45 on average",
+  "body": "## Conclusion\n\nMany people think that young founders build the fastest-growing companies. U.S. records show that this is wrong.{{大きく成長する会社を作るのは若い人だ、という見方は、米国の記録では当たっていなかった。}} Among the fastest-growing 0.1% of new companies, the founders were 45.0 years old on average when they started.{{最も伸びた0.1%の会社では、創業したときの年齢は平均45.0歳だった。}} When people start a company, a 50-year-old is about 1.8 times as likely as a 30-year-old to reach this top growth.{{同じように会社を始めても、50歳の人は30歳の人の約1.8倍、上位の成長をとげやすい。}} Some had worked in the same industry for three years or more. They were about twice as likely to reach the top as those with no experience.{{同じ業界で3年以上働いてから始めた人は、経験のない人の約2倍、上位に入りやすかった。}}\n\n## Background of the paper\n\nThe four authors include Pierre Azoulay of MIT and Benjamin Jones of Northwestern University.{{著者は、マサチューセッツ工科大学（MIT）のピエール・アズレ氏、ノースウェスタン大学のベンジャミン・ジョーンズ氏ら4人。}} The paper came out in 2020 in a peer-reviewed journal of the American Economic Association.{{2020年に、米国経済学会の雑誌American Economic Review: Insightsに載った。査読を通っている。}} We read a draft from April 2018 on a university website. We compared only the summary and the figure of 45.0 with the final version.{{ここで読んだのは、大学が公開している2018年4月の原稿で、最終版とは要旨と45.0歳という数字だけを照らした。}} We chose it because it studies almost all founders of companies, using national tax and job records. Few studies can do this.{{国の納税と雇用の記録で、起業した人のほぼ全体を調べた、数少ない研究なので選んだ。}}\n\n**Note**: 〈Who are the authors?〉Azoulay studies how scientists and inventors produce new work.{{アズレ氏は、研究者や発明家がどうやって新しい成果を出すかを調べてきた。}} Jones is known for his work on age and creativity. He has shown that many big scientific discoveries come from people in their late 30s and 40s.{{ジョーンズ氏は、年齢と独創性の関係の研究で知られ、科学の大きな発見が30代後半から40代に多いことを示してきた。}} One of the other authors worked at the U.S. Census Bureau at that time. This helped them link company data with personal tax records.{{共著者の1人は、当時、米国の国勢調査局に勤めていた。個人の納税の記録とつないだ分析ができたのは、そのためだ。}}\n\n### \"Young people are smarter\"\n\nThe paper opens with quotes from two famous people.{{論文は、2人の有名人の言葉から始まる。}} Mark Zuckerberg, who founded Facebook, said that young people are just smarter.{{フェイスブックを作ったマーク・ザッカーバーグ氏は、若い人のほうが単純に賢い、と話していた。}} Paul Graham of Y Combinator, which supports new founders, said that investors become doubtful after age 32.{{起業家を育てるYコンビネーターのポール・グレアム氏は、投資家の頭の中の境目は32歳で、それを過ぎると疑いの目で見られ始める、と述べている。}} One investor even gave $100,000 to people under 23, if they left school to start a company.{{23歳未満で大学を辞めることを条件に、10万ドルを渡す投資家までいた。}}\n\nPeople give several reasons why youth helps.{{若さが有利だと言われる理由は、いくつもある。}} Young people think fast, have fewer family duties, and are not tied to old ways.{{頭の回転が速く、家庭の責任が軽く、古いやり方にとらわれない。}} On the other hand, older people have more experience, industry knowledge, contacts and money.{{反対に、年を重ねるほど、経営の経験、業界の知識、人脈、お金がたまる。}} We need data to know which side is stronger.{{どちらの力が勝つのかは、調べてみなければ分からない。}}\n\n### Earlier studies did not agree\n\nA phone survey of 502 technology firms found an average age of 39.{{技術系の会社502社への電話調査では、創業者の平均は39歳だった。}} A study of 35 firms worth over a billion dollars found 31.{{企業価値が10億ドルを超えた35社を調べると、31歳になる。}} The authors say that these studies looked at special groups, so the results differed.{{ばらついた理由を、著者は、調べた相手の偏りだと見ている。}} Only about one in four firms answered the phone survey. And the billion-dollar list has many firms chosen by investors who like young founders.{{電話調査に答えたのは4社に1社ほどで、10億ドルの会社の一覧には、若い人を好む投資家が選んだ会社が多い。}}\n\nThe authors also measured the public image.{{著者自身も、世間の印象を数字にしている。}} Winners of a famous startup award were 31 on average. People chosen by magazines as founders to watch were 29.{{有名な起業の賞をとった人は平均31歳、雑誌が「注目の起業家」に選んだ人は29歳だった。}} Founders backed by Sequoia, a well-known investment firm, were 34.{{名高い投資会社のセコイアが出資した会社の創業者は34歳になる。}} This paper is new because it uses records of almost everyone, not a chosen group.{{この論文が新しいのは、選ばれた人ではなく、ほぼ全員の記録を使ったことだ。}}\n\n## Question and data\n\nThe question is this. How old are the founders of fast-growing companies? And does the chance of success change with age?{{問いは「大きく成長する会社を始めるのは何歳の人か。年齢によって、成功しやすさは変わるか」。}} The authors studied 2.7 million founders in the U.S. Their companies began between 2007 and 2014 and hired at least one person.{{2007年から2014年に米国で始まり、人を1人以上雇った会社の、創業者270万人を調べた。}} They left out people who work alone for themselves.{{個人事業は除いている。}} A founder is someone who owns part of the company and also works there. For some companies, the owners were not known. So the authors used the three people with the highest pay in the first year.{{創業者とは、会社の持ち分があり、しかもそこで働いている人のことだ。一部の会社では持ち主が分からないので、最初の年の給料が多い3人で代えている。}}\n\nThey measured success by the number of workers after five years.{{成功は、始めてから5年後の従業員の数で測った。}} They looked at the top 10%, 5%, 1% and 0.1%, and at whether the company was bought or listed on the stock market.{{上位10%、5%、1%、0.1%と、ほかの会社に買われたか上場したかを見ている。}}\n\n## Method\n\nThe paper answers two different questions.{{2つの違う問いに分けて答えている。}} The first is, \"How old are successful founders?\" For this, they take only successful companies and work out the average age.{{1つ目は「成功した会社の創業者は何歳か」。成功した会社だけを集めて、年齢の平均を出す。}} The second is, \"If you start at a certain age, how likely are you to succeed?\" For each age, they work out how many of the founders succeeded.{{2つ目は「ある年齢で始めたら、どれだけ成功しやすいか」。年齢ごとに、始めた人のうち何人が成功したかを計算する。}} There may be many successful founders in their 40s just because many people start then. The second question checks this.{{40代が多いのは、40代で始める人がもともと多いだけかもしれない。2つ目の計算をすれば、それを見分けられる。}} Older people may also choose industries where companies grow larger. So the authors removed the effect of industry too.{{年齢が高い人ほど大きくなりやすい業種を選ぶ可能性もあるので、業種の違いも取り除いた。}}\n\n## Findings\n\n### The faster the growth, the older the founders\n\nThe average age of all founders was 41.9.{{会社を始めた人全体の平均は41.9歳だった。}} It was 42.1 for the top 5% of growth, 43.7 for the top 1%, and 45.0 for the top 0.1%.{{成長が上位5%の会社では42.1歳、上位1%では43.7歳、上位0.1%では45.0歳になる。}} Founders who sold their company or listed it were 46.7.{{会社を売るか上場させた人は、46.7歳だった。}} As the standard of success gets higher, the founders get older, not younger.{{成功の基準を厳しくするほど、若い人が目立つのではなく、年上に寄っていく。}}\n\n### Around 40, even in Silicon Valley\n\nSome may say that tech founders must be young. The authors checked this too.{{IT業界なら若いはずだ、という反論も確かめている。}} Among tech industries, the youngest was wireless communications, at 38.5. For software, it was 39.8.{{創業者が最も若い技術系の業種は無線通信で38.5歳、ソフトウェアは39.8歳だった。}} No industry had an average below 38.{{平均が38歳を下回る業種は1つもない。}} Even founders in the most active startup areas who also had money from investment firms were 39.5 on average.{{起業の盛んな地域で、しかも投資会社から出資を受けた人に絞っても、39.5歳になる。}} This is about ten years older than the founders we see in the news.{{ニュースで見る起業家より、10歳ほど年上だ。}}\n\n### A 50-year-old is more likely to succeed than a 30-year-old\n\nFounders under 25 very rarely reach the top.{{年齢ごとの成功しやすさを見ると、25歳未満は、上位に入ることがめったにない。}} From 25 to 35, the chance hardly changes. It rises after 35 and again at 46, and stays high until about 60.{{25歳から35歳まではほぼ横ばいで、35歳を過ぎると上がり、46歳でもう一段上がって、60歳近くまで続く。}} A 50-year-old is also about twice as likely as a 30-year-old to sell the company or list it.{{会社を売るか上場させる確率も、50歳は30歳の約2倍だった。}} But the chance is very small for everyone. Only about 0.15% of all founders sold or listed their company.{{ただし、もともとの確率はとても低い。売却か上場に届いたのは、創業者全体の0.15%ほどしかない。}}\n\n### Experience in the same industry helped\n\nSome say that outsiders have better new ideas. The authors tested this as well.{{よそ者のほうが新しいことを思いつく、という考えも確かめた。}} They looked at people who had worked for at least three years in exactly the same industry. Of these, 0.26% reached the top 0.1% of growth.{{始めた会社と細かい分類まで同じ業種で3年以上働いていた人は、0.26%が上位0.1%の成長に届いた。}} For people with no such experience, it was only 0.12%.{{経験のない人は、0.12%にとどまる。}} Closer and longer experience helped more. One or two years made little difference.{{経験は、近い業種であるほど、長いほど効いている。1〜2年では、ほとんど差が出ない。}} Age still mattered after removing the effect of experience. So other things, such as contacts and money, may help too.{{経験の差を取り除いても、年齢の効果は残った。人脈やお金など、ほかの力も働いているとみられる。}}\n\n### What about Steve Jobs and Bill Gates?\n\nOf course, some famous people had huge success in their 20s.{{20代で大成功した有名人は確かにいる。}} The authors compared their early years with their later years.{{著者は、その人たち自身の、若いころと後の時期を比べた。}} When did their company's stock price grow the most over the next five years? Steve Jobs was 48, Jeff Bezos was 45, and Bill Gates was 39.{{会社の株価がその後の5年間で最も大きく伸びたのは、スティーブ・ジョブズ氏が48歳、ジェフ・ベゾス氏が45歳、ビル・ゲイツ氏が39歳のときだった。}} The iPhone came out about 30 years after Apple began.{{iPhoneが出たのは、アップルを作ってから約30年後になる。}} The paper says that they did not succeed because they were young. They were special people who could already do it when they were young.{{若くして成功した人は、若いから成功したのではなく、並外れた人が、若いうちからできてしまっただけではないか、と論文は言う。}}\n\n## How sure are the results?\n\nThe study uses national records of 2.7 million people. So the average ages are reliable.{{国の記録で270万人を調べているので、年齢の平均は信頼できる。}} But it does not mean that getting older makes you succeed.{{気をつけたいのは、年を取れば成功する、という意味ではないことだ。}} People who start a company at 50 are a special group. They have worked for a long time and still want to start one.{{50歳で会社を始める人は、長く働いて力をつけ、それでも始めたいと思った人に限られる。}} We cannot know what would have happened if the same person had started at 30.{{同じ人が30歳で始めていたらどうなったかは、この記録からは分からない。}}\n\nSuccess is measured by the number of workers. This also needs care.{{成功を従業員の数で測っている点も、読むときに注意がいる。}} A company that earns a lot with few people may not reach the top. The result was similar with sales, but the authors did not study investors' profits.{{少ない人数で大きな利益を出す会社は、上位に入りにくい。売上で測っても結果は似ていたが、投資家のもうけは調べていない。}} The companies began between 2007 and 2014. Growth could be measured only for those that began by 2009. Things are different now, because generative AI lets small teams do more.{{対象は、始まりが2007年から2014年の会社で、伸びを測れたのは2009年までに始まったものになる。生成AIで少人数の会社が増えた今とは、条件が違う。}} The authors also could not study the effect of starting companies before, because they did not have enough records.{{これまでに会社を作った経験の効果も、記録が足りず、調べられていない。}}\n\n### Why do investors choose young founders?\n\nIn some areas, founders backed by investment firms were under 40 on average, younger than others.{{投資会社が出資した創業者は、地域によっては平均40歳を下回り、全体より若い。}} So these firms do not seem to choose the people most likely to succeed.{{成功しやすい人を選んでいないように見える。}} They may simply be making mistakes. But the paper also gives other reasons.{{論文は、見る目がない可能性のほかに、別の説明も挙げている。}} Young people have less money and need outside investors more.{{若い人ほど手持ちのお金が少なく、外からの出資を必要としている。}} They may also sell their shares at a lower price. Then it may be a good investment even if the chance of growth is lower.{{若い人は株を安く譲るので、伸びる確率が低くても、投資としては割に合うのかもしれない。}}\n\n### Do other studies agree?\n\nIn 2021, a peer-reviewed journal published an analysis of 102 samples from studies on age and success in starting companies.{{年齢と起業の成功を調べた研究の、102の標本をまとめた分析が、2021年に査読のある雑誌に載っている。}} Overall, older founders were only slightly more successful.{{全体では、年上のほうが少しだけ成功しやすい、という弱い関係だった。}} Older founders did better in company size and profit. But their companies grew more slowly.{{会社の大きさや利益では年上が有利だが、成長の速さだけを見ると、年上のほうが遅い。}} This looks different from our paper. Perhaps normal growth in ordinary companies and very rare fast growth depend on different things.{{この論文とは向きが違って見える。ふつうの会社の平均的な成長と、めったにない大成長では、効く力が違うのかもしれない。}}\n\n### What about Japan?\n\nJapan Finance Corporation surveys companies it has lent money to. In fiscal 2025, the average age at the start was 43.9, the highest since the survey began.{{日本政策金融公庫が融資した会社への2025年度の調査では、開業したときの年齢は平均43.9歳で、調査を始めてから最も高い。}} Of these founders, 81.1% had worked in a related job before, for 15.3 years on average.{{81.1%は、始めた事業に関係する仕事をした経験があり、その長さは平均15.3年だった。}} But this covers 2,165 firms that got loans. Many are small shops, not fast-growing companies.{{ただし、融資を受けた2,165社の答えなので、小さな店が多く、急成長した会社だけを調べたものではない。}} We could not find a peer-reviewed study that tested the effect of age for fast-growing companies in Japan.{{日本の急成長した会社で年齢の効果を同じように確かめた、査読を通った研究は、今回は見つけられなかった。}}\n\n## Lessons for work\n\nThe paper suggests that years of working at a company are not wasted time. They can be preparation for starting your own.{{論文から読み取れるのは、会社で働いた年月が、起業の回り道ではなく準備になりうることだ。}} What helped was not just working for a long time. It was working for three years or more in the same industry as the new company.{{効いていたのは、ただ長く働くことではなく、始めたい事業と同じ業界で3年以上働くことだった。}} If you invest in companies, do not use youth as a sign of growth.{{投資する側なら、年齢の若さを成長の目印にしないほうがよい。}}\n\n**Note**: 〈Claude's view (not in the paper)〉For people thinking about a new business, the question \"when\" is less useful. It is better to decide which industry to learn first, and what to learn there.{{新規事業を考える人にとっては、いつ始めるかより、どの業界で何を身につけてから始めるかを決めるほうが役に立つ。}} It is hard to see customers' problems, prices, rules and useful contacts from outside.{{客の困りごと、値段の決まり方、規則、頼れる人は、中で働かないと見えにくいからだ。}} In hotels and real estate, land, permits and contacts matter a lot. So experience may matter even more there.{{ホテルや不動産のように、土地や許可、人のつながりがものを言う業界では、なおさら経験の差が出やすいと思う。}}\n\n**Note**: 〈Claude's view (continued): should young people wait?〉This paper does not tell young people to stop.{{この論文は、若い人に起業を止めているわけではない。}} They can try something small while they have little to lose. They can also work with experienced people.{{失敗しても失うものが小さい時期に小さく試し、経験のある人と組むのも一つの方法になる。}} In fact, the paper found one more thing. In the fastest-growing companies, the oldest founder in the team was older than in other companies.{{論文でも、最も伸びた会社では、創業した仲間のうち最も年上の人の年齢が、ほかの会社より高かった。}}"
+ },
+ "charts": [
+  {
+   "after": {
+    "ja": "会社を始めた人全体の平均は",
+    "en": "The average age of all founders"
+   },
+   "plain": true,
+   "title": {
+    "ja": "成功の基準を厳しくするほど、創業者は年上になる",
+    "en": "The higher the standard of success, the older the founders"
+   },
+   "unit": {
+    "ja": "会社を始めたときの平均年齢（歳）",
+    "en": "Average age when they started the company"
+   },
+   "series": [
+    {
+     "ja": "平均年齢",
+     "en": "Average age"
+    }
+   ],
+   "groups": [
+    {
+     "label": {
+      "ja": "起業の賞の受賞者（世間の印象）",
+      "en": "Startup award winners (public image)"
+     },
+     "values": [
+      31.0
+     ]
+    },
+    {
+     "label": {
+      "ja": "創業者全体",
+      "en": "All founders"
+     },
+     "values": [
+      41.9
+     ]
+    },
+    {
+     "label": {
+      "ja": "成長が上位1%",
+      "en": "Top 1% of growth"
+     },
+     "values": [
+      43.7
+     ]
+    },
+    {
+     "label": {
+      "ja": "成長が上位0.1%",
+      "en": "Top 0.1% of growth"
+     },
+     "values": [
+      45.0
+     ]
+    },
+    {
+     "label": {
+      "ja": "売却か上場をした会社",
+      "en": "Sold or listed"
+     },
+     "values": [
+      46.7
+     ]
+    }
+   ],
+   "source": {
+    "ja": "2018年の原稿の表1、2、5をもとに作成",
+    "en": "Made for this article from Tables 1, 2 and 5 of the 2018 draft"
+   }
+  },
+  {
+   "after": {
+    "ja": "若さが有利だと言われる理由",
+    "en": "People give several reasons"
+   },
+   "type": "table",
+   "title": {
+    "ja": "若さと経験、どちらが勝つのか",
+    "en": "Youth or experience: which is stronger?"
+   },
+   "cols": [
+    {
+     "ja": "若い人の強み",
+     "en": "Young founders"
+    },
+    {
+     "ja": "年上の人の強み",
+     "en": "Older founders"
+    }
+   ],
+   "rows": [
+    {
+     "ja": "知識と考え方",
+     "en": "Knowledge and ideas",
+     "cells": [
+      {
+       "ja": "古いやり方にとらわれない",
+       "en": "Not tied to old ways"
+      },
+      {
+       "ja": "客や規則など、業界を知っている",
+       "en": "Know the industry, customers and rules"
+      }
+     ]
+    },
+    {
+     "ja": "お金と人脈",
+     "en": "Money and contacts",
+     "cells": [
+      {
+       "ja": "少ない。外からの出資が要る",
+       "en": "Have little and need investors"
+      },
+      {
+       "ja": "自分のお金と、頼れる人がいる",
+       "en": "Have savings and people to ask"
+      }
+     ]
+    },
+    {
+     "ja": "この論文の結果",
+     "en": "Result in this paper",
+     "cells": [
+      {
+       "ja": "25歳未満は、上位の成長がまれ",
+       "en": "Under 25: top growth is very rare"
+      },
+      {
+       "ja": "50歳は30歳の約1.8倍",
+       "en": "Age 50: about 1.8 times age 30"
+      }
+     ]
+    }
+   ],
+   "source": {
+    "ja": "論文の説明をもとに作成",
+    "en": "Made for this article from the paper"
+   }
+  }
+ ],
+ "paper": {
+  "title": "Age and High-Growth Entrepreneurship",
+  "info": [
+   [
+    "著者",
+    "Pierre Azoulay（マサチューセッツ工科大学）、Benjamin F. Jones（ノースウェスタン大学）、J. Daniel Kim（マサチューセッツ工科大学）、Javier Miranda（米国国勢調査局）。所属は2018年の原稿のもの"
+   ],
+   [
+    "雑誌",
+    "American Economic Review: Insights 2巻1号、65〜82ページ（査読あり）"
+   ],
+   [
+    "発表",
+    "2020年3月号"
+   ],
+   [
+    "読んだ版",
+    "ノースウェスタン大学の研究所が公開した2018年4月11日付の原稿の全文（50ページ）。雑誌の最終版とは、要旨と「平均45.0歳」だけを照らした。ほかの数字は、最終版で直されている可能性がある。"
+   ],
+   [
+    "ライセンス",
+    "論文の図表は載せず、グラフと図は数字と説明をもとに自作した。"
+   ]
+  ],
+  "links": [
+   [
+    "読んだ全文（PDF、ノースウェスタン大学）",
+    "https://www.ipr.northwestern.edu/documents/working-papers/2018/wp-18-11.pdf"
+   ],
+   [
+    "雑誌の最終版（マサチューセッツ工科大学の公開庫、無料）",
+    "https://dspace.mit.edu/entities/publication/f471ccb6-8e61-4fe5-a510-660be3c056b8"
+   ],
+   [
+    "年齢と起業の成功をまとめた分析の要旨（RePEc、2021年）",
+    "https://ideas.repec.org/a/eee/jbvent/v36y2021i1s0883902619302691.html"
+   ],
+   [
+    "日本の開業の調査（PDF、日本政策金融公庫）",
+    "https://www.jfc.go.jp/n/findings/pdf/kaigyo_251205_1.pdf"
+   ]
+  ]
+ }
+}

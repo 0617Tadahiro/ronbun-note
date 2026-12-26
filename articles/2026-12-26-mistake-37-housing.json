@@ -1,0 +1,194 @@
+{
+ "id": "2026-12-26-mistake-37-housing",
+ "week": "2026-12-20",
+ "headline": "引っ越した人は、前の街の家賃に引きずられる　影響は約4%",
+ "summary": "『予想どおりに不合理』に出てくる引っ越しの研究を、もとの論文で読む。高い街から来た人ほど高い部屋を借りるが、影響は本の説明より小さく、街に慣れるにつれて消えていくようだ。",
+ "fields": [
+  "ホテル不動産と投資",
+  "ビジネスに使える心理学"
+ ],
+ "kind": "読書カードの本から",
+ "journal": "The Economic Journal",
+ "year": "2006年",
+ "doi": "10.1111/j.1468-0297.2006.01052.x",
+ "book": {
+  "id": "ariely-yosoudoori-fugouri",
+  "title": "予想どおりに不合理",
+  "author": "ダン・アリエリー"
+ },
+ "body": "## 結論\n\n米国で別の街に引っ越した人は、前に住んでいた街の家賃が高いほど、新しい街でも高い部屋を借りていた。前の街の相場が136ドル高い人は、収入や家族の人数が同じ人より、家賃を約4.2%多く払う計算になる。お金に余裕があるから、あるいは広い家が好きだから、という説明では足りなかった。新しい街でもう一度引っ越すと、街の相場に近づいていく。ただし、この部分の証拠は弱い。\n\n## 論文の背景\n\n著者は、ペンシルベニア大学のユリ・シモンソン氏と、カーネギーメロン大学のジョージ・ローウェンスタイン氏。英国の経済学の雑誌、The Economic Journalの2006年1月号に載った。査読を通っている。読書カードにした『予想どおりに不合理』の第2章で、最初に見た値段がその後の買い物を縛る例として紹介されているので、もとの論文を読んだ。\n\n**補足**：〈著者のシモンソン氏とローウェンスタイン氏とはどんな人か〉ローウェンスタイン氏は、心理学を経済学に持ち込み、行動経済学を作った1人とされる。シモンソン氏は今、スペインのエサデ経営大学院の教授で、論文の統計の誤りやデータの不正を調べるブログ、データ・コラーダの共同運営者としても知られる。\n\n### 題名は、家を買う人への助言から\n\n題名の「失敗その37」は、家を買う人がよくする106の失敗を並べた2002年の本からとっている。37番目は、高い街から安い街へ移る人に、前の街の値段は忘れて目盛りを合わせ直せ、と勧める項目だ。\n\n論文は、ピッツバーグの例を出す。寝室が2つある部屋の家賃は、真ん中の値で月654ドル。サンフランシスコ（2,124ドル）から来た人には、格安に見える。アラバマ州ガズデン（433ドル）から来た人には、ぼったくりに見える。収入も家族も同じ2人が、同じ街で違う部屋を選ぶのではないか、というのが著者の予想だった。\n\n### 人は、自分の好みをはっきり知っているのか\n\nふつうの経済学では、人は自分の好みを知っていて、予算の中でいちばん満足できる組み合わせを選ぶ、と考える。この考えなら、前の街の家賃は、新しい街での選び方に関係がない。\n\n心理学の実験は、別の姿を示してきた。人は、いくらまで出してよいかがはっきりせず、そのとき目につく手がかりに頼る。ローウェンスタイン氏が2003年にダン・アリエリー氏らと発表した実験では、社会保障番号の下2桁が大きい学生ほど、品物に高い値を付けた。ただ、実験室で小さな買い物をする話で、暮らしの中の大きな出費でも起きるのかは分かっていなかった。この論文は、家計でいちばん重い出費の一つである住まいで、それを確かめた。\n\n**用語**：〈アンカリング〉先に見た数字が基準になって、その後の判断が、その数字に近いほうへ引っぱられること。\n\n## 問いとデータ\n\n問いは「前に住んでいた街の家賃は、新しい街で払う家賃に影響するか。するなら、時間がたてば消えるか」。使ったのは、同じ家族を毎年追いかける米国の調査（PSID）の、1983年から1993年の記録だ。別の都市圏へ引っ越した928件のうち、借りた650件をおもに調べた。買った278件は、参考にしている。引っ越し先は180の都市に散らばっている。\n\n## 分析の方法\n\n払っている家賃を、前の街の相場、新しい街の相場、収入、年齢、学歴、家族の人数で説明する計算をした。ほかの条件をそろえても、前の街の相場が効いているかを見る。相場には、国勢調査と、役所が毎年出す家賃の目安を使っている。\n\n難しいのは、別の理由でも同じ結果になりうることだ。家賃の高い街の人は、貯金が多いのかもしれない。広い家が好きなのかもしれない。新しい街の相場を知らないだけかもしれない。著者は、この3つを1つずつ確かめていった。\n\n## 明らかになったこと\n\n### 前の街が2割高いと、家賃を約4%多く払う\n\nほかの条件が同じなら、前の街の相場が1%高い人は、新しい街で約0.2%高い部屋を借りていた。前の街の相場のばらつきは136ドルで、これは相場の約2割にあたる。そのぶん高い街から来た人は、家賃を約4.2%多く払う。いちばん大きいのは、今住む街の相場の影響で、こちらは1%につき0.4〜0.5%ほどある。前の街に引きずられる力は確かにあるが、街の相場のほうが強い。\n\n### お金持ちだから、ではなかった\n\n目に見えない貯金の差があるなら、食費にも表れるはずだ。ところが、前の街の家賃が高い人が、食費も多く使う傾向は見られなかった。収入を計算に入れても入れなくても、結果がほとんど変わらないことも、貯金の差では説明しにくい理由になっている。\n\n広い家が好きだから、という説明も当たらない。前の街で、相場より高い部屋に住んでいたかどうかを計算に入れると、効果は小さくなるどころか、少し大きくなった。相場を知らないだけ、という説明は、結果がはっきりしないが、著者は、ありそうにないと見ている。\n\n### もう一度引っ越すと、街の相場に近づく\n\n新しい街に来てから、1年以内に街の中でもう一度引っ越した140件を見ると、向きが逆になる。高い街から来た人は、2度目は安い部屋へ、安い街から来た人は、高い部屋へ移っていた。戻る大きさは、最初に引きずられた分を打ち消すほどだった。住むうちに、新しい街の値段が「ふつう」になっていくと読める。ただし件数が少なく、偶然でも10回に1回ほどは出る程度の差だ。\n\n**補足**：〈『予想どおりに不合理』で読んだ人へ〉本には、引っ越した人の多くが、前の街で払っていたのと同じくらいの金額を出し続ける、とある。論文が示した影響は、もっと小さい。前の街の相場が2割高くても、家賃の差は約4%で、いちばん効くのは新しい街の相場だった。また、論文には、街の中でもう一度引っ越すと影響が消えていくという続きがある。一生縛られるという話ではなく、慣れるまでの話として読むのが正確だと思う。\n\n## 結果の確かさ\n\n暮らしの中の大きな出費で確かめたことと、別の説明を1つずつ調べたことが、この論文の強みだ。一方、くじで分けた実験ではないので、調べきれなかった違いが残っている可能性はある。街の相場は真ん中の値で、その人が実際に見て回った部屋の値段ではない。前の街に引きずられる理由が、記憶なのか、損をしたくない気持ちなのかも、この論文では決められていない。\n\n家を買った人では、前の街の影響は約11%とさらに大きい。ただし、前の家を売ったお金や税金の決まりでも説明できるので、著者は、借りた人の結果のほうを重く見ている。研究費の一部は、全米科学財団とカーネギーメロン大学が作った研究センターから出ている。\n\n### 20年分を足して確かめると\n\n2019年に、別の経済学者3人が、同じ調査に1994年から2013年の分を足して確かめ直した。2,773件の引っ越しでも結果は同じ向きで、大きさは約3.4%だった。新しく分かったこともある。引きずられていたのは、ほとんどが安い街へ移った人だった。高い街へ移った人では、前の街の影響は、はっきりしない。つまり「安く見えて、つい高い部屋を借りる」ことは確かめられたが、「高く見えて、がまんする」ほうの証拠は弱い。もとの論文は、この左右の違いを、少ない件数で調べて、見つけられていなかった。\n\n### 日本ではどうか\n\n日本の引っ越しで、前の街の家賃の影響を同じように確かめた研究は、今回調べた範囲では見つからなかった。日本では、会社の転勤で住まいや家賃の補助が決まることも多く、礼金や更新料もかかる。自分で値段を見比べて決める場面が米国と違うので、同じ大きさの影響があるとは言えない。\n\n## 実務への示唆\n\n論文から読み取れるのは、同じ部屋でも、客がどこから来たかで「高い」「安い」が変わることだ。家賃の高い街から来る人は、相場より良い部屋を選びやすい。借りる側なら、最初の部屋を急いで長く契約せず、街の値段に慣れてから決め直す余地を残すとよい。\n\n**補足**：〈Claudeの考え（論文には書かれていない）〉自分が引っ越すときは、部屋を見る前に、収入から払える額を先に決めておくと、前の街の値段に引っぱられにくい。「前より安い」と感じたら、その街の人が同じ広さにいくら払っているかを確かめたい。\n\n**補足**：〈Claudeの考え（続き）：ホテルの値段を考えるとき〉旅行客も、ふだん泊まる街の値段を頭に置いて来ると考えられる。ロンドンやニューヨークから来た人には、日本の地方の宿が安く見え、一段上の部屋を勧めやすいかもしれない。ただし、これは家賃の研究から広げた推測で、宿の値段で確かめたものではない。",
+ "en": {
+  "level": 1,
+  "headline": "People who move are still affected by rents in their old city",
+  "body": "## Conclusion\n\nIn the U.S., the authors studied people who moved to another city. Those who came from cities with higher rents chose more expensive homes in the new city.{{米国で別の街に引っ越した人は、前に住んでいた街の家賃が高いほど、新しい街でも高い部屋を借りていた。}} Suppose rents in the old city were $136 higher. Then the person pays about 4.2% more than someone with the same income and family size.{{前の街の相場が136ドル高い人は、収入や家族の人数が同じ人より、家賃を約4.2%多く払う計算になる。}} It was not because they had more money, or because they liked larger homes.{{お金に余裕があるから、あるいは広い家が好きだから、という説明では足りなかった。}} When they moved again in the new city, they came closer to local prices. But the evidence for this is weak.{{新しい街でもう一度引っ越すと、街の相場に近づいていく。ただし、この部分の証拠は弱い。}}\n\n## Background of the paper\n\nThe authors are Uri Simonsohn of the University of Pennsylvania and George Loewenstein of Carnegie Mellon University.{{著者は、ペンシルベニア大学のユリ・シモンソン氏と、カーネギーメロン大学のジョージ・ローウェンスタイン氏。}} The paper came out in January 2006 in The Economic Journal, a British journal. It passed peer review.{{英国の経済学の雑誌、The Economic Journalの2006年1月号に載った。査読を通っている。}} \"Predictably Irrational,\" a book in our reading cards, uses it in Chapter 2. There it shows how the first price we see affects what we pay later. So we read the original paper.{{読書カードにした『予想どおりに不合理』の第2章で、最初に見た値段がその後の買い物を縛る例として紹介されているので、もとの論文を読んだ。}}\n\n**Note**: 〈Who are Simonsohn and Loewenstein?〉Loewenstein brought psychology into economics. He is seen as one of the people who created behavioral economics.{{ローウェンスタイン氏は、心理学を経済学に持ち込み、行動経済学を作った1人とされる。}} Simonsohn is now a professor at Esade, a business school in Spain. He also helps run Data Colada, a blog that looks for errors and fake data in research papers.{{シモンソン氏は今、スペインのエサデ経営大学院の教授で、論文の統計の誤りやデータの不正を調べるブログ、データ・コラーダの共同運営者としても知られる。}}\n\n### The title comes from advice for home buyers\n\nThe title is \"Mistake #37.\" It comes from a 2002 book that lists 106 common mistakes by home buyers.{{題名の「失敗その37」は、家を買う人がよくする106の失敗を並べた2002年の本からとっている。}} Number 37 is for people who move from an expensive city to a cheaper one. It tells them to forget the old prices.{{37番目は、高い街から安い街へ移る人に、前の街の値段は忘れて目盛りを合わせ直せ、と勧める項目だ。}}\n\nThe paper gives the example of Pittsburgh.{{論文は、ピッツバーグの例を出す。}} There, the middle rent for a home with two bedrooms is $654 a month.{{寝室が2つある部屋の家賃は、真ん中の値で月654ドル。}} It looks very cheap to someone from San Francisco, where it is $2,124.{{サンフランシスコ（2,124ドル）から来た人には、格安に見える。}} It looks much too high to someone from Gadsden, Alabama, where it is $433.{{アラバマ州ガズデン（433ドル）から来た人には、ぼったくりに見える。}} So two people with the same income and family may choose different homes in the same city. This is what the authors expected.{{収入も家族も同じ2人が、同じ街で違う部屋を選ぶのではないか、というのが著者の予想だった。}}\n\n### Do people know exactly what they want?\n\nStandard economics says that people know what they like. They choose the best mix within their budget.{{ふつうの経済学では、人は自分の好みを知っていて、予算の中でいちばん満足できる組み合わせを選ぶ、と考える。}} If so, rents in the old city should not matter in the new one.{{この考えなら、前の街の家賃は、新しい街での選び方に関係がない。}}\n\nExperiments in psychology showed something different.{{心理学の実験は、別の姿を示してきた。}} People are often not sure how much to pay. They use whatever clue they see at that time.{{人は、いくらまで出してよいかがはっきりせず、そのとき目につく手がかりに頼る。}} Loewenstein did one such experiment with Dan Ariely and others, published in 2003. Students wrote the last two digits of their social security number. Those with higher numbers offered to pay more for goods.{{ローウェンスタイン氏が2003年にダン・アリエリー氏らと発表した実験では、社会保障番号の下2桁が大きい学生ほど、品物に高い値を付けた。}} But these were small purchases in a lab. Nobody knew if the same thing happens with large costs in real life.{{ただ、実験室で小さな買い物をする話で、暮らしの中の大きな出費でも起きるのかは分かっていなかった。}} This paper tested it with housing, one of the largest costs for a family.{{この論文は、家計でいちばん重い出費の一つである住まいで、それを確かめた。}}\n\n**Term**: 〈Anchoring〉The first number you see becomes a standard. Your later decisions move toward it.{{先に見た数字が基準になって、その後の判断が、その数字に近いほうへ引っぱられること。}}\n\n## Question and data\n\nThe question is this. Do rents in your old city affect what you pay in the new one? If so, does the effect disappear with time?{{問いは「前に住んでいた街の家賃は、新しい街で払う家賃に影響するか。するなら、時間がたてば消えるか」。}} The authors used a U.S. survey that follows the same families every year. The records are from 1983 to 1993.{{使ったのは、同じ家族を毎年追いかける米国の調査（PSID）の、1983年から1993年の記録だ。}} There were 928 moves to another city area. The authors mainly studied the 650 who rented. The 278 who bought were studied as extra evidence.{{別の都市圏へ引っ越した928件のうち、借りた650件をおもに調べた。買った278件は、参考にしている。}} The new homes were in 180 different cities.{{引っ越し先は180の都市に散らばっている。}}\n\n## Method\n\nThe authors explained each rent with several things. These were typical rents in the old and new cities, income, age, education and family size.{{払っている家賃を、前の街の相場、新しい街の相場、収入、年齢、学歴、家族の人数で説明する計算をした。}} Then they asked if rents in the old city still mattered when everything else was the same.{{ほかの条件をそろえても、前の街の相場が効いているかを見る。}} For typical rents, they used the census and the government's yearly rent guide.{{相場には、国勢調査と、役所が毎年出す家賃の目安を使っている。}}\n\nThe hard part is that other reasons could give the same result.{{難しいのは、別の理由でも同じ結果になりうることだ。}} People from expensive cities may have more savings. They may like larger homes. Or they may just not know local prices.{{家賃の高い街の人は、貯金が多いのかもしれない。広い家が好きなのかもしれない。新しい街の相場を知らないだけかもしれない。}} The authors checked these three one by one.{{著者は、この3つを1つずつ確かめていった。}}\n\n## Findings\n\n### If the old city was 20% more expensive, people paid about 4% more\n\nWhen everything else was the same, a 1% higher rent in the old city meant about 0.2% more in the new city.{{ほかの条件が同じなら、前の街の相場が1%高い人は、新しい街で約0.2%高い部屋を借りていた。}} The typical difference between old cities was $136, or about 20% of the rent. People from cities that much more expensive paid about 4.2% more.{{前の街の相場のばらつきは136ドルで、これは相場の約2割にあたる。そのぶん高い街から来た人は、家賃を約4.2%多く払う。}} But rents in the new city mattered more. A 1% higher rent there meant about 0.4% to 0.5% more.{{いちばん大きいのは、今住む街の相場の影響で、こちらは1%につき0.4〜0.5%ほどある。}} So the old city has a real effect, but local prices are stronger.{{前の街に引きずられる力は確かにあるが、街の相場のほうが強い。}}\n\n### It was not because they were rich\n\nIf they had more savings, they should also spend more on food.{{目に見えない貯金の差があるなら、食費にも表れるはずだ。}} But people from expensive cities did not clearly spend more on food.{{ところが、前の街の家賃が高い人が、食費も多く使う傾向は見られなかった。}} The result was also almost the same with or without income in the calculation. So hidden savings are not a good explanation.{{収入を計算に入れても入れなくても、結果がほとんど変わらないことも、貯金の差では説明しにくい理由になっている。}}\n\nLiking larger homes did not explain it either.{{広い家が好きだから、という説明も当たらない。}} The authors looked at whether people had lived in a more expensive home than usual in the old city. When they added this, the effect became a little larger, not smaller.{{前の街で、相場より高い部屋に住んでいたかどうかを計算に入れると、効果は小さくなるどころか、少し大きくなった。}} Did they just not know local prices? The tests were not clear, but the authors think this is unlikely.{{相場を知らないだけ、という説明は、結果がはっきりしないが、著者は、ありそうにないと見ている。}}\n\n### They move closer to local prices the second time\n\nThe authors also looked at 140 cases of people who moved again in the new city within a year. This time, the change went the other way.{{新しい街に来てから、1年以内に街の中でもう一度引っ越した140件を見ると、向きが逆になる。}} People from expensive cities moved to cheaper homes. People from cheap cities moved to more expensive ones.{{高い街から来た人は、2度目は安い部屋へ、安い街から来た人は、高い部屋へ移っていた。}} The change was large enough to cancel the first effect.{{戻る大きさは、最初に引きずられた分を打ち消すほどだった。}} It seems that local prices become normal as people live there.{{住むうちに、新しい街の値段が「ふつう」になっていくと読める。}} But the number of cases is small. A difference like this could appear by chance about one time in ten.{{ただし件数が少なく、偶然でも10回に1回ほどは出る程度の差だ。}}\n\n**Note**: 〈For readers of \"Predictably Irrational\"〉The book says that most movers keep paying about the same amount as in their old city.{{本には、引っ越した人の多くが、前の街で払っていたのと同じくらいの金額を出し続ける、とある。}} The effect in the paper is much smaller. If the old city was 20% more expensive, rents differed by only about 4%. Local prices mattered most.{{論文が示した影響は、もっと小さい。前の街の相場が2割高くても、家賃の差は約4%で、いちばん効くのは新しい街の相場だった。}} The paper also has a second part. The effect seems to disappear when people move again in the new city.{{また、論文には、街の中でもう一度引っ越すと影響が消えていくという続きがある。}} So it is better to read this as something that lasts until people get used to the new city, not forever.{{一生縛られるという話ではなく、慣れるまでの話として読むのが正確だと思う。}}\n\n## How sure are the results?\n\nThe paper has two strengths. It studied a large cost in real life, and it checked other explanations one by one.{{暮らしの中の大きな出費で確かめたことと、別の説明を1つずつ調べたことが、この論文の強みだ。}} But it is not an experiment with groups chosen by chance. Some differences may remain that the authors could not see.{{一方、くじで分けた実験ではないので、調べきれなかった違いが残っている可能性はある。}} Also, the city rents are middle values. They are not the prices of the homes that people actually saw.{{街の相場は真ん中の値で、その人が実際に見て回った部屋の値段ではない。}} And the paper cannot say why this happens. It may be memory, or it may be a wish not to lose.{{前の街に引きずられる理由が、記憶なのか、損をしたくない気持ちなのかも、この論文では決められていない。}}\n\nFor people who bought homes, the effect was larger, at about 11%.{{家を買った人では、前の街の影響は約11%とさらに大きい。}} But this could also come from money from selling the old home, or from tax rules. So the authors trust the result for renters more.{{ただし、前の家を売ったお金や税金の決まりでも説明できるので、著者は、借りた人の結果のほうを重く見ている。}} Part of the money came from a center created by the U.S. National Science Foundation and Carnegie Mellon University.{{研究費の一部は、全米科学財団とカーネギーメロン大学が作った研究センターから出ている。}}\n\n### With 20 more years of data\n\nIn 2019, three other economists checked the result. They used the same survey with 20 more years, up to 2013.{{2019年に、別の経済学者3人が、同じ調査に1994年から2013年の分を足して確かめ直した。}} With 2,773 moves, the result went the same way. The size was about 3.4%.{{2,773件の引っ越しでも結果は同じ向きで、大きさは約3.4%だった。}} They also found something new.{{新しく分かったこともある。}} The effect came almost entirely from people who moved to cheaper cities.{{引きずられていたのは、ほとんどが安い街へ移った人だった。}} For people who moved to more expensive cities, it was not clear.{{高い街へ移った人では、前の街の影響は、はっきりしない。}} So people do rent better homes when prices look cheap. But there is less evidence that people accept poor homes when prices look high.{{つまり「安く見えて、つい高い部屋を借りる」ことは確かめられたが、「高く見えて、がまんする」ほうの証拠は弱い。}} The original paper had looked for this difference with fewer cases, and did not find it.{{もとの論文は、この左右の違いを、少ない件数で調べて、見つけられていなかった。}}\n\n### What about Japan?\n\nWe could not find a study that tested this for people moving in Japan.{{日本の引っ越しで、前の街の家賃の影響を同じように確かめた研究は、今回調べた範囲では見つからなかった。}} In Japan, companies often choose or pay for the homes of workers they transfer. There are also extra fees when you rent or renew.{{日本では、会社の転勤で住まいや家賃の補助が決まることも多く、礼金や更新料もかかる。}} So people choose homes in a different way from the U.S. We cannot say that the effect is the same size.{{自分で値段を見比べて決める場面が米国と違うので、同じ大きさの影響があるとは言えない。}}\n\n## Lessons for work\n\nThe paper shows that the same home can look cheap or expensive. It depends on where the customer comes from.{{論文から読み取れるのは、同じ部屋でも、客がどこから来たかで「高い」「安い」が変わることだ。}} People from expensive cities tend to choose better homes than local people do.{{家賃の高い街から来る人は、相場より良い部屋を選びやすい。}} If you are the one moving, do not hurry into a long contract. Leave room to choose again after you learn local prices.{{借りる側なら、最初の部屋を急いで長く契約せず、街の値段に慣れてから決め直す余地を残すとよい。}}\n\n**Note**: 〈Claude's view (not in the paper)〉When you move, first decide how much you can pay from your income. Do this before you see any homes. Then old prices will affect you less.{{自分が引っ越すときは、部屋を見る前に、収入から払える額を先に決めておくと、前の街の値段に引っぱられにくい。}} If a home feels cheaper than before, check what local people pay for the same size.{{「前より安い」と感じたら、その街の人が同じ広さにいくら払っているかを確かめたい。}}\n\n**Note**: 〈Claude's view (continued): hotel prices〉Travelers probably also remember prices in the cities where they usually stay.{{旅行客も、ふだん泊まる街の値段を頭に置いて来ると考えられる。}} A small-town hotel in Japan may look cheap to people from London or New York. So it may be easier to offer them a better room.{{ロンドンやニューヨークから来た人には、日本の地方の宿が安く見え、一段上の部屋を勧めやすいかもしれない。}} But this is only a guess from a study of rents. It has not been tested with hotel prices.{{ただし、これは家賃の研究から広げた推測で、宿の値段で確かめたものではない。}}"
+ },
+ "charts": [
+  {
+   "after": {
+    "ja": "論文は、ピッツバーグの例を",
+    "en": "The paper gives the example"
+   },
+   "type": "flow",
+   "title": {
+    "ja": "同じ654ドルが、安くも高くも見える",
+    "en": "The same $654 can look cheap or expensive"
+   },
+   "cols": [
+    {
+     "head": {
+      "ja": "サンフランシスコから",
+      "en": "From San Francisco"
+     },
+     "steps": [
+      {
+       "ja": "前の街の家賃 2,124ドル",
+       "en": "Old city: $2,124"
+      },
+      {
+       "ja": "ピッツバーグの654ドルは「安い」",
+       "en": "$654 in Pittsburgh looks cheap"
+      },
+      {
+       "ja": "相場より高い部屋を借りやすい",
+       "en": "Likely to rent a more expensive home",
+       "hl": 1
+      }
+     ]
+    },
+    {
+     "head": {
+      "ja": "ガズデンから",
+      "en": "From Gadsden"
+     },
+     "steps": [
+      {
+       "ja": "前の街の家賃 433ドル",
+       "en": "Old city: $433"
+      },
+      {
+       "ja": "ピッツバーグの654ドルは「高い」",
+       "en": "$654 in Pittsburgh looks expensive"
+      },
+      {
+       "ja": "相場より安い部屋を選ぶ、と予想",
+       "en": "Expected to choose a cheaper home"
+      }
+     ]
+    }
+   ],
+   "source": {
+    "ja": "論文の例をもとに作成。家賃は寝室2つの部屋の真ん中の値",
+    "en": "Made for this article from the paper. Middle rents for two-bedroom homes"
+   }
+  },
+  {
+   "after": {
+    "ja": "ほかの条件が同じなら、前の街の",
+    "en": "When everything else was the same"
+   },
+   "plain": true,
+   "title": {
+    "ja": "効くのは、おもに今の街の相場",
+    "en": "Local prices matter more than old prices"
+   },
+   "unit": {
+    "ja": "相場が10%高いと、借りる部屋の家賃が何%高いか",
+    "en": "If typical rent is 10% higher, how much more do people pay? (%)"
+   },
+   "series": [
+    {
+     "ja": "家賃の差",
+     "en": "Extra rent"
+    }
+   ],
+   "groups": [
+    {
+     "label": {
+      "ja": "前に住んでいた街",
+      "en": "Old city"
+     },
+     "values": [
+      2.0
+     ]
+    },
+    {
+     "label": {
+      "ja": "今住んでいる街",
+      "en": "New city"
+     },
+     "values": [
+      4.9
+     ]
+    }
+   ],
+   "source": {
+    "ja": "論文の表3（2列目）をもとに作成",
+    "en": "Made for this article from Table 3, column 2"
+   }
+  }
+ ],
+ "recall": [
+  {
+   "section": "第2章 需要と供給の誤謬「恣意の一貫性」",
+   "text": "最初の値段がでたらめでも、一度頭に定着すると、その後の値段の判断まで決めてしまうという節。引っ越した人が前の街の住宅価格に縛られるというこの論文を、アンカリングが暮らしの買い物にも及ぶ例として紹介している。"
+  },
+  {
+   "section": "同じ節の、社会保障番号とワインの実験",
+   "text": "番号の下2桁が上位2割の学生は、コードレスのキーボードに平均56ドル、下位2割の学生は16ドルの値を付けた。カードには、その後の追試では効果がこれほど大きく出ないという報告もある、と補足がある。"
+  },
+  {
+   "section": "第2章「価格を刷り込む」",
+   "text": "ガンの雛が、生まれて最初に見たものを親と思って追いかけるように、人も最初に出会った値段を基準にしてしまう、という話で、この章の考え方の土台を説明している。"
+  }
+ ],
+ "reread": [
+  "第2章 需要と供給の誤謬"
+ ],
+ "paper": {
+  "title": "Mistake #37: The Effect of Previously Encountered Prices on Current Housing Demand",
+  "info": [
+   [
+    "著者",
+    "Uri Simonsohn（ペンシルベニア大学ウォートン校）、George Loewenstein（カーネギーメロン大学）。所属は発表時"
+   ],
+   [
+    "雑誌",
+    "The Economic Journal 116巻、175〜199ページ（査読あり）"
+   ],
+   [
+    "発表",
+    "2006年1月"
+   ],
+   [
+    "読んだ版",
+    "雑誌に載った最終版。著者の勤めるカーネギーメロン大学が公開している。PDFを直接は開けず、文章と表を読み取る道具を通して読み、数字を確かめた。2019年に確かめ直した研究は全文を読んだ。こちらは米国経済学会の大会の論文集に載ったもので、通常の査読は経ていない。"
+   ],
+   [
+    "この論文を取り上げている本",
+    "ダン・アリエリー『予想どおりに不合理』第2章「恣意の一貫性」"
+   ],
+   [
+    "資金",
+    "全米科学財団とカーネギーメロン大学の研究センター（ローウェンスタイン氏の分）"
+   ],
+   [
+    "ライセンス",
+    "論文の図表は載せず、グラフと図は数字と説明をもとに自作した。"
+   ]
+  ],
+  "links": [
+   [
+    "論文の全文（PDF、カーネギーメロン大学）",
+    "https://www.andrew.cmu.edu/user/gl20/GeorgeLoewenstein/Papers_files/pdf/mistake_37.pdf"
+   ],
+   [
+    "雑誌のページ（DOI）",
+    "https://doi.org/10.1111/j.1468-0297.2006.01052.x"
+   ],
+   [
+    "2019年に確かめ直した研究（DOI）",
+    "https://doi.org/10.1257/pandp.20191052"
+   ]
+  ]
+ }
+}
