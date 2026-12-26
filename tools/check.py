@@ -19,9 +19,9 @@ for h in arts:
     bad += ["%s: %s" % (h["id"], x) for x in check_en(a)]
     bad += ["%s: 一覧と本文で %s が違う" % (h["id"], k) for k in h if h[k] != a.get(k)]
     if re.findall(r"^## (.+)$", b, re.M) != list(HEADS): bad.append(h["id"] + ": 見出しの並びが決まりと違う")
-    n = len(re.sub(r"\s|\*\*", "", re.sub(r"^## .*$", "", b, flags=re.M)))
+    n = len(re.sub(r"\s|\*\*", "", re.sub(r"^##+ .*$", "", b, flags=re.M)))
     print(h["id"], "本文%d字" % n)
-    if not 2400 <= n <= 3100: bad.append("%s: 本文 %d字（2,500〜3,000字）" % (h["id"], n))
+    if not 2400 <= n <= 9000: bad.append("%s: 本文 %d字（詳しい版は4,000字から。上限は9,000字）" % (h["id"], n))
     for c in a.get("charts", []):
         if not any(l.startswith(c["after"]["ja"]) for l in b.split("\n")): bad.append(h["id"] + ": グラフの位置が見つからない")
 t = [x["title"] for x in books]

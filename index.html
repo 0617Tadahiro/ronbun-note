@@ -175,6 +175,8 @@
   .enview .entitle{font:700 24px/1.4 Georgia,"Times New Roman",serif;color:#222;margin:18px 0 8px}
   .enview .enmeta{font-size:12.5px;color:#777;margin:0 0 16px}
   .enview .enbody h2{position:relative;font:700 18px/1.5 Georgia,serif;color:#333;padding-left:14px;margin:1.6em 0 .7em}
+  .body h3{font-size:16.5px;font-weight:700;line-height:1.6;color:var(--navy);margin:1.9em 0 .5em}
+  .enview .enbody h3{font:700 17px/1.5 Georgia,serif;color:var(--navy);margin:1.6em 0 .4em}
   .enview .enbody h2::before{content:"";position:absolute;left:0;top:0;width:4px;height:100%;background:#757575}
   .enview .enbody p{font:18px/1.85 Georgia,"Times New Roman",serif;color:#222;margin:0 0 1em}
   .enview .enbody .note p,.enview .enbody .terms p{font-size:16.5px;line-height:1.8}
@@ -322,6 +324,7 @@ function enHTML(a){
     const nm=ln.match(/^\s*\*\*Note\*\*\s*:\s*(?:〈([^〉]+)〉)?\s*(.*)$/);
     if(nm){ endNote(); html+='<div class="note"><span class="nlabel">Note</span>'+(nm[1]?'<span class="nttl">'+inl(nm[1])+'</span>':'')+(nm[2]?"<p>"+sent(nm[2])+"</p>":""); inNote=true; continue; }
     if(/^\s*$/.test(ln)){ endNote(); continue; }
+    if(/^\s*###\s+/.test(ln)){ endNote(); html+="<h3>"+inl(ln.replace(/^\s*###\s+/,""))+"</h3>"; continue; }
     if(/^\s*##\s+/.test(ln)){ endNote(); html+="<h2>"+inl(ln.replace(/^\s*##\s+/,""))+"</h2>"; continue; }
     html+="<p>"+sent(ln)+"</p>";
   }
@@ -435,7 +438,7 @@ async function wpOpen(el){
     if(!out.length){   /* 熟語：タップした語を含む2〜5語の並びを、長いものから */
       const near=(x,d)=>{ const a=[]; let y=x; while(a.length<4){ const all=wpOpen.list; const i=all.indexOf(y)+d; const z=all[i]; if(!z) break;
           const rg=document.createRange(); d>0?(rg.setStartAfter(y),rg.setEndBefore(z)):(rg.setStartAfter(z),rg.setEndBefore(y)); if(!/^\s+$/.test(rg.toString())) break; a.push(z); y=z; } return a; };
-      const blk=el.closest("p,h1,h2,.nttl")||el.parentNode; wpOpen.list=[...blk.querySelectorAll(".w")];
+      const blk=el.closest("p,h1,h2,h3,.nttl")||el.parentNode; wpOpen.list=[...blk.querySelectorAll(".w")];
       const L=near(el,-1).reverse(), R=near(el,1), seq=[...L,el,...R], at=L.length;
       find: for(let n=5;n>=2;n--) for(let s=Math.max(0,at-n+1);s<=at&&s+n<=seq.length;s++){ const ws=seq.slice(s,s+n), k=ws.map(x=>wpStem(x.textContent,ph.i)).join(" ");
         if(Object.prototype.hasOwnProperty.call(ph.p,k)){ const v=ph.p[k];

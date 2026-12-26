@@ -63,6 +63,8 @@ def check_en(a, lv=None):
         for j, x in zip(jh, eh):
             if j.strip() in HEADS and x.strip() != HEADS[j.strip()]:
                 p.append("見出し「%s」は「%s」にする（今は「%s」）" % (j, HEADS[j.strip()], x))
+    if len(re.findall(r"^### ", jb, re.M)) != len(re.findall(r"^### ", b, re.M)):
+        p.append("小見出し（###）の数が日本語と英語で違う")
     for jk, ek in (("用語", "Term"), ("補足", "Note")):
         nj = len(re.findall(r"^\*\*%s\*\*：" % jk, jb, re.M))
         ne = len(re.findall(r"^\*\*%s\*\*: 〈[^〉]+〉 ?\S" % ek, b, re.M))
@@ -84,7 +86,7 @@ def check_en(a, lv=None):
         if k in seen:
             p.append("[[%s]] を2回囲んでいる（最初の1回だけ）" % w)
         seen.add(k)
-    body = "\n".join(l for l in b.split("\n") if not l.startswith("## "))
+    body = "\n".join(l for l in b.split("\n") if not l.startswith("#"))
     n = len(words(plain(body)))
     if n < 120:
         p.append("英語が %d語しかない（本文全体を英語にする）" % n)
@@ -114,7 +116,7 @@ def check_ja(b, jb):
     p, pos = [], 0
     jn = norm(jb)
     for l in b.split("\n"):
-        if not l.strip() or l.startswith("## "):
+        if not l.strip() or l.startswith("#"):
             continue
         t = re.sub(r"^\*\*(Term|Note)\*\*: 〈[^〉]*〉", "", l)
         tail = JA.split(t)[-1]
@@ -130,7 +132,7 @@ def check_ja(b, jb):
             else:
                 pos = k + len(j)
     body = "\n".join(re.sub(r"^\*\*(用語|補足)\*\*：〈[^〉]*〉", "", l) for l in jb.split("\n")
-                     if l.strip() and not l.startswith("## ") and not re.match(r"^\*\*体制\*\*\s*$", l))
+                     if l.strip() and not l.startswith("#") and not re.match(r"^\*\*体制\*\*\s*$", l))
     got = sum(len(norm(m.group(1))) for m in JA.finditer(b))
     if got < len(norm(body)) * 0.95:
         p.append("{{日本語}} が日本語の本文の%d%%しか無い（全部の文を当てる）" % (got * 100 // max(1, len(norm(body)))))
@@ -177,7 +179,7 @@ def check_pairs(b):
 def stats(a):
     e = a.get("en") or {}
     b = e.get("body", "")
-    body = "\n".join(l for l in b.split("\n") if not l.startswith("## "))
+    body = "\n".join(l for l in b.split("\n") if not l.startswith("#"))
     return len(words(plain(body))), len(GLOSS.findall(b))
 
 
