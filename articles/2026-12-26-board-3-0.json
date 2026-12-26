@@ -1,0 +1,260 @@
+{
+ "id": "2026-12-26-board-3-0",
+ "week": "2026-12-20",
+ "headline": "社外取締役は戦略を見きれない　買収ファンド型の取締役会を提案",
+ "summary": "情報も人手も動機も足りない社外取締役に代えて、ファンドの投資先のように動く取締役を加える「ボード3.0」。名づけ親の論文で、何が提案され、何が確かめられていないかを読む。",
+ "fields": [
+  "経営戦略と競争",
+  "M&Aと買収ファンド"
+ ],
+ "kind": "読書カードの本から",
+ "journal": "The Business Lawyer",
+ "year": "2019年",
+ "doi": "",
+ "book": {
+  "id": "ota-tekitaiteki-baishu-activist",
+  "title": "敵対的買収とアクティビスト",
+  "author": "太田洋"
+ },
+ "body": "## 結論\n\n今の米国の上場会社の取締役会は、ほとんどが社外取締役でできている。その社外取締役は、会社の情報も、使える人手も、力を尽くす動機も足りず、経営の戦略を見きれない、とこの論文は言う。そこで、買収ファンドが投資先の会社で使っている取締役会のやり方を、上場会社にも選択肢として取り入れようと提案した。著者はこれを「ボード3.0」と名づけた。ただし、提案であって、効果を数字で確かめた研究ではない。\n\n## 論文の背景\n\n著者は、米コロンビア大学法科大学院のロナルド・ギルソン氏とジェフリー・ゴードン氏。米国法曹協会が関わる法律の雑誌、The Business Lawyerの2019年春号に載った15ページほどの論文だ。OpenAlexで数えられた引用は約10件と少ない。しかし、大学と欧州の研究団体が開いた討論会の題になり、日本の経済産業省の指針づくりでも議論されるなど、実務への影響は大きい。読書カードにした『敵対的買収とアクティビスト』の第6章で、これからの取締役会の姿として取り上げられているので、もとの論文を読んだ。\n\n**補足**：〈著者のギルソン氏とゴードン氏とはどんな人か〉ギルソン氏は、会社法に経済学の考え方を持ち込んだ先駆者として知られる。スタンフォード大学とコロンビア大学で教え、買収をめぐる法律の代表的な教科書も書いた。2026年10月に80歳で亡くなっている。ゴードン氏は、企業統治、買収、金融機関の規制を専門とし、企業統治を研究するコロンビア大学のミルスタイン・センターの共同所長を務める。\n\n### 取締役会は、2度目の作り直しの時期に来ている\n\n論文は、取締役会の形を世代で整理している。1950〜60年代に普通だったのは、最高経営責任者（CEO）と親しい人が集まって助言する取締役会で、これをボード1.0と呼ぶ。メンバーは、社内の役員や、会社と取引のある法律事務所や銀行の人だった。\n\nボード1.0は、3つの出来事で信用を失った。1つ目は、優良企業と見られていた鉄道会社ペン・セントラルの破綻だ。取締役たちは、会社が苦しいことに気づいていなかった。2つ目は、関係のない事業を次々に買って大きくなる経営で、取締役会は経営者を止められなかった。3つ目は1970年代に、多くの会社で違法な政治献金と海外での賄賂が見つかったことだ。当時、不正を見張ることは取締役の仕事と考えられていなかった。\n\nそこで広まったのが、会社と利害関係のない社外取締役が経営者を監督する形、ボード2.0だ。もとになったのは、法学者メルビン・アイゼンバーグ氏が1976年の本で示した考えだった。今では、CEO以外は全員が社外取締役という会社も珍しくない。\n\nCEOの側にも、社外取締役を受け入れる理由があった。社外取締役が承認していれば、敵対的な買収を断る策も、株主からの訴えを退けることも、裁判所に認められやすくなったからだ。大株主になった年金や投資信託も後押しし、2000年代初めの会計不正の後は、法律と取引所の決まりで義務になった。\n\n**用語**：〈社外取締役〉その会社の社員や役員としては働いておらず、外の立場から取締役会に加わる人。この記事では、会社と経済的な利害関係のない「独立」した人を指している。\n\n## 問いとデータ\n\n問いは「社外取締役が中心の取締役会は、今の会社を監督できているのか。できていないなら、どんな形がありうるか」。材料は、企業統治についての過去の研究、買収ファンドへの聞き取り、具体的な会社の例だ。聞き取りをした会社の数や質問の内容は、論文に書かれていない。\n\n### JPモルガンはどれだけ大きくなったか\n\n論文が最初に出す例は、米銀行最大手のJPモルガン・チェースだ。ボード2.0の考えが本になった1976年と2017年を比べると、純収入は18億ドルから996億ドルに、社員は9,662人から25万2,539人に、事業を行う国は16から60に増えた。扱う金融商品も、守るべき規制も、はるかに複雑になっている。\n\n一方、取締役の人数は1975年の24人から、2002年には11〜12人に減った。少人数のほうが監督しやすい、という考えが広まったためだ。この銀行は2012年ごろ、「ロンドンの鯨」と呼ばれた取引で62億ドルの損を出した。損を減らすためのはずの取引で起きた失敗で、著者は、よくできた会社でもリスクの監督に穴があった例として挙げている。\n\n取締役を増やせば、会議がまとまらなくなる。委員会を増やせば、取締役どうしの情報が分かれてしまう。もっと時間を使ってもらえば、報酬を上げることになり、独立した立場と両立しにくいとされてきた。今の形のまま手を加えるだけでは解決しない、というのが著者の出発点だ。\n\n## 分析の方法\n\n統計を使った分析ではなく、考え方を組み立てる論文である。まず、ボード2.0がなぜ生まれ、どこで行き詰まったかを整理する。次に、買収ファンドの投資先の取締役会を調べ、上場会社と何が違うかを取り出す。最後に、それを上場会社に移すための仕組みと、取り入れるきっかけを示している。\n\n**用語**：〈買収ファンド（PEファンド）〉年金などからお金を集めて会社を買い、数年かけて価値を上げてから売る投資会社。\n\n## 明らかになったこと\n\n### 社外取締役に足りない3つのもの\n\n1つ目は情報だ。取締役会はふつう2か月に1度ほどしか開かれず、議題を決めるのも、資料を選ぶのも経営陣になる。経営陣を通さずに入ってくる情報は、ほとんど株価しかない。だから社外取締役は、株価が上がったか、同業より良いかで経営者を評価することになる。\n\n2つ目は、人手と時間だ。社外取締役には、自分のために調べてくれる部下がいない。規制が増えたことで、会議の時間も法令の確認に取られている。著者の1人が出たある会社の合宿では、法務の責任者が1年分の議題を配り、規制の監督に使った時間を塗りつぶして見せた。戦略を話し合う時間がわずかしか残っていないことが、一目で分かったという。\n\n3つ目は、動機だ。報酬の半分ほどは株で払われるが、もとの額が大きくなく、よい働きをしても次の年の報酬は増えない。大企業の社外取締役には、別の会社での経歴を終えかけた人や、引退した人が多い。うまくいったときに得るお金よりも、失敗して評判を落とすことのほうが痛い。そのため、不正を見張ることには向いていても、経営者のリスクのある挑戦を後押しする動機は弱くなる。\n\n### 物言う株主に、言い返せない\n\nこの弱さが表に出るのが、物言う株主が現れたときだ。物言う株主は、株価がさえない会社の株を買い、事業を細かく調べたうえで、戦略や経営者を変えるよう求める。社外取締役よりも、物言う株主のほうが会社に詳しいことさえある。勝ち負けを決めるのは、株の過半を持つ年金や投資信託で、取締役会の説明に説得力がなければ、物言う株主の側に票を入れる。\n\n経営者の言い分が正しい場合もある。競争相手に知られたくない計画は公表できず、公表できなければ株価には表れない。しかし、長い目で見れば正しいという経営者の説明が、いつも正しいとは限らない。市場は先のことを軽く見すぎるかもしれないし、経営者は自分の計画を信じすぎるかもしれない。どちらなのかを社内で見分けて、投資家に説明できる人が、今の取締役会にはいない。\n\n### 買収ファンドの取締役会は、何が違うのか\n\nファンドが買った会社の取締役会は、多くても6人ほどと小さい。買収を手がけた担当者が1〜2人、経営の実務を見る担当者が1〜2人、その業界に詳しい外部の人が1人、そしてCEOという顔ぶれになる。ファンドから来る取締役は働き盛りで、投資先がうまくいくかどうかに、自分の収入と昇進がかかっている。\n\n会議は、必要なら毎週でも開く。議題を決めるのは経営陣ではなく、実務を見る担当者だ。この人はCEOとも、その部下とも頻繁に会う。ファンドの分析担当者も会社の中の情報を見られ、ファンド全体で1社に年に数千時間をかける。そして取締役会には、CEOを辞めさせ、戦略を変える力がある。\n\n昔の買収ファンドのもうけは、借金を増やして税金を減らすことや、事業をばらばらに売ることから出ていた。今はその旨みが薄れている。狙われそうな会社が、先に同じことをするようになったからだ。ところが、取締役会の動かし方だけは、上場したままではまねできない。ファンドが今もお金を集め続けている理由の一つはここにある、と著者は見る。\n\n### ボード3.0の設計図\n\n提案は、社外取締役をなくすことではない。これまでどおりの社外取締役は、不正や法令の監督を続ける。そこに、戦略と事業の成績を見る専門の取締役を加え、「戦略検証委員会」を任せる。この取締役を、社内に置く「戦略分析室」が調べ物で支え、足りなければ外部のコンサルタントも雇える。\n\n新しい取締役には、働き盛りの専門家を迎える。報酬は、長く持つことを条件にした株が中心で、額はファンドの担当者が目安になる。同じ会社にいられる年数には上限を付ける。経営陣と親しくなりすぎるのを防ぎ、次の仕事につながる評判を大事にさせるためだ。\n\n全部の会社に勧めているわけではない。取締役の報酬と分析室の人件費がかかり、経営陣とぶつかることも増える。事業が複雑で外から見えにくい会社ほど、費用に見合う、というのが著者の考えだ。\n\n### 取り入れるきっかけは3つ\n\n1つ目は、CEOが自分から提案する場合だ。中身を詳しく調べる取締役をわざわざ迎えるのは、戦略に自信がある証しになる。2つ目は、今の取締役会が、自分たちだけでは監督しきれないと認める場合。3つ目は、物言う株主と和解するときの条件として入れる場合だ。\n\nさらに論文は、別の道として、ファンドに上場会社の株をまとめて持ってもらう案も示している。ファンドは決まった期間だけ取締役を選ぶ権利を得て、期間が終われば、続けるか、やめるかを双方が決める。分析の人手も、取締役の候補も、ファンドにはすでにそろっているからだ。\n\n**補足**：〈『敵対的買収とアクティビスト』で読んだ人へ〉本は、ボード3.0は「投資家から取締役を迎えよう」という話ではなく、ファンドの担当者のような力のある人を株式報酬で迎えることが主眼だ、と注意している。論文の中心の提案は、そのとおりだ。ただし論文は、読書カードにまとめた本の説明には出てこない別の道として、ファンドに株を持ってもらい、取締役を選ばせる案にも1章を使っている。また、本で批判者として紹介されるヘンダーソン氏は、取締役会の仕事を外部の会社に任せようという別の案の提唱者でもある。論文は最後の章でその案に反論し、任せた先が経営陣の機嫌を取るようになると書いている。\n\n## 結果の確かさ\n\n最も大きな限界は、ボード3.0を入れた会社の成績を調べていないことだ。題に「入門」とあるとおり、議論を始めるための提案として書かれている。ファンドの取締役会が優れているという根拠も、経験豊かなファンドの成績が良いことから推測したもので、取締役会だけの効果を取り出したわけではない。研究費の出どころは書かれていない。\n\n### ファンド型の取締役会を支える証拠\n\n論文が引いている研究の一つに、両方の取締役会を経験した英国の経営者20人への、2008年の聞き取りがある。15人が、ファンドの投資先のほうがはっきり価値を生んでいると答え、上場会社のほうが良いと答えた人はいなかった。5点満点の評価は、ファンド側が平均4.6、上場会社側が3.5だった。社外取締役が使う時間も、年に約54日と19日で差がある。\n\n正式な会議の日数はほぼ同じで、違いは会議の外にあった。現場に出たり、経営陣と話したりする時間が、ファンド側は年35〜40日、上場会社側は3〜5日だった。ただし、不正やリスクの管理、後継者の育成では、上場会社の取締役会のほうが評価が高い。20人の感想なので、業績の差を示したものでもない。\n\n### その後の議論\n\n2人は2020年に、内容を広げた論文を別の雑誌に発表した。2021年に記録が公開された討論会では、取締役経験者から、戦略に使う時間を増やす点は上場会社も見習える、と前向きな声が出ている。一方、ニューヨーク大学のエドワード・ロック氏は、昔からある反対意見を紹介した。外から来た人が会社に詳しくなると、経営陣と同じ仕事を二重に行うことになるか、もう一つの権力になって、誰が会社を動かしているのか分からなくなる、というものだ。\n\nロック氏は、考え自体も新しくはないと話している。1972年、元最高裁判事のアーサー・ゴールドバーグ氏は、航空会社TWAから取締役に誘われ、自分で調べるための部下を付けるなら引き受けると答えた。会社は断り、この話はなくなった。\n\n### 日本ではどうか\n\n本の著者によれば、日本の取締役会が、社外の人が助言する1.0の段階に届いたのは2010年代の前半で、米国から約半世紀遅れている。2015年の企業統治の指針から、監督を重んじる2.0に向かっている途中だ。そこに3.0の話が入ってきた。\n\n経済産業省は2022年に改訂した指針で、投資家の関係者を取締役に迎える場合の注意点をまとめた。利益相反、情報の管理、独立性、開示に気をつけるよう求めているが、迎えることを勧めてはいない（税務の専門誌の解説による）。本には、物言う株主のバリューアクトから取締役を迎えたオリンパスとJSRの例も出てくる。この投資会社は、論文でも、会社と長く付き合う投資家の代表として名前が挙がっている。\n\n## 実務への示唆\n\n論文から読み取れるのは、取締役会の質は、社外の人が何人いるかだけでは決まらないという点だ。誰が議題を決め、誰が資料を集め、取締役が何に時間を使っているかを見ると、監督できているかが分かる。\n\n**補足**：〈Claudeの考え（論文には書かれていない）〉ホテルに投資して運営会社に任せる側にも、同じ問題がある。月に1度の報告会で、運営会社が作った資料だけを見ていれば、議題も情報も相手が選んでいることになる。論文の3つの物差しは、そのまま点検に使える。予約や人件費の元の数字を自分で見られるか、分析する人がいるか、担当者の評価がホテルの成績とつながっているか。\n\n**補足**：〈Claudeの考え（続き）：近づきすぎの防ぎ方〉現場に深く入るほど、運営会社の仕事を二重に行ったり、指示が2か所から出たりするおそれも増える。自分たちが決めることと、運営会社に任せることを、初めに書き分けておきたい。担当を数年で替えるのも、論文の任期の上限と同じ働きをする。",
+ "en": {
+  "level": 1,
+  "headline": "Can outside directors judge strategy? A proposal for fund-style boards",
+  "body": "## Conclusion\n\nToday, the boards of listed companies in the U.S. are mostly made up of outside directors.{{今の米国の上場会社の取締役会は、ほとんどが社外取締役でできている。}} This paper says they cannot really check the company's strategy. They lack information, staff support and strong reasons to work hard.{{その社外取締役は、会社の情報も、使える人手も、力を尽くす動機も足りず、経営の戦略を見きれない、とこの論文は言う。}} So the authors make a proposal. Buyout funds run the boards of the companies they own in a special way. Listed companies should be able to choose something similar.{{そこで、買収ファンドが投資先の会社で使っている取締役会のやり方を、上場会社にも選択肢として取り入れようと提案した。}} The authors call it \"Board 3.0.\"{{著者はこれを「ボード3.0」と名づけた。}} But this is a proposal. It does not test the effect with numbers.{{ただし、提案であって、効果を数字で確かめた研究ではない。}}\n\n## Background of the paper\n\nThe authors are Ronald Gilson and Jeffrey Gordon of Columbia Law School in the U.S.{{著者は、米コロンビア大学法科大学院のロナルド・ギルソン氏とジェフリー・ゴードン氏。}} The paper is about 15 pages long. It appeared in the spring 2019 issue of The Business Lawyer, a law journal linked to the American Bar Association.{{米国法曹協会が関わる法律の雑誌、The Business Lawyerの2019年春号に載った15ページほどの論文だ。}} OpenAlex counts only about ten studies that cite it.{{OpenAlexで数えられた引用は約10件と少ない。}} But it has had a big effect on practice. A university and a European research group held a conference on it. In Japan, it was discussed when the economy ministry updated its guidelines.{{しかし、大学と欧州の研究団体が開いた討論会の題になり、日本の経済産業省の指針づくりでも議論されるなど、実務への影響は大きい。}} A Japanese book on hostile takeovers and activist investors discusses it in Chapter 6. It is a book in our reading cards. So we read the original paper.{{読書カードにした『敵対的買収とアクティビスト』の第6章で、これからの取締役会の姿として取り上げられているので、もとの論文を読んだ。}}\n\n**Note**: 〈Who are Gilson and Gordon?〉Gilson is known as a pioneer. He brought ideas from economics into company law.{{ギルソン氏は、会社法に経済学の考え方を持ち込んだ先駆者として知られる。}} He taught at Stanford and Columbia, and co-wrote a leading textbook on the law of company acquisitions. He died in October 2026 at the age of 80.{{スタンフォード大学とコロンビア大学で教え、買収をめぐる法律の代表的な教科書も書いた。2026年10月に80歳で亡くなっている。}} Gordon studies corporate governance, acquisitions and bank rules. He is a co-director of Columbia's Millstein Center, which studies how companies are governed.{{ゴードン氏は、企業統治、買収、金融機関の規制を専門とし、企業統治を研究するコロンビア大学のミルスタイン・センターの共同所長を務める。}}\n\n### Boards may need a second redesign\n\nThe paper describes boards by generation.{{論文は、取締役会の形を世代で整理している。}} In the 1950s and 1960s, most boards were groups of people close to the chief executive, or CEO. They gave advice. The authors call this Board 1.0.{{1950〜60年代に普通だったのは、最高経営責任者（CEO）と親しい人が集まって助言する取締役会で、これをボード1.0と呼ぶ。}} The members were company officers and people from the company's law firm or bank.{{メンバーは、社内の役員や、会社と取引のある法律事務所や銀行の人だった。}}\n\nThree events destroyed trust in Board 1.0.{{ボード1.0は、3つの出来事で信用を失った。}} First, the railroad company Penn Central went bankrupt. It had been seen as a very safe company. Its directors did not know that it was in trouble.{{1つ目は、優良企業と見られていた鉄道会社ペン・セントラルの破綻だ。取締役たちは、会社が苦しいことに気づいていなかった。}} Second, managers kept buying unrelated businesses to grow bigger. The boards could not stop them.{{2つ目は、関係のない事業を次々に買って大きくなる経営で、取締役会は経営者を止められなかった。}} Third, in the 1970s, many companies were found to have made illegal political payments and paid bribes abroad.{{3つ目は1970年代に、多くの会社で違法な政治献金と海外での賄賂が見つかったことだ。}} At that time, people did not think it was a director's job to watch for such acts.{{当時、不正を見張ることは取締役の仕事と考えられていなかった。}}\n\nThen Board 2.0 spread. Outside directors, who have no business ties with the company, watch over the managers.{{そこで広まったのが、会社と利害関係のない社外取締役が経営者を監督する形、ボード2.0だ。}} It is based on a 1976 book by the legal scholar Melvin Eisenberg.{{もとになったのは、法学者メルビン・アイゼンバーグ氏が1976年の本で示した考えだった。}} Today, in many companies, every director except the CEO is an outside director.{{今では、CEO以外は全員が社外取締役という会社も珍しくない。}}\n\nCEOs also had a reason to accept outside directors.{{CEOの側にも、社外取締役を受け入れる理由があった。}} If outside directors agreed, courts were more likely to accept a company's defense against a hostile takeover. The same was true when the company wanted to end a lawsuit by shareholders.{{社外取締役が承認していれば、敵対的な買収を断る策も、株主からの訴えを退けることも、裁判所に認められやすくなったからだ。}} Pension and mutual funds, which had become large owners, also supported it. After accounting scandals in the early 2000s, laws and stock exchange rules required it.{{大株主になった年金や投資信託も後押しし、2000年代初めの会計不正の後は、法律と取引所の決まりで義務になった。}}\n\n**Term**: 〈Outside director〉This is a board member who does not work for the company as an employee or officer.{{その会社の社員や役員としては働いておらず、外の立場から取締役会に加わる人。}} In this article, it means an independent person with no money ties to the company.{{この記事では、会社と経済的な利害関係のない「独立」した人を指している。}}\n\n## Question and data\n\nThe question is this. Can boards made up mainly of outside directors watch over today's companies? If not, what other form is possible?{{問いは「社外取締役が中心の取締役会は、今の会社を監督できているのか。できていないなら、どんな形がありうるか」。}} The authors use past studies of governance, interviews with buyout funds, and examples of real companies.{{材料は、企業統治についての過去の研究、買収ファンドへの聞き取り、具体的な会社の例だ。}} The paper does not say how many firms they interviewed or what they asked.{{聞き取りをした会社の数や質問の内容は、論文に書かれていない。}}\n\n### How big did JPMorgan become?\n\nThe first example is JPMorgan Chase, the largest U.S. bank.{{論文が最初に出す例は、米銀行最大手のJPモルガン・チェースだ。}} The paper compares 1976, the year of Eisenberg's book, with 2017. Net revenue grew from $1.8 billion to $99.6 billion. Staff grew from 9,662 to 252,539. The number of countries rose from 16 to 60.{{ボード2.0の考えが本になった1976年と2017年を比べると、純収入は18億ドルから996億ドルに、社員は9,662人から25万2,539人に、事業を行う国は16から60に増えた。}} Its financial products and the rules it must follow also became far more complex.{{扱う金融商品も、守るべき規制も、はるかに複雑になっている。}}\n\nBut the number of directors fell. There were 24 in 1975 and 11 or 12 by 2002.{{一方、取締役の人数は1975年の24人から、2002年には11〜12人に減った。}} People had come to believe that small boards watch managers better.{{少人数のほうが監督しやすい、という考えが広まったためだ。}} Around 2012, the bank lost $6.2 billion in trades known as the \"London Whale.\"{{この銀行は2012年ごろ、「ロンドンの鯨」と呼ばれた取引で62億ドルの損を出した。}} These trades were supposed to reduce risk. The authors use this as an example. Even a well-run company had a hole in how it watched its risks.{{損を減らすためのはずの取引で起きた失敗で、著者は、よくできた会社でもリスクの監督に穴があった例として挙げている。}}\n\nIf a company adds more directors, the board becomes hard to run.{{取締役を増やせば、会議がまとまらなくなる。}} If it adds more committees, information gets split among the directors.{{委員会を増やせば、取締役どうしの情報が分かれてしまう。}} If it asks for more time, it must pay more. People have thought that high pay makes it hard to stay independent.{{もっと時間を使ってもらえば、報酬を上げることになり、独立した立場と両立しにくいとされてきた。}} So small changes to the present form will not solve the problem. This is where the authors start.{{今の形のまま手を加えるだけでは解決しない、というのが著者の出発点だ。}}\n\n## Method\n\nThe paper does not use statistics. It builds an argument.{{統計を使った分析ではなく、考え方を組み立てる論文である。}} First, it explains why Board 2.0 was born and where it stopped working.{{まず、ボード2.0がなぜ生まれ、どこで行き詰まったかを整理する。}} Next, it looks at the boards of companies owned by buyout funds. It finds how they differ from those of listed companies.{{次に、買収ファンドの投資先の取締役会を調べ、上場会社と何が違うかを取り出す。}} Last, it shows how to bring this into listed companies, and when a company might do so.{{最後に、それを上場会社に移すための仕組みと、取り入れるきっかけを示している。}}\n\n**Term**: 〈Buyout fund (private equity fund)〉This is an investment firm that collects money from pension funds and others. It buys companies, raises their value over several years, and sells them.{{年金などからお金を集めて会社を買い、数年かけて価値を上げてから売る投資会社。}}\n\n## Findings\n\n### Three things outside directors lack\n\nThe first is information.{{1つ目は情報だ。}} A board usually meets only about once every two months. The managers choose the topics and the documents.{{取締役会はふつう2か月に1度ほどしか開かれず、議題を決めるのも、資料を選ぶのも経営陣になる。}} Almost the only information that does not come from the managers is the stock price.{{経営陣を通さずに入ってくる情報は、ほとんど株価しかない。}} So outside directors judge the managers by the stock price. Did it go up? Did it do better than rivals?{{だから社外取締役は、株価が上がったか、同業より良いかで経営者を評価することになる。}}\n\nThe second is staff and time.{{2つ目は、人手と時間だ。}} Outside directors have no staff to do research for them.{{社外取締役には、自分のために調べてくれる部下がいない。}} Also, there are more rules now. Meetings are filled with checking them.{{規制が増えたことで、会議の時間も法令の確認に取られている。}} One of the authors joined a board retreat at one company. The top lawyer handed out the board's agendas for a full year. The time spent on rules had been blocked out.{{著者の1人が出たある会社の合宿では、法務の責任者が1年分の議題を配り、規制の監督に使った時間を塗りつぶして見せた。}} Everyone could see at once that little time was left to discuss strategy.{{戦略を話し合う時間がわずかしか残っていないことが、一目で分かったという。}}\n\nThe third is motivation.{{3つ目は、動機だ。}} About half of their pay is in stock. But the total is not large, and good work does not raise it the next year.{{報酬の半分ほどは株で払われるが、もとの額が大きくなく、よい働きをしても次の年の報酬は増えない。}} Many outside directors of large companies are near the end of a career at another firm, or already retired.{{大企業の社外取締役には、別の会社での経歴を終えかけた人や、引退した人が多い。}} Losing their good name hurts them more than any money they could gain.{{うまくいったときに得るお金よりも、失敗して評判を落とすことのほうが痛い。}} So they may be good at watching for wrongdoing. But they have little reason to support managers who want to take a business risk.{{そのため、不正を見張ることには向いていても、経営者のリスクのある挑戦を後押しする動機は弱くなる。}}\n\n### They cannot answer activist investors\n\nThis weakness shows when an activist investor arrives.{{この弱さが表に出るのが、物言う株主が現れたときだ。}} Activists buy shares in a company with a weak stock price. They study the business in detail. Then they ask for changes in strategy or managers.{{物言う株主は、株価がさえない会社の株を買い、事業を細かく調べたうえで、戦略や経営者を変えるよう求める。}} Sometimes the activist knows the company better than its outside directors do.{{社外取締役よりも、物言う株主のほうが会社に詳しいことさえある。}} Pension and mutual funds own more than half of the shares, so their votes decide. If the board cannot explain itself well, they may vote for the activist.{{勝ち負けを決めるのは、株の過半を持つ年金や投資信託で、取締役会の説明に説得力がなければ、物言う株主の側に票を入れる。}}\n\nSometimes the managers are right.{{経営者の言い分が正しい場合もある。}} They cannot announce a plan that they want to hide from rivals. And if they cannot announce it, the stock price does not show it.{{競争相手に知られたくない計画は公表できず、公表できなければ株価には表れない。}} But managers may say, \"This is right in the long run,\" and still be wrong.{{しかし、長い目で見れば正しいという経営者の説明が、いつも正しいとは限らない。}} The market may care too little about the future. Managers may believe too much in their own plans.{{市場は先のことを軽く見すぎるかもしれないし、経営者は自分の計画を信じすぎるかもしれない。}} Someone inside the company needs to tell which is true and explain it to investors. Today's boards have no such person.{{どちらなのかを社内で見分けて、投資家に説明できる人が、今の取締役会にはいない。}}\n\n### How are the boards of buyout funds different?\n\nWhen a fund buys a company, the board is small. It rarely has more than six people.{{ファンドが買った会社の取締役会は、多くても6人ほどと小さい。}} One or two people worked on the purchase. One or two look after daily business. One outside person knows the industry well. The last is the CEO.{{買収を手がけた担当者が1〜2人、経営の実務を見る担当者が1〜2人、その業界に詳しい外部の人が1人、そしてCEOという顔ぶれになる。}} The directors from the fund are in the middle of their careers. Their pay and their future at the fund depend on how the company does.{{ファンドから来る取締役は働き盛りで、投資先がうまくいくかどうかに、自分の収入と昇進がかかっている。}}\n\nThe board can meet every week if needed.{{会議は、必要なら毎週でも開く。}} The person from the fund who looks after the business sets the topics, not the managers.{{議題を決めるのは経営陣ではなく、実務を見る担当者だ。}} This person often meets the CEO and the people under the CEO.{{この人はCEOとも、その部下とも頻繁に会う。}} The fund's analysts can also see inside information. The fund spends thousands of hours a year on each company.{{ファンドの分析担当者も会社の中の情報を見られ、ファンド全体で1社に年に数千時間をかける。}} And the board has the power to fire the CEO and change the strategy.{{そして取締役会には、CEOを辞めさせ、戦略を変える力がある。}}\n\nIn the early days, funds made money in financial ways. They used debt to cut taxes, or sold a company in pieces.{{昔の買収ファンドのもうけは、借金を増やして税金を減らすことや、事業をばらばらに売ることから出ていた。}} Today, these gains are smaller. Companies that might be bought now do the same things first.{{今はその旨みが薄れている。狙われそうな会社が、先に同じことをするようになったからだ。}} But a listed company cannot copy how the fund runs the board.{{ところが、取締役会の動かし方だけは、上場したままではまねできない。}} The authors think this is one reason why funds still attract money.{{ファンドが今もお金を集め続けている理由の一つはここにある、と著者は見る。}}\n\n### The design of Board 3.0\n\nThe proposal does not remove outside directors.{{提案は、社外取締役をなくすことではない。}} They keep their job of watching for wrongdoing and checking the rules.{{これまでどおりの社外取締役は、不正や法令の監督を続ける。}} The company adds a new type of director. They check strategy and business results, and they run a \"Strategy Review Committee.\"{{そこに、戦略と事業の成績を見る専門の取締役を加え、「戦略検証委員会」を任せる。}} A \"Strategic Analysis Office\" inside the company does research for them. If they need more, they can hire outside consultants.{{この取締役を、社内に置く「戦略分析室」が調べ物で支え、足りなければ外部のコンサルタントも雇える。}}\n\nThe new directors should be experts in the middle of their careers.{{新しい取締役には、働き盛りの専門家を迎える。}} They are paid mainly in stock linked to long-term results. The pay at buyout funds is a useful guide.{{報酬は、長く持つことを条件にした株が中心で、額はファンドの担当者が目安になる。}} There is a limit on how many years they can stay at one company.{{同じ会社にいられる年数には上限を付ける。}} This keeps them from getting too close to the managers. It also makes them care about their name, which leads to their next job.{{経営陣と親しくなりすぎるのを防ぎ、次の仕事につながる評判を大事にさせるためだ。}}\n\nThe authors do not say that every company should do this.{{全部の会社に勧めているわけではない。}} It costs money for the directors and the office. There will also be more conflict with managers.{{取締役の報酬と分析室の人件費がかかり、経営陣とぶつかることも増える。}} They think it is worth the cost for companies whose business is complex and hard to see from outside.{{事業が複雑で外から見えにくい会社ほど、費用に見合う、というのが著者の考えだ。}}\n\n### Three ways to begin\n\nFirst, the CEO may suggest it.{{1つ目は、CEOが自分から提案する場合だ。}} A CEO who invites directors to look closely at everything is showing confidence in the strategy.{{中身を詳しく調べる取締役をわざわざ迎えるのは、戦略に自信がある証しになる。}} Second, the present board may admit that it cannot do the job alone.{{2つ目は、今の取締役会が、自分たちだけでは監督しきれないと認める場合。}} Third, it may be part of a deal to end a fight with an activist.{{3つ目は、物言う株主と和解するときの条件として入れる場合だ。}}\n\nThe paper also shows another way. A buyout fund could buy a large number of shares in a listed company.{{さらに論文は、別の道として、ファンドに上場会社の株をまとめて持ってもらう案も示している。}} For a set period, the fund would have the right to choose directors. When the period ends, both sides decide whether to continue or stop.{{ファンドは決まった期間だけ取締役を選ぶ権利を得て、期間が終われば、続けるか、やめるかを双方が決める。}} The fund already has the analysts and the people who could be directors.{{分析の人手も、取締役の候補も、ファンドにはすでにそろっているからだ。}}\n\n**Note**: 〈For readers of the book on takeovers and activists〉The book gives a warning. Board 3.0 does not mean \"take directors from investors.\" The main point is to bring in people with the skills of a fund manager and pay them in stock.{{本は、ボード3.0は「投資家から取締役を迎えよう」という話ではなく、ファンドの担当者のような力のある人を株式報酬で迎えることが主眼だ、と注意している。}} This is right about the paper's main proposal.{{論文の中心の提案は、そのとおりだ。}} But the paper also spends one section on another way. It is not in our reading card on the book. A fund buys shares and chooses directors.{{ただし論文は、読書カードにまとめた本の説明には出てこない別の道として、ファンドに株を持ってもらい、取締役を選ばせる案にも1章を使っている。}} Also, the book introduces Todd Henderson as a critic. He has his own idea. He wants companies to hire an outside firm to do the board's work.{{また、本で批判者として紹介されるヘンダーソン氏は、取締役会の仕事を外部の会社に任せようという別の案の提唱者でもある。}} The paper argues against his idea near the end. It says the outside firm would try to please the managers who chose it.{{論文は最後の章でその案に反論し、任せた先が経営陣の機嫌を取るようになると書いている。}}\n\n## How sure are the results?\n\nThe biggest limit is clear. The authors did not study the results of any company that used Board 3.0.{{最も大きな限界は、ボード3.0を入れた会社の成績を調べていないことだ。}} The title says \"An Introduction.\" They wrote it to start a discussion.{{題に「入門」とあるとおり、議論を始めるための提案として書かれている。}} They say fund boards are good because experienced funds have good results. But this does not separate the effect of the board from other causes.{{ファンドの取締役会が優れているという根拠も、経験豊かなファンドの成績が良いことから推測したもので、取締役会だけの効果を取り出したわけではない。}} The paper does not say who paid for the work.{{研究費の出どころは書かれていない。}}\n\n### Evidence for fund-style boards\n\nThe paper cites a study from the UK. In 2008, researchers interviewed 20 business leaders who had served on both types of boards.{{論文が引いている研究の一つに、両方の取締役会を経験した英国の経営者20人への、2008年の聞き取りがある。}} Fifteen said that fund boards clearly added more value. Nobody said that public boards were better.{{15人が、ファンドの投資先のほうがはっきり価値を生んでいると答え、上場会社のほうが良いと答えた人はいなかった。}} On a five-point scale, fund boards got 4.6 on average, and public boards got 3.5.{{5点満点の評価は、ファンド側が平均4.6、上場会社側が3.5だった。}} Time was also different. Outside directors spent about 54 days a year at fund companies, and 19 at public companies.{{社外取締役が使う時間も、年に約54日と19日で差がある。}}\n\nThe number of days in formal meetings was about the same. The difference was outside the meetings.{{正式な会議の日数はほぼ同じで、違いは会議の外にあった。}} Fund directors spent 35 to 40 days a year in informal contact, such as talking with managers. Public directors spent only 3 to 5.{{現場に出たり、経営陣と話したりする時間が、ファンド側は年35〜40日、上場会社側は3〜5日だった。}} But public boards were better at some things. They scored higher on governance, risk, and training the next leaders.{{ただし、不正やリスクの管理、後継者の育成では、上場会社の取締役会のほうが評価が高い。}} Also, these are the views of 20 people. They do not prove a difference in results.{{20人の感想なので、業績の差を示したものでもない。}}\n\n### The debate since then\n\nIn 2020, the two authors published a longer version in another journal.{{2人は2020年に、内容を広げた論文を別の雑誌に発表した。}} A record of a conference came out in 2021. Some people with board experience liked the idea. They said public boards can learn to spend more time on strategy.{{2021年に記録が公開された討論会では、取締役経験者から、戦略に使う時間を増やす点は上場会社も見習える、と前向きな声が出ている。}} On the other hand, Edward Rock of New York University explained an old argument against it.{{一方、ニューヨーク大学のエドワード・ロック氏は、昔からある反対意見を紹介した。}} Suppose an outsider learns a lot about the company. Then the outsider may just repeat the managers' work. Or the outsider may become a second center of power. Then nobody knows who runs the company.{{外から来た人が会社に詳しくなると、経営陣と同じ仕事を二重に行うことになるか、もう一つの権力になって、誰が会社を動かしているのか分からなくなる、というものだ。}}\n\nRock also said that the idea is not really new.{{ロック氏は、考え自体も新しくはないと話している。}} In 1972, the airline TWA asked Arthur Goldberg, a former Supreme Court judge, to join its board. He said yes, but only if he could have his own staff to study the company.{{1972年、元最高裁判事のアーサー・ゴールドバーグ氏は、航空会社TWAから取締役に誘われ、自分で調べるための部下を付けるなら引き受けると答えた。}} TWA said no, and he did not join.{{会社は断り、この話はなくなった。}}\n\n### What about Japan?\n\nAccording to the book, Japanese boards reached the 1.0 stage only in the early 2010s. This was about half a century after the U.S.{{本の著者によれば、日本の取締役会が、社外の人が助言する1.0の段階に届いたのは2010年代の前半で、米国から約半世紀遅れている。}} Since a 2015 code on corporate governance, they have been moving toward 2.0.{{2015年の企業統治の指針から、監督を重んじる2.0に向かっている途中だ。}} Then the idea of 3.0 arrived.{{そこに3.0の話が入ってきた。}}\n\nIn 2022, Japan's economy ministry updated its guidelines. They list points to watch when a company takes a director from an investor.{{経済産業省は2022年に改訂した指針で、投資家の関係者を取締役に迎える場合の注意点をまとめた。}} Companies should be careful about conflicts of interest, information, independence and disclosure. But the guidelines do not recommend it. This is based on an article in a tax magazine.{{利益相反、情報の管理、独立性、開示に気をつけるよう求めているが、迎えることを勧めてはいない（税務の専門誌の解説による）。}} The book also gives two examples. Olympus and JSR each took a director from the activist investor ValueAct.{{本には、物言う株主のバリューアクトから取締役を迎えたオリンパスとJSRの例も出てくる。}} The paper names the same firm too. It calls it a leading example of an investor that builds a long relationship with a company.{{この投資会社は、論文でも、会社と長く付き合う投資家の代表として名前が挙がっている。}}\n\n## Lessons for work\n\nThe paper shows that the number of outside directors does not decide how good a board is.{{論文から読み取れるのは、取締役会の質は、社外の人が何人いるかだけでは決まらないという点だ。}} Look at who sets the topics, who collects the documents, and how directors spend their time. This tells you whether they can really watch the company.{{誰が議題を決め、誰が資料を集め、取締役が何に時間を使っているかを見ると、監督できているかが分かる。}}\n\n**Note**: 〈Claude's view (not in the paper)〉Investors who own a hotel and leave it to an operator have the same problem.{{ホテルに投資して運営会社に任せる側にも、同じ問題がある。}} Suppose they only see the operator's documents at a monthly meeting. Then the operator chooses both the topics and the information.{{月に1度の報告会で、運営会社が作った資料だけを見ていれば、議題も情報も相手が選んでいることになる。}} The three points in the paper can be used as a check.{{論文の3つの物差しは、そのまま点検に使える。}} Can you see the raw numbers on bookings and labor costs yourself? Is there someone to study them? Is your own team's reward linked to the hotel's results?{{予約や人件費の元の数字を自分で見られるか、分析する人がいるか、担当者の評価がホテルの成績とつながっているか。}}\n\n**Note**: 〈Claude's view (continued): how not to get too close〉The deeper you go, the more likely you are to repeat the operator's work. Staff may also get orders from two places.{{現場に深く入るほど、運営会社の仕事を二重に行ったり、指示が2か所から出たりするおそれも増える。}} So write down from the start what you decide and what the operator decides.{{自分たちが決めることと、運営会社に任せることを、初めに書き分けておきたい。}} Changing the person in charge every few years works like the limit on years in the paper.{{担当を数年で替えるのも、論文の任期の上限と同じ働きをする。}}"
+ },
+ "charts": [
+  {
+   "after": {
+    "ja": "そこで広まったのが、会社と利害関係のない",
+    "en": "Then Board 2.0 spread"
+   },
+   "type": "table",
+   "title": {
+    "ja": "取締役会の3つの世代",
+    "en": "Three generations of boards"
+   },
+   "cols": [
+    {
+     "ja": "1.0 助言",
+     "en": "1.0 Advice"
+    },
+    {
+     "ja": "2.0 監督",
+     "en": "2.0 Watching"
+    },
+    {
+     "ja": "3.0 提案",
+     "en": "3.0 Proposal"
+    }
+   ],
+   "rows": [
+    {
+     "ja": "主な時期",
+     "en": "When",
+     "cells": [
+      {
+       "ja": "1950〜60年代",
+       "en": "1950s–60s"
+      },
+      {
+       "ja": "1970年代の終わりから今",
+       "en": "Late 1970s to now"
+      },
+      {
+       "ja": "2019年に提案",
+       "en": "Proposed in 2019"
+      }
+     ]
+    },
+    {
+     "ja": "取締役になる人",
+     "en": "Who",
+     "cells": [
+      {
+       "ja": "社内の役員、取引先の弁護士や銀行家",
+       "en": "Officers, the company's lawyers and bankers"
+      },
+      {
+       "ja": "利害関係のない社外の人。引退した人も多い",
+       "en": "Independent outsiders, many retired"
+      },
+      {
+       "ja": "2.0の人に、働き盛りの専門家を加える",
+       "en": "2.0 members plus mid-career experts"
+      }
+     ]
+    },
+    {
+     "ja": "会社の情報",
+     "en": "Information",
+     "cells": [
+      {
+       "ja": "会社の苦境にも気づかない例があった",
+       "en": "Some did not even see trouble"
+      },
+      {
+       "ja": "経営陣の資料と株価が頼り",
+       "en": "Managers' papers and the stock price"
+      },
+      {
+       "ja": "社内の分析室が支える",
+       "en": "An office inside does research"
+      }
+     ]
+    },
+    {
+     "ja": "弱いところ",
+     "en": "Weak point",
+     "cells": [
+      {
+       "ja": "経営者を止められない",
+       "en": "Cannot stop the managers"
+      },
+      {
+       "ja": "戦略の良し悪しを見きれない",
+       "en": "Cannot judge the strategy"
+      },
+      {
+       "ja": "費用がかかる。効果は未確認",
+       "en": "Costly, and not yet tested"
+      }
+     ]
+    }
+   ],
+   "source": {
+    "ja": "論文の説明をもとに作成",
+    "en": "Made for this article from the paper"
+   }
+  },
+  {
+   "after": {
+    "ja": "提案は、社外取締役をなくす",
+    "en": "The proposal does not remove"
+   },
+   "type": "flow",
+   "title": {
+    "ja": "ボード3.0は、2種類の取締役で役目を分ける",
+    "en": "Board 3.0 splits the work between two types of directors"
+   },
+   "top": {
+    "ja": "取締役会",
+    "en": "The board",
+    "hl": 1
+   },
+   "cols": [
+    {
+     "head": {
+      "ja": "これまでの社外取締役",
+      "en": "Outside directors as before"
+     },
+     "steps": [
+      {
+       "ja": "監査、報酬などの委員会",
+       "en": "Audit, pay and other committees"
+      },
+      {
+       "ja": "不正と法令を見張る",
+       "en": "Watch for wrongdoing and check rules"
+      }
+     ]
+    },
+    {
+     "head": {
+      "ja": "新しく加える取締役",
+      "en": "New directors"
+     },
+     "steps": [
+      {
+       "ja": "戦略検証委員会（社内の戦略分析室が支える）",
+       "en": "Strategy Review Committee, helped by an office inside the company"
+      },
+      {
+       "ja": "戦略と事業の成績を確かめる",
+       "en": "Check strategy and business results"
+      }
+     ]
+    }
+   ],
+   "source": {
+    "ja": "論文の説明をもとに作成",
+    "en": "Made for this article from the paper"
+   }
+  }
+ ],
+ "recall": [
+  {
+   "section": "第6章 敵対的買収と株主アクティビズムの将来 2 ボード2.0とボード3.0",
+   "text": "米国の取締役会は、助言する1.0から監督する2.0へ移った。物言う株主が大企業の戦略にまで踏み込むようになり、社外取締役の情報、リソース、意欲の限界を指摘したのが、2019年のこの論文だった。"
+  },
+  {
+   "section": "同じ節の「ボード3.0は目指すべきモデルなのか」",
+   "text": "著者は、1.0や2.0に代わる新しい標準とは言えず、会社によっては最適な形になりうる、という程度だと見る。どの会社にも合うわけではないという、ヘンダーソン教授の批判を引いている。"
+  },
+  {
+   "section": "同じ節の「垂直的から水平的なエージェンシー問題へ」",
+   "text": "問題の中心は、株主と経営者の対立から、短期で動く物言う株主とほかの株主との対立へ移ってきた。オリンパスやJSRのように取締役を受け入れるなら、株の買い増しや情報の共有を契約で縛っておく必要がある。"
+  }
+ ],
+ "reread": [
+  "第6章 敵対的買収と株主アクティビズムの将来"
+ ],
+ "paper": {
+  "title": "Board 3.0: An Introduction",
+  "info": [
+   [
+    "著者",
+    "Ronald J. Gilson（コロンビア大学、スタンフォード大学名誉教授）、Jeffrey N. Gordon（コロンビア大学）。所属は発表時"
+   ],
+   [
+    "雑誌",
+    "The Business Lawyer 74巻、351ページから"
+   ],
+   [
+    "発表",
+    "2019年春"
+   ],
+   [
+    "読んだ版",
+    "2019年2月9日付の掲載前の原稿の全文（コロンビア大学ミルスタイン・センターが公開）。雑誌の最終版とは照らしていない。2020年の続編は一部、2021年の討論会の記録は関係する箇所、英国の聞き取りはマッキンゼーの記事と要旨で確かめた。"
+   ],
+   [
+    "この論文を取り上げている本",
+    "太田洋『敵対的買収とアクティビスト』第6章2"
+   ],
+   [
+    "資金",
+    "論文に記載なし。ファンドの関係者への聞き取りに謝辞がある"
+   ],
+   [
+    "ライセンス",
+    "論文の図表は載せず、図は説明をもとに自作した。"
+   ]
+  ],
+  "links": [
+   [
+    "読んだ全文（PDF、コロンビア大学）",
+    "https://millstein.law.columbia.edu/sites/millstein.law.columbia.edu/files/content/docs/Jeff%20Gordon%20-%20Gilson-Gordon%20Board%203.0%20SSRN%20w%20abstract.pdf"
+   ],
+   [
+    "雑誌の書誌（コロンビア大学）",
+    "https://scholarship.law.columbia.edu/faculty_scholarship/2294"
+   ],
+   [
+    "2020年の続編（PDF、経済産業研究所が公開）",
+    "https://www.rieti.go.jp/jp/projects/trinity_management/data/column_03_paper_en.pdf"
+   ],
+   [
+    "2021年の討論会の記録（PDF）",
+    "https://www.ecgi.global/sites/default/files/fraidin_columbiajournal_nov2021.pdf"
+   ],
+   [
+    "英国の20人への聞き取り（マッキンゼー）",
+    "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/the-voice-of-experience-public-versus-private-equity"
+   ],
+   [
+    "日本の指針の解説（T&Amaster）",
+    "https://www.sn-hoki.co.jp/article/tamasters/tamaster2210635/"
+   ]
+  ]
+ }
+}

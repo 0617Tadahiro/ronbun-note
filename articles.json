@@ -2,6 +2,44 @@
  "updated": "2026-12-26",
  "articles": [
   {
+   "id": "2026-12-26-board-3-0",
+   "week": "2026-12-20",
+   "headline": "社外取締役は戦略を見きれない　買収ファンド型の取締役会を提案",
+   "summary": "情報も人手も動機も足りない社外取締役に代えて、ファンドの投資先のように動く取締役を加える「ボード3.0」。名づけ親の論文で、何が提案され、何が確かめられていないかを読む。",
+   "fields": [
+    "経営戦略と競争",
+    "M&Aと買収ファンド"
+   ],
+   "kind": "読書カードの本から",
+   "journal": "The Business Lawyer",
+   "year": "2019年",
+   "doi": "",
+   "book": {
+    "id": "ota-tekitaiteki-baishu-activist",
+    "title": "敵対的買収とアクティビスト",
+    "author": "太田洋"
+   }
+  },
+  {
+   "id": "2026-12-26-local-strategy-outsourcing",
+   "week": "2026-12-20",
+   "headline": "地方創生の計画、77%の市町村が外部委託　費用の過半は東京へ",
+   "summary": "全国の市町村に聞いた2017年の調査。自前で作った役所のほうが満足度は高かったが、「丸投げ」だったかどうかは調べていない。『過疎ビジネス』の数字を、もとの論文で確かめる。",
+   "fields": [
+    "観光と地域",
+    "経営戦略と競争"
+   ],
+   "kind": "読書カードの本から",
+   "journal": "自治総研",
+   "year": "2018年",
+   "doi": "",
+   "book": {
+    "id": "yokoyama-kaso-business",
+    "title": "過疎ビジネス",
+    "author": "横山勲"
+   }
+  },
+  {
    "id": "2026-12-26-fine-is-a-price",
    "week": "2026-12-20",
    "headline": "お迎えの遅刻に罰金、かえって約2倍に　イスラエルの保育園",
@@ -13,7 +51,12 @@
    "kind": "有名な論文",
    "journal": "The Journal of Legal Studies",
    "year": "2000年",
-   "doi": "10.1086/468061"
+   "doi": "10.1086/468061",
+   "book": {
+    "id": "ariely-yosoudoori-fugouri",
+    "title": "予想どおりに不合理",
+    "author": "ダン・アリエリー"
+   }
   },
   {
    "id": "2026-12-23-ai-hotel-booking",

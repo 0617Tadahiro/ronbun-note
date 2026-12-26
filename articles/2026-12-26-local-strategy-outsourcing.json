@@ -1,0 +1,198 @@
+{
+ "id": "2026-12-26-local-strategy-outsourcing",
+ "week": "2026-12-20",
+ "headline": "地方創生の計画、77%の市町村が外部委託　費用の過半は東京へ",
+ "summary": "全国の市町村に聞いた2017年の調査。自前で作った役所のほうが満足度は高かったが、「丸投げ」だったかどうかは調べていない。『過疎ビジネス』の数字を、もとの論文で確かめる。",
+ "fields": [
+  "観光と地域",
+  "経営戦略と競争"
+ ],
+ "kind": "読書カードの本から",
+ "journal": "自治総研",
+ "year": "2018年",
+ "doi": "",
+ "book": {
+  "id": "yokoyama-kaso-business",
+  "title": "過疎ビジネス",
+  "author": "横山勲"
+ },
+ "body": "## 結論\n\n国が2015年度に全国の市町村へ求めた、人口減少対策の計画「地方版総合戦略」。回答した1,342市町村の77.3%が、その計画づくりをコンサルタントなどに委託していた。自分たちだけで作った市町村のほうが、できあがった計画にも、役所内の議論にも満足していた。ただし、委託したせいで満足度が下がったとまでは、この調査では言えない。\n\n## 論文の背景\n\n著者は、地方自治総合研究所の客員研究員だった坂本誠氏。研究所の月刊誌『自治総研』の2018年4月号に載った、25ページの調査報告だ。ほかの研究者による審査があったかどうかは、確かめられなかった。それでも選んだのは、全市町村に聞いた調査で8割近くが答えており、読書カードにした『過疎ビジネス』の第4章で、大事な根拠として使われているからだ。\n\n**補足**：〈著者の坂本誠氏とはどんな人か〉農業経済学を専門とし、農山村の集落のつながりを研究してきた。鳥取大学で教えたほか、町村の全国組織である全国町村会の調査室長も務めている。本では、NPO法人ローカルグランドデザインの理事として取材に答えている。町や村の側をよく知る研究者だという点は、読むときに頭に置いておきたい。\n\n### 「消える市町村」の衝撃から、1年あまりで全国に計画ができた\n\n始まりは、元総務大臣の増田寛也氏らが2013年末から出した報告だった。2014年5月には、20〜30代の女性が2040年までに半分以下に減る市町村が896あると公表した。全国の市町村の約半分にあたり、大きな話題になった。\n\n国の動きは速かった。9月には担当の本部を作り、11月には「まち・ひと・しごと創生法」が成立した。法律は、市町村にも計画を作るよう求めている。努力義務なので、作らなくても罰はない。しかし、計画がなければ、事業に使える新しい交付金を申請できなかった。国はさらに、計画づくりの費用として、1つの市町村に1,000万円の予算を付けた。\n\nその結果、法律ができてから1年あまりで、99.8%の市町村が計画を作り終えた。国は手引きで、必要な調査を民間に委託してもよいが、計画を書く作業は自治体自らが行うように、と求めていた。計画のきっかけを作った増田氏も、コンサルタントに任せることを繰り返し戒めていた。\n\n### それまでの議論\n\n増田氏らの報告には、すぐに反論が出た。農山村を研究する小田切徳美氏は、都市から農山村へ移り住む人の動きが現れていると論じ、報告が「農村をたたむ」方向に使われることを警戒した。では、実際に計画を作った役所の中では、何が起きていたのか。論文が先行研究として挙げるのは、北海道大学の関係者による、北海道の市町村だけの調査だ。この論文は、同じような問いを全国に広げた。\n\n## 問いとデータ\n\n問いは「短い間に計画を作るよう求められた市町村は、どう対応し、どう感じたのか」。2017年11月に、東京の特別区を含む1,741の市町村すべてに質問用紙を郵送した。1,348から返事があり、白紙の5つと、計画を作っていなかった東京都中央区を除く1,342を集計している。回答率は77.4%になる。\n\n## 分析の方法\n\n質問は18問で、ほぼ全部が選択式だ。委託したか、その理由、委託先と金額、できた計画への満足度、国や県との関係などを聞いた。最後に自由に書ける欄がある。分析は、答えの割合を出し、委託したかどうか、人口、財政の強さなどで分けて比べる方法による。差が偶然かどうかを確かめる計算や、ほかの条件をそろえる計算は行っていない。\n\n## 明らかになったこと\n\n### 小さな町より、中くらいの市のほうが委託していた\n\n委託した市町村は1,037で、77.3%にのぼる。人手の足りない小さな町や村ほど委託が多い、と考えたくなるが、そうではなかった。人口5,000人未満では73.6%で、平均より低い。最も高いのは人口10万〜15万人の88.6%で、政令指定都市は33.3%だった。\n\n委託した理由は、専門知識を補うためが79.6%、職員の事務を減らすためが72.8%、国の交付金があったためが62.3%の順に多い。数値の目標を立てて見直すという、慣れない作り方が求められた。しかも2015年度は、プレミアム商品券とマイナンバーの準備が重なった年だった。反対に、委託しなかった304市町村では、70.1%が「職員で策定するべきだから」と答えている。\n\n### 1,000万円の予算の、すぐ下に集まった金額\n\n金額を答えた598市町村では、83.9%が400万円以上1,000万円未満に収まる。最も多いのは800万円台で、1,000万円以上は3.2%しかない。国が付けた1,000万円が、値段の目安になっていた様子がうかがえる。598市町村の合計は約40億7,000万円だった。\n\nその53.3%を、東京都に本社がある会社が受け取っている。東京への一極集中を直すための計画なのに、計画を作るお金の過半が東京へ流れたことになる。2位は京都府の7.9%、3位は北海道の4.0%だった。論文はこれを、計画づくりの費用が「一極集中」した、と表現している。\n\n受注が最も多かったのは、東京の出版社系の会社だった。論文では名前を伏せてA社と呼び、93市町村、約5億900万円分を引き受けている。A社に満足していると答えた市町村は52.7%で、上位10社の中で最も低い。受注額の平均が低い会社ほど、満足度が低い傾向があった。\n\n### 自分たちで作った役所のほうが、よく話し合えていた\n\nできあがった計画に「十分に満足している」と答えた割合は、委託した市町村で13.1%、しなかった市町村で20.7%だった。差が大きいのは、役所の中で十分に議論できたかどうかだ。「十分にできた」は、委託した側の11.1%に対し、しなかった側は21.4%にのぼる。\n\n意外なのは時間だ。事務を減らすために委託したはずなのに、作る期間を十分に確保できたと答えたのは、委託しなかった市町村のほうに多かった。論文も「やや意外な結果」と書いている。外の会社に頼んでも、説明、資料集め、確認の仕事は残るからかもしれないが、論文は理由を調べていない。\n\nただし、委託した側も、約7割は委託先に満足している。委託が失敗だったという結果ではない。著者も、コンサルタントは要らないという考えには立たない、と断っている。\n\n### 成果は認めるが、負担が重く、使いにくい\n\n国の地方創生の政策が成果をあげていると答えた市町村は68.3%ある。一方で、役所全体の事務が負担だったという答えは96.1%にのぼった。\n\n自由に書ける欄には242市町村が意見を寄せ、173が否定的な内容だった。最も多い不満は、交付金の決まりが細かく使いにくいという63件で、事務の負担が34件、国の統制が強く地域に合わないという30件が続く。人口減少への対応は、そもそも国の仕事ではないか、という声も15件あった。\n\n国からの統制が強まっていると感じる市町村は64.1%で、小さく、財政の弱い町や村ほど多かった。国全体の人口が減る中で市町村を競わせても、小さくなるものを奪い合うだけだ、と著者は結論で書いている。\n\n**補足**：〈『過疎ビジネス』で読んだ人へ〉本は、この77.3%を、自治体がコンサルに「丸投げ」していた構造を示す数字として紹介している。しかし論文は、何をどこまで委託したかは聞いていない、と断っている。必要な調査だけを頼んだ所も、案を丸ごと書いてもらった所も、同じ「委託した」に入る。「丸投げが目立つ」というのは、著者の坂本氏が本の取材で話した見方で、この調査の数字から出てくる結論ではない。\n\n## 結果の確かさ\n\n全市町村の8割近くが答えているので、委託の割合や金額の全体像は信頼しやすい。弱いのは、満足度の比較だ。もともと力のある職員がそろった役所ほど、委託せずに作れて、計画にも満足しやすいのかもしれない。そうであれば、委託しなかったことが満足の原因とは言えない。満足度は自分で付けた点なので、計画の質が高いことの証明にもならない。\n\n計画を作ってから2年がたち、担当者が替わっている所もあると、論文自身が断っている。否定的な意見の分け方も、著者1人の判断による。この研究所は、自治体の職員がつくる労働組合の全国組織、自治労が1974年に設立した。職員の負担の重さを訴える立場に近い組織だということも、知ったうえで読みたい。\n\n### 次の計画では、委託が減っていた\n\n続きを調べたのは、大正大学の地域構想研究所だ。2020年2〜3月に全市町村へ聞き、710から答えを得ている。2期目の計画を2019年度中に作り終えると答えた421市町村では、60.8%が「まったく外部委託しなかった」と答えた。委託を減らした、またはしなかった理由は、経費の節約が62.2%、職員の仕事だからが48.8%だった。聞き方も答えた市町村も違うので、77.3%と直接は比べられない。それでも、最初の計画のときの委託の多さは、急がされて予算も付いた時期に特有のものだった可能性がある。\n\n政策そのものの成果はどうか。国は2024年6月、10年間を振り返る報告書で、人口減少や東京圏への一極集中の「大きな流れを変えるには至っておらず」と認めた。成果が出た地域の多くも移り住む人が増えたためで、地域どうしの「人口の奪い合い」になっているという指摘にも触れている。6年前に著者が結論で書いた心配と重なる。\n\n### 海外ではどうか\n\n公的な機関とコンサルタントの関係は、英国でも調べられている。イングランドの公立病院120組織を4年分調べた研究では、コンサルタントに多く払った病院ほど、効率が悪くなる傾向があった。もともと効率の悪い病院が頼んでいるだけではないか、という点も確かめている。ただし、効率の悪化は1組織あたり年1万ポンドほどと小さく、よく使う病院の中には良くなった所もあった。\n\n## 実務への示唆\n\n論文から読み取れるのは、外に頼むかどうかより、頼んだ後も中で話し合う時間が残るかどうかが大事らしい、という点だ。委託した市町村としなかった市町村の差は、計画の満足度よりも、役所の中の議論で大きかった。もう一つは、予算の額が値段を決めてしまうことだ。1,000万円という数字を先に示すと、必要な仕事の量ではなく、その数字に合わせた見積もりが集まりやすい。\n\n**補足**：〈Claudeの考え（論文には書かれていない）〉ホテルの開発や地域の観光計画でも、調査会社やコンサルタントに報告書を頼むことは多い。頼む側なら、データ集めや法律の確認は任せても、何を目指すか、何をやめるかは自分たちで書くと決めておくとよさそうだ。頼まれる側なら、報告書を渡す日よりも、相手の社内で話し合う日を先に予定に入れたい。\n\n**補足**：〈Claudeの考え（続き）：見積もりを取る前に〉予算の上限を見せる前に、してほしい仕事を細かく分けて書き、項目ごとに値段を出してもらうと比べやすい。国の補助金が出る仕事ほど、自分のお金なら払うかと問い直したい。",
+ "en": {
+  "level": 1,
+  "headline": "77% of local governments hired firms to write their revival plans",
+  "body": "## Conclusion\n\nIn fiscal 2015, Japan's national government asked every city, town and village for a plan. It was called a \"local comprehensive strategy.\" Its goal was to fight population decline.{{国が2015年度に全国の市町村へ求めた、人口減少対策の計画「地方版総合戦略」。}} Of the 1,342 local governments that answered this survey, 77.3% had hired consultants or other firms to help make the plan.{{回答した1,342市町村の77.3%が、その計画づくりをコンサルタントなどに委託していた。}} Those that made the plan by themselves were happier with the plan. They were also happier with the discussions inside their offices.{{自分たちだけで作った市町村のほうが、できあがった計画にも、役所内の議論にも満足していた。}} But this survey does not prove that hiring a firm lowered satisfaction.{{ただし、委託したせいで満足度が下がったとまでは、この調査では言えない。}}\n\n## Background of the paper\n\nThe author is Makoto Sakamoto. At that time, he was a visiting researcher at the Japan Research Institute for Local Government.{{著者は、地方自治総合研究所の客員研究員だった坂本誠氏。}} This 25-page survey report appeared in the April 2018 issue of the institute's monthly journal.{{研究所の月刊誌『自治総研』の2018年4月号に載った、25ページの調査報告だ。}} We could not confirm whether other experts reviewed it before it was published.{{ほかの研究者による審査があったかどうかは、確かめられなかった。}} We still chose it for two reasons. It asked every local government in Japan, and nearly 80% answered. Also, a book in our reading cards about \"depopulation business\" uses it as key evidence in Chapter 4.{{それでも選んだのは、全市町村に聞いた調査で8割近くが答えており、読書カードにした『過疎ビジネス』の第4章で、大事な根拠として使われているからだ。}}\n\n**Note**: 〈Who is Makoto Sakamoto?〉His field is farm economics. He has studied how small villages in rural areas are connected.{{農業経済学を専門とし、農山村の集落のつながりを研究してきた。}} He has taught at Tottori University. He also led the research office of the national association of towns and villages.{{鳥取大学で教えたほか、町村の全国組織である全国町村会の調査室長も務めている。}} In the book, he speaks as a board member of a nonprofit called Local Grand Design.{{本では、NPO法人ローカルグランドデザインの理事として取材に答えている。}} He is a researcher who knows the side of towns and villages well. Keep this in mind when you read.{{町や村の側をよく知る研究者だという点は、読むときに頭に置いておきたい。}}\n\n### After a shocking report, plans spread across Japan in just over a year\n\nIt began with reports from late 2013 by former minister Hiroya Masuda and others.{{始まりは、元総務大臣の増田寛也氏らが2013年末から出した報告だった。}} In May 2014, they named 896 cities, towns and villages. In these places, the number of women in their 20s and 30s would fall by half or more by 2040.{{2014年5月には、20〜30代の女性が2040年までに半分以下に減る市町村が896あると公表した。}} This was about half of all local governments, and it became big news.{{全国の市町村の約半分にあたり、大きな話題になった。}}\n\nThe government moved quickly.{{国の動きは速かった。}} It set up a special office in September. A new law passed in November.{{9月には担当の本部を作り、11月には「まち・ひと・しごと創生法」が成立した。}} The law asked local governments to make plans too.{{法律は、市町村にも計画を作るよう求めている。}} This was a duty to make an effort. There was no penalty for not doing it.{{努力義務なので、作らなくても罰はない。}} But without a plan, a local government could not apply for the new grants for its projects.{{しかし、計画がなければ、事業に使える新しい交付金を申請できなかった。}} The government also set aside 10 million yen for each local government to cover the cost of making the plan.{{国はさらに、計画づくりの費用として、1つの市町村に1,000万円の予算を付けた。}}\n\nAs a result, 99.8% of local governments finished their plans in just over a year after the law passed.{{その結果、法律ができてから1年あまりで、99.8%の市町村が計画を作り終えた。}} The government's guide said they could hire private firms for the research they needed. But it asked them to write the plan by themselves.{{国は手引きで、必要な調査を民間に委託してもよいが、計画を書く作業は自治体自らが行うように、と求めていた。}} Masuda, whose report started all this, also warned many times against leaving it to consultants.{{計画のきっかけを作った増田氏も、コンサルタントに任せることを繰り返し戒めていた。}}\n\n### The debate before this paper\n\nPeople soon argued against the Masuda report.{{増田氏らの報告には、すぐに反論が出た。}} Tokumi Odagiri, who studies rural areas, said some people were moving from cities to the countryside. He worried that the report would be used to close down villages.{{農山村を研究する小田切徳美氏は、都市から農山村へ移り住む人の動きが現れていると論じ、報告が「農村をたたむ」方向に使われることを警戒した。}} But what was happening inside the offices that made the plans?{{では、実際に計画を作った役所の中では、何が起きていたのか。}} The paper names one earlier study. People linked to Hokkaido University had surveyed local governments, but only in Hokkaido.{{論文が先行研究として挙げるのは、北海道大学の関係者による、北海道の市町村だけの調査だ。}} This paper asked similar questions across the whole country.{{この論文は、同じような問いを全国に広げた。}}\n\n## Question and data\n\nThe question is this. Local governments were told to make plans in a short time. What did they do, and how did they feel?{{問いは「短い間に計画を作るよう求められた市町村は、どう対応し、どう感じたのか」。}} In November 2017, the institute mailed a survey to all 1,741 local governments. This included the special wards of Tokyo.{{2017年11月に、東京の特別区を含む1,741の市町村すべてに質問用紙を郵送した。}} It received 1,348 replies. Five were blank, and Chuo Ward in Tokyo had not made a plan. The other 1,342 were counted.{{1,348から返事があり、白紙の5つと、計画を作っていなかった東京都中央区を除く1,342を集計している。}} The response rate was 77.4%.{{回答率は77.4%になる。}}\n\n## Method\n\nThere were 18 questions, and almost all were multiple choice.{{質問は18問で、ほぼ全部が選択式だ。}} They asked whether the office hired a firm, why, which one, and for how much. They also asked about satisfaction with the plan, and ties with the national and prefectural governments.{{委託したか、その理由、委託先と金額、できた計画への満足度、国や県との関係などを聞いた。}} At the end, there was space for free comments.{{最後に自由に書ける欄がある。}} The author worked out the share of each answer. Then he compared groups by outsourcing, population, financial strength and so on.{{分析は、答えの割合を出し、委託したかどうか、人口、財政の強さなどで分けて比べる方法による。}} He did not test whether the gaps could be chance. He also did not adjust for other conditions.{{差が偶然かどうかを確かめる計算や、ほかの条件をそろえる計算は行っていない。}}\n\n## Findings\n\n### Mid-size cities hired firms more than small towns\n\nIn total, 1,037 local governments hired a firm. This is 77.3%.{{委託した市町村は1,037で、77.3%にのぼる。}} You may expect small towns with few workers to do this more. But that was not the case.{{人手の足りない小さな町や村ほど委託が多い、と考えたくなるが、そうではなかった。}} For places with fewer than 5,000 people, the share was 73.6%, below the average.{{人口5,000人未満では73.6%で、平均より低い。}} The highest was 88.6%, for cities of 100,000 to 150,000 people. For the largest cities, called designated cities, it was 33.3%.{{最も高いのは人口10万〜15万人の88.6%で、政令指定都市は33.3%だった。}}\n\nWhy did they hire a firm? The top reason was to get expert knowledge, at 79.6%. Next was to reduce staff work, at 72.8%. Third was that there was money from the national government, at 62.3%.{{委託した理由は、専門知識を補うためが79.6%、職員の事務を減らすためが72.8%、国の交付金があったためが62.3%の順に多い。}} They had to work in a new way. They had to set number targets and review them.{{数値の目標を立てて見直すという、慣れない作り方が求められた。}} Also, fiscal 2015 was a busy year. Offices had to handle shopping vouchers and prepare for the My Number ID system.{{しかも2015年度は、プレミアム商品券とマイナンバーの準備が重なった年だった。}} On the other hand, 304 did not hire a firm. Of these, 70.1% said that their own staff should make the plan.{{反対に、委託しなかった304市町村では、70.1%が「職員で策定するべきだから」と答えている。}}\n\n### Fees gathered just below the 10-million-yen budget\n\nOf these, 598 gave the amount they paid. For 83.9%, it was at least 4 million yen but less than 10 million yen.{{金額を答えた598市町村では、83.9%が400万円以上1,000万円未満に収まる。}} The most common range was 8 to 9 million yen. Only 3.2% paid 10 million yen or more.{{最も多いのは800万円台で、1,000万円以上は3.2%しかない。}} The 10 million yen from the government seems to have guided the price.{{国が付けた1,000万円が、値段の目安になっていた様子がうかがえる。}} Together, the 598 paid about 4.07 billion yen.{{598市町村の合計は約40億7,000万円だった。}}\n\nFirms based in Tokyo received 53.3% of this money.{{その53.3%を、東京都に本社がある会社が受け取っている。}} The plans were meant to stop everything from gathering in Tokyo. Yet more than half of the money for making them went to Tokyo.{{東京への一極集中を直すための計画なのに、計画を作るお金の過半が東京へ流れたことになる。}} Kyoto was second with 7.9%, and Hokkaido was third with 4.0%.{{2位は京都府の7.9%、3位は北海道の4.0%だった。}} The paper says this money itself became \"concentrated in one place.\"{{論文はこれを、計画づくりの費用が「一極集中」した、と表現している。}}\n\nOne firm in Tokyo, linked to a publisher, won the most contracts.{{受注が最も多かったのは、東京の出版社系の会社だった。}} The paper hides its name and calls it Company A. It worked for 93 local governments and received about 509 million yen.{{論文では名前を伏せてA社と呼び、93市町村、約5億900万円分を引き受けている。}} Only 52.7% were satisfied with Company A. This was the lowest among the top ten firms.{{A社に満足していると答えた市町村は52.7%で、上位10社の中で最も低い。}} Firms with lower average fees tended to have lower satisfaction.{{受注額の平均が低い会社ほど、満足度が低い傾向があった。}}\n\n### Offices that did it themselves talked more\n\nHow many were \"fully satisfied\" with the plan? It was 13.1% of those that hired a firm, and 20.7% of those that did not.{{できあがった計画に「十分に満足している」と答えた割合は、委託した市町村で13.1%、しなかった市町村で20.7%だった。}} The gap was larger for another question. Did they have enough discussion inside the office?{{差が大きいのは、役所の中で十分に議論できたかどうかだ。}} Of those that hired a firm, 11.1% said \"fully.\" For the others, it was 21.4%.{{「十分にできた」は、委託した側の11.1%に対し、しなかった側は21.4%にのぼる。}}\n\nThe result about time was a surprise.{{意外なのは時間だ。}} Many hired firms to save staff time. But those that did not hire one were more likely to say they had enough time.{{事務を減らすために委託したはずなのに、作る期間を十分に確保できたと答えたのは、委託しなかった市町村のほうに多かった。}} The paper also calls this result a little surprising.{{論文も「やや意外な結果」と書いている。}} Even with an outside firm, staff must still explain, collect data and check the work. This may be why, but the paper did not study the reason.{{外の会社に頼んでも、説明、資料集め、確認の仕事は残るからかもしれないが、論文は理由を調べていない。}}\n\nBut about 70% of those that hired a firm were satisfied with the firm.{{ただし、委託した側も、約7割は委託先に満足している。}} So the survey does not say that hiring firms was a failure.{{委託が失敗だったという結果ではない。}} The author also says he does not think consultants are useless.{{著者も、コンサルタントは要らないという考えには立たない、と断っている。}}\n\n### Good results, but heavy work and strict rules\n\nOf all local governments, 68.3% said the national policy was producing results.{{国の地方創生の政策が成果をあげていると答えた市町村は68.3%ある。}} On the other hand, 96.1% said the work was a burden for their office.{{一方で、役所全体の事務が負担だったという答えは96.1%にのぼった。}}\n\nIn the free space, 242 local governments wrote comments. Of these, 173 were negative.{{自由に書ける欄には242市町村が意見を寄せ、173が否定的な内容だった。}} The top complaint, with 63, was that the grants had strict rules and were hard to use. Next were heavy paperwork, with 34, and strong national control that did not fit local needs, with 30.{{最も多い不満は、交付金の決まりが細かく使いにくいという63件で、事務の負担が34件、国の統制が強く地域に合わないという30件が続く。}} Another 15 said that dealing with population decline is really the national government's job.{{人口減少への対応は、そもそも国の仕事ではないか、という声も15件あった。}}\n\nAnd 64.1% felt that control by the national government was getting stronger. This feeling was more common in small towns and villages with weak finances.{{国からの統制が強まっていると感じる市町村は64.1%で、小さく、財政の弱い町や村ほど多かった。}} The population of the whole country is falling. If local governments compete, they only fight over something that is getting smaller, the author writes in his conclusion.{{国全体の人口が減る中で市町村を競わせても、小さくなるものを奪い合うだけだ、と著者は結論で書いている。}}\n\n**Note**: 〈For readers of the book on \"depopulation business\"〉The book uses the 77.3% to show a pattern. It says local governments left everything to consultants.{{本は、この77.3%を、自治体がコンサルに「丸投げ」していた構造を示す数字として紹介している。}} But the paper says it did not ask what work they gave to the firms, or how much.{{しかし論文は、何をどこまで委託したかは聞いていない、と断っている。}} Some may have asked only for research. Others may have had the whole draft written. Both count as \"hired a firm.\"{{必要な調査だけを頼んだ所も、案を丸ごと書いてもらった所も、同じ「委託した」に入る。}} The view that many \"left everything\" comes from the author's interview for the book. It is not a result of this survey.{{「丸投げが目立つ」というのは、著者の坂本氏が本の取材で話した見方で、この調査の数字から出てくる結論ではない。}}\n\n## How sure are the results?\n\nNearly 80% of all local governments answered. So the big picture of how many hired firms, and for how much, is fairly reliable.{{全市町村の8割近くが答えているので、委託の割合や金額の全体像は信頼しやすい。}} The weak part is the comparison of satisfaction.{{弱いのは、満足度の比較だ。}} Offices with skilled staff may find it easier to make a plan without a firm. They may also be happier with the plan.{{もともと力のある職員がそろった役所ほど、委託せずに作れて、計画にも満足しやすいのかもしれない。}} If so, not hiring a firm is not the cause of satisfaction.{{そうであれば、委託しなかったことが満足の原因とは言えない。}} Also, satisfaction is their own score. It does not prove that the plan was good.{{満足度は自分で付けた点なので、計画の質が高いことの証明にもならない。}}\n\nThe paper itself gives a warning. Two years had passed since the plans were made, so some of the staff had changed.{{計画を作ってから2年がたち、担当者が替わっている所もあると、論文自身が断っている。}} Also, the author alone decided which comments were negative.{{否定的な意見の分け方も、著者1人の判断による。}} The institute was founded in 1974 by Jichiro, a national labor union of local government workers.{{この研究所は、自治体の職員がつくる労働組合の全国組織、自治労が1974年に設立した。}} So it is close to people who speak up about the heavy work of staff. It is good to know this when you read.{{職員の負担の重さを訴える立場に近い組織だということも、知ったうえで読みたい。}}\n\n### For the next plans, fewer hired firms\n\nTaisho University's regional research institute looked at what came next.{{続きを調べたのは、大正大学の地域構想研究所だ。}} In February and March 2020, it surveyed all local governments and got 710 answers.{{2020年2〜3月に全市町村へ聞き、710から答えを得ている。}} Of these, 421 said they would finish their second plan within fiscal 2019. Among them, 60.8% said they did not hire any firm at all.{{2期目の計画を2019年度中に作り終えると答えた421市町村では、60.8%が「まったく外部委託しなかった」と答えた。}} Why did they hire less or not at all? Saving money was the reason for 62.2%, and 48.8% said it was a job for their own staff.{{委託を減らした、またはしなかった理由は、経費の節約が62.2%、職員の仕事だからが48.8%だった。}} The questions and the local governments were different. So we cannot compare this directly with the 77.3%.{{聞き方も答えた市町村も違うので、77.3%と直接は比べられない。}} Still, the high number for the first plans may have been special to that time. They were in a hurry, and money was provided.{{それでも、最初の計画のときの委託の多さは、急がされて予算も付いた時期に特有のものだった可能性がある。}}\n\nWhat about the results of the policy itself?{{政策そのものの成果はどうか。}} In June 2024, the government looked back on ten years in a report. It admitted that it had not changed the big trends, such as population decline and concentration in the Tokyo area.{{国は2024年6月、10年間を振り返る報告書で、人口減少や東京圏への一極集中の「大きな流れを変えるには至っておらず」と認めた。}} Where results were seen, it was often because people moved in. The report notes the criticism that areas are just taking people from each other.{{成果が出た地域の多くも移り住む人が増えたためで、地域どうしの「人口の奪い合い」になっているという指摘にも触れている。}} Six years earlier, the author had written the same worry in his conclusion.{{6年前に著者が結論で書いた心配と重なる。}}\n\n### What about other countries?\n\nThe link between public bodies and consultants has been studied in the UK too.{{公的な機関とコンサルタントの関係は、英国でも調べられている。}} One study looked at 120 public hospital groups in England over four years. Those that spent more on consultants tended to become less efficient.{{イングランドの公立病院120組織を4年分調べた研究では、コンサルタントに多く払った病院ほど、効率が悪くなる傾向があった。}} Were inefficient hospitals simply hiring more consultants? The authors checked this too, and their data did not support it.{{もともと効率の悪い病院が頼んでいるだけではないか、という点も確かめている。}} But the loss was small, about £10,000 a year for each group. And some of the heavy users improved.{{ただし、効率の悪化は1組織あたり年1万ポンドほどと小さく、よく使う病院の中には良くなった所もあった。}}\n\n## Lessons for work\n\nThe paper suggests one point. What matters may not be whether you hire a firm. It may be whether your own people still have time to talk.{{論文から読み取れるのは、外に頼むかどうかより、頼んだ後も中で話し合う時間が残るかどうかが大事らしい、という点だ。}} The gap between the two groups was larger for discussion inside the office than for satisfaction with the plan.{{委託した市町村としなかった市町村の差は、計画の満足度よりも、役所の中の議論で大きかった。}} Another point is that the size of the budget can decide the price.{{もう一つは、予算の額が値段を決めてしまうことだ。}} If you show the number first, such as 10 million yen, the quotes may follow that number and not the work that is needed.{{1,000万円という数字を先に示すと、必要な仕事の量ではなく、その数字に合わせた見積もりが集まりやすい。}}\n\n**Note**: 〈Claude's view (not in the paper)〉Hotel developers and tourism planners also often order reports from research firms and consultants.{{ホテルの開発や地域の観光計画でも、調査会社やコンサルタントに報告書を頼むことは多い。}} If you are the client, you can leave data collection and legal checks to them. But it seems wise to write your own goals, and what you will stop doing.{{頼む側なら、データ集めや法律の確認は任せても、何を目指すか、何をやめるかは自分たちで書くと決めておくとよさそうだ。}} If you are the consultant, first set the days when the client's own team will discuss. Then set the day you hand over the report.{{頼まれる側なら、報告書を渡す日よりも、相手の社内で話し合う日を先に予定に入れたい。}}\n\n**Note**: 〈Claude's view (continued): before you ask for a quote〉Before you show your budget, write down each task you need. Ask for a price for each one. This makes it easier to compare.{{予算の上限を見せる前に、してほしい仕事を細かく分けて書き、項目ごとに値段を出してもらうと比べやすい。}} When a subsidy pays for the work, ask yourself one question. Would you pay for this with your own money?{{国の補助金が出る仕事ほど、自分のお金なら払うかと問い直したい。}}"
+ },
+ "charts": [
+  {
+   "after": {
+    "ja": "その結果、法律ができてから",
+    "en": "As a result, 99.8%"
+   },
+   "type": "flow",
+   "title": {
+    "ja": "急がせる仕組みが、委託を後押しした",
+    "en": "The system pushed local governments to hire firms"
+   },
+   "cols": [
+    {
+     "steps": [
+      {
+       "ja": "国が、2015年度中に計画を作るよう強く求める",
+       "en": "The government strongly asks for plans within fiscal 2015"
+      },
+      {
+       "ja": "計画がないと、事業の交付金を申請できない",
+       "en": "Without a plan, they cannot apply for project grants"
+      },
+      {
+       "ja": "作る費用として、1市町村に1,000万円の予算",
+       "en": "10 million yen for each to make the plan"
+      },
+      {
+       "ja": "人手と専門知識が足りない役所が、外の会社に頼む",
+       "en": "Offices short of staff and knowledge hire outside firms"
+      },
+      {
+       "ja": "費用の53.3%が、東京都の会社へ",
+       "en": "53.3% of the money goes to firms in Tokyo",
+       "hl": 1
+      }
+     ]
+    }
+   ],
+   "source": {
+    "ja": "論文の説明と数字をもとに作成",
+    "en": "Made for this article from the paper"
+   }
+  },
+  {
+   "after": {
+    "ja": "できあがった計画に「十分に",
+    "en": "How many were"
+   },
+   "plain": true,
+   "title": {
+    "ja": "自分たちで作った市町村のほうが、満足していた",
+    "en": "Those that made the plan themselves were more satisfied"
+   },
+   "unit": {
+    "ja": "「十分に満足」「十分にできた」と答えた割合（%）",
+    "en": "Share that answered \"fully\" (%)"
+   },
+   "series": [
+    {
+     "ja": "委託した",
+     "en": "Hired a firm"
+    },
+    {
+     "ja": "委託しなかった",
+     "en": "Did not"
+    }
+   ],
+   "groups": [
+    {
+     "label": {
+      "ja": "計画の内容への満足",
+      "en": "Satisfied with the plan"
+     },
+     "values": [
+      13.1,
+      20.7
+     ]
+    },
+    {
+     "label": {
+      "ja": "役所の中での議論",
+      "en": "Discussion inside the office"
+     },
+     "values": [
+      11.1,
+      21.4
+     ]
+    },
+    {
+     "label": {
+      "ja": "作る期間の確保",
+      "en": "Enough time to make it"
+     },
+     "values": [
+      5.3,
+      10.2
+     ]
+    }
+   ],
+   "source": {
+    "ja": "論文の表7〜9をもとに作成。委託した1,037市町村、しなかった304市町村",
+    "en": "Made for this article from Tables 7 to 9. 1,037 hired a firm and 304 did not"
+   }
+  }
+ ],
+ "recall": [
+  {
+   "section": "第4章 創生しない地方「主体性なきコンサル依存」",
+   "text": "1,342自治体の77.3%が戦略づくりを外部に委託していたという、この論文の調査を紹介している。委託の理由は専門知識、事務の軽減、国の交付金の順だった。著者は坂本氏に取材し、「自治体の主体的なマネジメントなきコンサルへの委託」という言葉を引き出した。"
+  },
+  {
+   "section": "第4章「地方自治の危機」",
+   "text": "人口減少への対応は本来は国の役割なのに、権限や財源を移さないまま、自治体に計画を求めたという指摘。義務のように作らされる計画なら、誰かに任せて手間を省こうという感覚が働いてもおかしくない、と書いている。"
+  },
+  {
+   "section": "第4章「コンサル栄えて国滅びる」",
+   "text": "地方創生の出発点になった、2014年の「消滅可能性都市」の報告を振り返る節。公共系コンサルの若手社員が、仲間内では「コンサル栄えて国滅びる」と言っている、と自嘲気味に話す。国見町では、官民の組織の事務局を任せる会社が、公募からわずか2週間で決まっていた。"
+  }
+ ],
+ "reread": [
+  "第4章 創生しない地方"
+ ],
+ "paper": {
+  "title": "地方創生政策が浮き彫りにした国－地方関係の現状と課題―「地方版総合戦略」の策定に関する市町村悉皆アンケート調査の結果をふまえて―",
+  "info": [
+   [
+    "著者",
+    "坂本誠（公益財団法人地方自治総合研究所 客員研究員）。所属は発表時"
+   ],
+   [
+    "雑誌",
+    "『自治総研』474号、76〜100ページ"
+   ],
+   [
+    "発表",
+    "2018年4月"
+   ],
+   [
+    "読んだ版",
+    "雑誌に載った全文（J-STAGEが公開）。2期目の調査は大正大学の報告書、英国の研究はブリストル大学の要約、国の報告書は神奈川県が載せている写しで確かめた。"
+   ],
+   [
+    "この論文を取り上げている本",
+    "横山勲『過疎ビジネス』第4章「主体性なきコンサル依存」"
+   ],
+   [
+    "資金",
+    "地方自治総合研究所の共同研究として実施。研究所は自治労が1974年に設立した"
+   ],
+   [
+    "ライセンス",
+    "論文の図表は載せず、グラフと図は数字をもとに自作した。"
+   ]
+  ],
+  "links": [
+   [
+    "論文の全文（J-STAGE）",
+    "https://www.jstage.jst.go.jp/article/jichisoken/44/474/44_76/_article/-char/ja/"
+   ],
+   [
+    "2期目の計画の調査（PDF、大正大学）",
+    "https://tais.repo.nii.ac.jp/record/1742/files/%E7%AC%AC%EF%BC%92%E6%9C%9F%E3%80%8C%E5%9C%B0%E6%96%B9%E7%89%88%E7%B7%8F%E5%90%88%E6%88%A6%E7%95%A5%E3%80%8D%E7%AD%96%E5%AE%9A%E3%81%AE%E7%8F%BE%E7%8A%B6%E3%81%A8%E8%AA%B2%E9%A1%8C_02%5B%E6%9C%AC%E6%96%87%5D.pdf"
+   ],
+   [
+    "国の10年の報告書（内閣官房・内閣府）",
+    "https://www.chisou.go.jp/sousei/meeting/chisoudecade/index.html"
+   ],
+   [
+    "英国の病院の研究（ブリストル大学の要約）",
+    "https://www.bristol.ac.uk/policybristol/policy-briefings/management-consultancy-inefficiency-in-nhs/"
+   ]
+  ]
+ }
+}

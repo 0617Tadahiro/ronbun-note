@@ -209,6 +209,17 @@
   .bars b{font-size:14px;color:#333;font-variant-numeric:tabular-nums;white-space:nowrap}.bars em{font-style:normal;font-size:12px;color:#777}
   .bars svg{display:block;width:100%;max-width:440px;height:auto;font-size:13px;margin:0 0 6px}
   .bars figcaption{font-size:12px;color:#777;line-height:1.6}
+  /* 仕組みの図：type "flow"（上から下への流れ。列を並べて比べられる）と "table"（列どうしの比較） */
+  .bars .fc{display:grid;gap:10px;margin:0 0 10px;align-items:start}
+  .bars .fh{font-size:13.5px;font-weight:700;line-height:1.45;color:#333;text-align:center;margin:0 0 7px}
+  .bars .fs{border:1px solid #c3ccd6;background:#fff;padding:8px 9px;font-size:13.5px;line-height:1.55;color:#333;text-align:center}
+  .bars .fs.hl{background:var(--navy);border-color:var(--navy);color:#fff;font-weight:700}
+  .bars .fa{width:0;height:0;margin:5px auto;border:6px solid transparent;border-top-color:#8a96a3;border-bottom:0}
+  .bars .tc{display:grid;gap:0 8px;margin:0 0 4px}
+  .bars .bt+.fc,.bars .bt+.tc,.bars .bt+.fs{margin-top:10px}
+  .bars .th{font-size:13.5px;font-weight:700;color:#fff;background:var(--navy);text-align:center;padding:5px 3px;line-height:1.4}
+  .bars .tr{grid-column:1/-1;font-size:12.5px;font-weight:700;color:var(--navy);border-top:1px solid #d5dbe2;margin-top:7px;padding-top:6px}
+  .bars .td{font-size:13px;line-height:1.55;color:#333;padding:1px 0}
   .shared .ritem p+p{margin-top:6px}.shared .tie{color:#555!important;font-size:14.5px!important}
   .shared .lk a{display:block;font-size:14px;color:#2d5a9a;padding:5px 0}
   .shared .cardbtn{margin:12px 0 4px}
@@ -244,6 +255,7 @@
   .enview .enbody .bars p{font-family:"Hiragino Sans","Noto Sans JP",sans-serif}
   .enview .enbody .bars .bt{font-size:16px;line-height:1.6;font-weight:700;margin:0 0 2px}
   .enview .enbody .bars .bs{font-size:13px;line-height:1.6;color:#666;margin:0 0 12px}
+  .enview .enbody .bars .fc p,.enview .enbody .bars .tc p{margin:0}
   .enview .enbody .bars .bl{font-size:14px;line-height:1.5;margin:0 0 4px}
 </style>
 </head>
@@ -476,7 +488,7 @@ async function load(){
 function row(a){
   const r=read.includes(a.id);
   return `<div class="item ${r?"read":""}" data-id="${esc(a.id)}" role="button" tabindex="0"><div class="txt">
-    <h3 class="ttl">${esc(a.headline)}</h3><p class="lead">${esc(a.summary)}</p>
+    ${a.book?`<div class="bookchip-row"><span class="bookchip">『${esc(a.book.title)}』</span></div>`:""}<h3 class="ttl">${esc(a.headline)}</h3><p class="lead">${esc(a.summary)}</p>
     <div class="sub"><span class="rg">${esc(a.kind)}</span><span>${esc(a.journal)}　${esc(a.year)}</span>${r?"<span>読んだ</span>":""}</div></div></div>`;
 }
 /* 本：長押し（パソコンは右クリックか Delete キー）で「削除する」が出る。消した記録はこのブラウザだけに残る */
@@ -507,8 +519,20 @@ function lineHTML(c,en){
     c.series.map((q,i)=>`<path d="M${g.map(k=>X(k.x)+" "+Y(k.values[i])).join("L")}" fill="none" stroke="${col[i]}" stroke-width="2.5"/>`+(c.dense?[]:g).map(k=>{ const up=k.values[i]>=Math.max(...k.values); return `<circle cx="${X(k.x)}" cy="${Y(k.values[i])}" r="4" fill="${col[i]}"/><text x="${X(k.x)}" y="${Y(k.values[i])+(up?-9:18)}" text-anchor="middle" font-weight="700" fill="#333">${k.values[i]}</text>`; }).join("")+
       `<text x="${X(x1)+12}" y="${Y(g[g.length-1].values[i])+4}" fill="${i?col[i]:"#5f6b77"}">${t(q)}</text>`).join("")+`</svg><figcaption>${t(c.source)}</figcaption></figure>`;
 }
+function flowHTML(c,en){
+  const t=x=>esc(x[en?"en":"ja"]), box=x=>`<div class="fs${x.hl?" hl":""}">${t(x)}</div>`, ar='<div class="fa" aria-hidden="true"></div>', n=c.cols.length, g=`style="grid-template-columns:repeat(${n},minmax(0,1fr))"`;
+  const inner=c.type==="table"?`<div class="tc" ${g}>${c.cols.map(x=>`<div class="th">${t(x)}</div>`).join("")}${c.rows.map(r=>`<div class="tr">${t(r)}</div>`+r.cells.map(x=>`<div class="td">${t(x)}</div>`).join("")).join("")}</div>`
+    :(c.top?box(c.top)+ar:"")+`<div class="fc" ${g}>${c.cols.map(k=>`<div>${k.head?`<div class="fh">${t(k.head)}</div>`:""}${k.steps.map(box).join(ar)}</div>`).join("")}</div>`;
+  return `<figure class="bars"><p class="bt">${t(c.title)}</p>${c.unit?`<p class="bs">${t(c.unit)}</p>`:""}${inner}<figcaption>${t(c.source)}</figcaption></figure>`;
+}
+/* 読書カードの本に出てくる論文：本のどこで語られていたか（読書カード新聞の「この本で振り返る」と同じ形） */
+function recallBox(a){
+  const b=a.book; if(!b||!(a.recall||[]).length)return "";
+  return `<div class="recall"><h4>この本で振り返る</h4><div class="rbook">『${esc(b.title)}』${esc(b.author)}</div>${a.recall.map(r=>`<div class="ritem"><span class="rsec">${esc(r.section)}</span><p>${esc(r.text)}</p></div>`).join("")}${(a.reread||[]).length?`<div class="rre"><b>読み返すとよい章：</b>${a.reread.map(esc).join("／")}</div>`:""}<a class="cardbtn" href="../reading-cards/?id=${encodeURIComponent(b.id)}">読書カードを開く</a></div>`;
+}
 function chartHTML(c,en){
   if(c.type==="line")return lineHTML(c,en);
+  if(c.type==="flow"||c.type==="table")return flowHTML(c,en);
   const t=x=>esc(x[en?"en":"ja"]), max=Math.max(...c.groups.flatMap(g=>g.values.map(Math.abs)),c.plain?0:1), plus=v=>c.plain||v<=0?"":"+";
   return `<figure class="bars"><p class="bt">${t(c.title)}</p><p class="bs">${t(c.unit)}</p>`+c.groups.map(g=>`<div class="bg">${g.label?`<p class="bl">${t(g.label)}</p>`:""}`+
     g.values.map((v,i)=>`<div class="br ${i||!g.label?"sp":""}"><span>${t(c.series[i])}</span><span class="bx"><i style="width:${Math.max(v,0)/max*58}%"></i><b>${v<0?"−":plus(v)}${Math.abs(v).toLocaleString("en-US")}</b>${g.unclear&&g.unclear[i]?`<em>${en?"no clear difference":"はっきりした差なし"}</em>`:""}</span></div>`).join("")+`</div>`).join("")+`<figcaption>${t(c.source)}</figcaption></figure>`;
@@ -519,7 +543,8 @@ async function openArticle(id,push){
   $("detailBody").innerHTML=`<div class="dcontent">
     <h1 class="dtitle">${esc(a.headline)}</h1><div class="otitle">原題：${esc(p.title)}</div>
     <div class="dmeta">${esc(a.kind)}　${esc(a.journal)}　${esc(a.year)}</div>
-    <div class="body">${md(a.body,a)}</div>
+    ${a.book?`<div class="dbook"><span class="bookchip">『${esc(a.book.title)}』</span><span class="bauthor">${esc(a.book.author)}</span></div>`:""}
+    <div class="body">${md(a.body,a)}</div>${recallBox(a)}
     <section class="shared sources info"><h4>論文の情報</h4><dl>${p.info.map(x=>`<dt>${esc(x[0])}</dt><dd>${esc(x[1])}</dd>`).join("")}</dl>${p.links.map(x=>ext(x[1],x[0])).join("")}</section>
     <div class="actions"><button class="btn btn-save" id="saveBtn"></button><button class="btn btn-save" id="readBtn"></button></div></div>`;
   const d=$("detail"); if(!d.classList.contains("on"))listY=window.scrollY;

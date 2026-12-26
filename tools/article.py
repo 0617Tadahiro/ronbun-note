@@ -16,7 +16,7 @@ def gloss(t,G):
         else: print("見つからない語",w)
         t="".join(parts)
     return t
-def save(S,head,en_headline,paper,charts=None,G={}):
+def save(S,head,en_headline,paper,charts=None,G={},recall=None,reread=None):   # 読書カードの本の論文は head に book={"id","title","author"}、recall=[{"section","text"}]、reread=[章]
     ja,en=[],[]
     for k,tj,te,ss in S:
         J="".join(a for a,_ in ss); E=" ".join(b+"{{"+a+"}}" for a,b in ss)
@@ -27,6 +27,7 @@ def save(S,head,en_headline,paper,charts=None,G={}):
         else: ja.append(f"**補足**：〈{tj}〉{J}"); en.append(f"**Note**: 〈{te}〉{E}")
     a=dict(head); a["body"]="\n\n".join(ja); a["en"]={"level":1,"headline":en_headline,"body":gloss("\n\n".join(en),G)}
     if charts: a["charts"]=charts
+    if recall: a["recall"]=recall; a["reread"]=reread or []
     a["paper"]=paper
     json.dump(a,open(R+"articles/"+head["id"]+".json","w",encoding="utf-8"),ensure_ascii=False,indent=1)
     n=len(re.sub(r"\s|\*\*","",re.sub(r"^##+ .*$","",a["body"],flags=re.M))); print(head["id"],n,"字")

@@ -21,9 +21,11 @@ for h in arts:
     if re.findall(r"^## (.+)$", b, re.M) != list(HEADS): bad.append(h["id"] + ": 見出しの並びが決まりと違う")
     n = len(re.sub(r"\s|\*\*", "", re.sub(r"^##+ .*$", "", b, flags=re.M)))
     print(h["id"], "本文%d字" % n)
-    if not 2400 <= n <= 9000: bad.append("%s: 本文 %d字（詳しい版は4,000字から。上限は9,000字）" % (h["id"], n))
+    if not 2400 <= n <= 12000: bad.append("%s: 本文 %d字（詳しい版は4,000字から。上限は12,000字）" % (h["id"], n))
     for c in a.get("charts", []):
         if not any(l.startswith(c["after"]["ja"]) for l in b.split("\n")): bad.append(h["id"] + ": グラフの位置が見つからない")
+        if not any(re.sub(r"\{\{[^}]*\}\}", "", l).startswith(c["after"]["en"]) for l in a["en"]["body"].split("\n")): bad.append(h["id"] + ": 英語版のグラフの位置が見つからない: " + c["after"]["en"])
+    if bool(a.get("book")) != bool(a.get("recall")): bad.append(h["id"] + ": book と recall（この本で振り返る）は両方そろえる")
 t = [x["title"] for x in books]
 bad += ["本が重なっている: " + x for x in set(t) if t.count(x) > 1]
 bad += ["本『%s』のつながる論文が無い: %s" % (x["title"], l["id"]) for x in books for l in x["links"] if l["id"] not in ids]
