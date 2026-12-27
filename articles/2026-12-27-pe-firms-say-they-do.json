@@ -1,0 +1,234 @@
+{
+ "id": "2026-12-27-pe-firms-say-they-do",
+ "week": "2026-12-27",
+ "headline": "買収ファンドの目標は年25%、教科書の計算は使わず　79社に聞いた",
+ "summary": "会社の値段は「5年で何倍になるか」で決め、もうけの源には売上の成長を挙げた。ただ、買ったあとには費用の削減と幹部の交代が、買う前の予定より増えていた。答えはファンド自身によるもの。",
+ "fields": [
+  "M&Aと買収ファンド",
+  "お金と市場"
+ ],
+ "kind": "有名な論文",
+ "cat": "ファンド・M&A",
+ "journal": "Journal of Financial Economics",
+ "year": "2016年",
+ "doi": "10.1016/j.jfineco.2016.06.003",
+ "body": "## 結論\n\n買収ファンドは、会社を買うときに何を見ているのか。79社に聞いた調査によると、教科書が勧める計算はあまり使われず、「年に何%増えるか」と「元手が何倍になるか」の2つで決めていた。目標は、年25%前後という高いものだった。もうけの源としていちばん多く挙がったのは、費用を削ることではなく、売上を伸ばすことだった。それでも、買ったあとに費用の削減へ手を付ける案件は、買う前の予定より増えている。答えたのはファンドの側だ。題名が「何をすると言っているか」となっているとおり、本当にそうしているかは確かめられていない。\n\n## 論文の背景\n\n著者は、ハーバード・ビジネス・スクールのゴンパース氏、シカゴ大学のカプラン氏、当時ハーバード大学にいたムハルリャモフ氏。2016年に、金融の代表的な雑誌Journal of Financial Economicsに載った。カプラン氏は、1980年代の買収ブームのころからファンドを調べてきた研究者だ。ゴンパース氏とカプラン氏は、ファンドの運営会社や、ファンドにお金を出す側に助言した経験があると、論文に書いている。業界に近い立場だが、そのおかげで集まった答えでもある。\n\n### 成績は分かっても、中身は分からなかった\n\nこの論文より前の研究は、おもに成績を調べていた。米国のファンドは、手数料を引いたあとでも、株式市場の平均を上回ってきた。投資先の会社の生産性も、上がっているという結果が多い。では、ファンドは中で何をしているのか。値段をどう決め、借金をどれだけ使い、買ったあとに何を変えるのか。上場会社と違って公表する義務がないので、外からは見えない。それなら直接聞こう、というのがこの論文だ。\n\n### 会社の価値を上げる3つの方法\n\nカプラン氏は2009年の別の論文で、ファンドの仕事を3つに分けた。1つ目は、お金の仕組みを変えること。借金を増やし、経営者にも株を持たせる。2つ目は、見張り方を変えること。小さな取締役会で経営を細かく見る。3つ目は、事業そのものを良くすることだ。この論文は、この3つの枠に沿って質問を作り、どれにどれだけ力を入れているかを聞いた。\n\n## 問いとデータ\n\n問いは単純だ。ファンドは、会社の値段の付け方、借金の量、経営者の扱い、価値の上げ方について、何をしていると答えるか。それは、ビジネススクールで教える理論と合っているか。調査票には92の質問がある。2011年の秋から配り始め、ほとんどの答えは2012年に集まった。136社に声をかけ、79社が答え、そのうち64社は最後まで埋めた。79社が預かるお金を足すと7,500億ドルを超え、当時の世界の上位25社のうち11社が入っている。答えた人の4分の3以上は、投資を決める立場の幹部だった。\n\n## 分析の方法\n\n答えを質問ごとに集計し、ファンドの大きさ、成績、古さ、海外に拠点があるかで分けて比べた。さらに、答え方の似たファンドをまとめて、いくつかの型に分けられるかも調べている。比べる相手は、2001年に別の研究者が行った、上場会社の財務の責任者への調査だ。同じ「お金の決め方」を聞かれて、会社の財務担当者とファンドで答えがどう違うかが見どころになる。\n\n**用語**：〈内部収益率（IRR）〉投資したお金が、1年あたり何%で増えたことになるかを表す率。いつお金が出て、いつ戻るかまで考えに入れる。同じ倍率でも、早く戻るほど高くなる。\n\n## 明らかになったこと\n\n### 教科書の計算は、使われていなかった\n\nビジネススクールで会社の価値を教えるときの主役は、将来生むお金を予想し、リスクに見合う率で割り引いて今の価値に直す方法だ。ところが、この方法を使う案件は1割ほどしかない。代わりに9割を超える案件で使われていたのが、IRRと「元手の何倍になるか」の2つだ。上場会社の財務責任者は、教科書の方法もIRRも同じくらい使うと答えていたので、はっきり違う。案件の見積もりは、ほぼ全社が5年先までしか作らない。5年たったら売る、という前提だ。売る値段は、似た会社が利益の何倍で取引されているかから見当をつける。\n\n### 目標は年25%、経営者の計画は2割引いて見る\n\n目標のIRRは、真ん中の値が25%、平均が27%だった。元手の倍率では、真ん中が2.5倍。著者は、投資のリスクから計算すると18%未満で足りるはずだと見積もっている。目標が高い理由の1つは、手数料だ。ファンドはもうけの中から自分たちの報酬を取るので、お金を出した人に十分な利益を渡すには、その分だけ高く狙う必要がある。会社が出してくる利益の計画は、そのまま信じない。利益の見通しを、真ん中の値で2割引いて計算していた。\n\n### お金を出す側も、相場と比べていない\n\nファンドにお金を預ける年金などは、何を見て成績を判断しているのか。ファンドの答えでは、3分の2近くが「利回りそのもの」や「何倍になったか」だった。株式市場と比べてどうだったかがいちばん大事、という答えは8%に満たない。著者はこれを不思議がる。株が大きく上がった時期に年15%もうけても、株を買っていればもっともうかったかもしれないからだ。年金は将来払う額が決まっているので、相場との差より金額そのものが大事なのかもしれない、と理由を推し量っている。\n\n### 借金の量は、理屈と相場の両方で決める\n\n買収に使うお金のうち、借金の割合は真ん中の値で6割。借金は、会社が1年に稼ぐ利益（EBITDA）の4倍が目安だった。量を決めるときに考えることとして、9割を超えるファンドが、業種と、そのときの金利の両方を挙げた。3分の2は「市場が貸してくれるだけ借りる」とも答えている。会社の財務責任者がいちばん気にしていたのは、いざというときに動ける余裕だった。ファンドでこれを挙げたのは1割もいない。困ったら自分たちがお金を足せばよいからだ、と著者は説明する。\n\n### 経営者には株を渡し、合わなければ替える\n\n投資先の経営者と社員には、合わせて平均17%の株を持たせる。社長だけで平均8%だ。米国の上場会社の社長が持つのは平均3.6%ほどなので、2倍を超える。会社が高く売れれば自分も大きくもうかる形にして、やる気を引き出す。取締役会は小さい。9割を超えるファンドが5〜7人を望んでいた。ファンドから3人ほど、経営陣と外部の人がそれぞれ1〜2人という形だ。人も替える。買ったあとに社長を替える案件は、平均で3分の1。買う前か後のどちらかで自分たちの経営陣を連れてくる、と答えたファンドは58%だった。\n\n### 100件見て、買うのは6件\n\n候補が100件あれば、くわしく調べるのは24件ほど。基本の合意まで進むのは14件、最後まで買うのは6件だ。大きなファンドや古いファンドほど、先へ進む割合が高い。選ぶときにいちばん重く見るのは、事業の中身と、競争での強さだった。経営陣、自分たちが価値を足せるか、値段は、その次にほぼ横並びで続く。人より事業が先、という順番だ。買った案件の48%は「自分たちだけが見つけた案件」だとファンドは答えた。競りにならなければ安く買えるので、見つける力は自慢になる。ただし、本当に独自だったのかは確かめようがないと著者は断っている。\n\n### 狙うのは売上の伸び。費用の削減は後から増える\n\n買う前に見込む価値の源で、いちばん多かったのは売上を伸ばすことで、案件の7割だった。社員や経営者のやる気を引き出す仕組みが61%、別の会社を買い足すことが51%と続く。費用の削減は36%にとどまる。ところが、買ったあとの答えでは、費用の削減が47%に増える。社長か財務責任者の交代も31%から43%へ、ほかの幹部の交代も33%から47%へ上がった。売上は70%のまま、ほとんど動かない。中に入って初めて見えるむだや、人の問題があるのだろう。同時に、「伸ばす」と言って買い、買ってから「削る」が増える、という順番も読み取れる。\n\n### 売り先の半分は、同じ業界の会社\n\n出口として見込むのは、同じ業界の会社への売却が51%、別のファンドへの売却が30%、株式の上場が19%。実際の売却を調べた別の研究の53%、30%、17%とほぼ同じで、この部分の答えは信用できそうだ。売る時期を決めるのは、計画どおりに会社が良くなったかと、市場の様子の2つ。どちらも9割を超えるファンドが挙げた。\n\n### ファンドにも型があり、創業者の経歴が出る\n\n答えの似たファンドをまとめると、お金の仕組みで稼ぐ型、事業の改善に力を入れて経営者も替える型、その中間の3つに分かれた。創業者が銀行など金融の出身だと、お金の仕組みに寄り、今の経営陣と組みやすい。別のファンドで働いたあとに独立した人のファンドは、費用の削減や社長の交代まで踏み込むことが多かった。会社の性格は、作った人の経歴を長く引きずる。\n\n## 結果の確かさ\n\nふだん中を見せない業界の、お金を動かす本人たちから、これだけ細かい答えを集めた調査はほかにない。回答率も約5割と高い。財務責任者への調査は9%ほどだった。弱点は、相手の選び方だ。著者の知り合いや、紹介してもらえた相手に頼んだので、2つの大学の卒業生が多く入っている可能性がある、と著者も認めている。答えたファンドの直近の成績は、業界の平均を2.7ポイント上回っていた。\n\n### 自分で言っていることを、どこまで信じるか\n\n名前は出さない約束なので、うそをつく得はない、と著者は言う。そのうえで、良く見せたくなる項目も自分で挙げている。独自に見つけた案件の割合と、「削る」より「伸ばす」を強調した答えだ。雇用を減らすと批判されがちな業界なので、売上の成長が1位という結果は、少し割り引いて読みたい。この論文は、答えと実際の業績をつなげていない。売上を伸ばすと答えたファンドが、本当に伸ばしたかは分からない。\n\n### 8年後の調査では、目標が下がった\n\n同じ3人は2020年の夏に、200人を超えるファンドの担当者へ、もう一度調査をしている。新しい投資で狙うIRRの平均は22.6%で、2012年の27.0%から下がった。2012年の論文は、業界の競争が激しくなれば目標が下がるか見ものだ、と書いていた。そのとおりになった形だ。価値の源は、売上の成長がさらに強まり、費用の削減は大きく離れた2番目だった。\n\n### 日本ではどうか\n\n日本のファンドに同じ内容を聞いた、査読のある調査は見つからなかった。ただ、似た動きは統計に出ている。PwCの2022年の報告によると、2021年の主な売却22件のうち9件は、ファンドから別のファンドへの売却だった。人の扱いは違うかもしれない。日本のファンドによる買収を調べた2021年の論文では、買われた会社は正社員を増やしていた。米国のやり方の数字を、そのまま日本に当てはめるのは避けたい。\n\n## 実務への示唆\n\n会社やホテルを売る側にとっては、買い手の計算の中身が分かる。5年後にいくらで売れるかと、そこまでに何倍になるかで値段が決まる。自社の5年後の姿と、だれが次に買うかを示せれば、話が進みやすい。利益の計画は2割引いて見られるのが前提だ。強気の数字を出すより、根拠を付けた数字のほうが、引かれる幅を小さくできると考えられる。研究する側に対しては、著者は宿題を残している。お金の型と改善の型のどちらの成績が良いのか、社長を替える型と任せる型のどちらが良いのかは、まだ分かっていない。\n\n**補足**：〈Claudeの考え（論文には書かれていない）〉買収のニュースを読むとき、この論文の数字は物差しになる。元手が5年で2.5倍なら、年20%くらいにあたる。発表された買値と借金の額から、いくらで売ればそこに届くかを逆算してみると、ファンドが何を変えるつもりかが見えてくる。もう1つ。「成長を後押しする」という発表文は、買う前の答えだ。論文では、買ったあとに費用の削減と幹部の交代が1割あまり増えていた。働く側や取引先なら、発表の言葉より、1年後に何が起きたかを見るほうが確かだと思う。",
+ "en": {
+  "level": 1,
+  "headline": "Private equity funds aim for 25% a year and skip the textbook method",
+  "body": "## Conclusion\n\nWhat do private equity funds look at when they buy a company? A survey of 79 firms found that few use the method in textbooks. They look at two things: the yearly return, and how many times the money grows. Their goal was high, around 25% a year.{{買収ファンドは、会社を買うときに何を見ているのか。79社に聞いた調査によると、教科書が勧める計算はあまり使われず、「年に何%増えるか」と「元手が何倍になるか」の2つで決めていた。目標は、年25%前後という高いものだった。}} As a source of profit, they named growing sales most often, not cutting costs. But after buying, they cut costs in more deals than they had planned.{{もうけの源としていちばん多く挙がったのは、費用を削ることではなく、売上を伸ばすことだった。それでも、買ったあとに費用の削減へ手を付ける案件は、買う前の予定より増えている。}} The funds themselves gave these answers. As the title says, this is what they say they do. The paper does not check if they really do it.{{答えたのはファンドの側だ。題名が「何をすると言っているか」となっているとおり、本当にそうしているかは確かめられていない。}}\n\n## Background of the paper\n\nThe authors are Gompers of Harvard Business School, Kaplan of the University of Chicago, and Mukharlyamov, then at Harvard. The paper came out in 2016 in the Journal of Financial Economics, a top finance journal.{{著者は、ハーバード・ビジネス・スクールのゴンパース氏、シカゴ大学のカプラン氏、当時ハーバード大学にいたムハルリャモフ氏。2016年に、金融の代表的な雑誌Journal of Financial Economicsに載った。}} Kaplan has studied these funds since the buyout boom of the 1980s. The paper says Gompers and Kaplan have advised funds and their investors. They are close to the industry. But this also helped them get the answers.{{カプラン氏は、1980年代の買収ブームのころからファンドを調べてきた研究者だ。ゴンパース氏とカプラン氏は、ファンドの運営会社や、ファンドにお金を出す側に助言した経験があると、論文に書いている。業界に近い立場だが、そのおかげで集まった答えでもある。}}\n\n### The results were known, but not the methods\n\nEarlier studies mostly looked at results. Funds in the U.S. had beaten the stock market, even after fees. Many studies also found that the companies they bought became more productive.{{この論文より前の研究は、おもに成績を調べていた。米国のファンドは、手数料を引いたあとでも、株式市場の平均を上回ってきた。投資先の会社の生産性も、上がっているという結果が多い。}} But what do funds do inside? How do they set a price? How much do they borrow, and what do they change after buying? They do not have to tell the public. So the authors decided to ask them.{{では、ファンドは中で何をしているのか。値段をどう決め、借金をどれだけ使い、買ったあとに何を変えるのか。上場会社と違って公表する義務がないので、外からは見えない。それなら直接聞こう、というのがこの論文だ。}}\n\n### Three ways to raise the value of a company\n\nIn another paper in 2009, Kaplan put the work of funds into three groups. The first is money: borrow more, and give managers shares. The second is control: watch closely with a small board. The third is the business itself: make it better.{{カプラン氏は2009年の別の論文で、ファンドの仕事を3つに分けた。1つ目は、お金の仕組みを変えること。借金を増やし、経営者にも株を持たせる。2つ目は、見張り方を変えること。小さな取締役会で経営を細かく見る。3つ目は、事業そのものを良くすることだ。}} The authors made their questions around these three groups. They asked how much the funds do of each.{{この論文は、この3つの枠に沿って質問を作り、どれにどれだけ力を入れているかを聞いた。}}\n\n## Question and data\n\nThe question is simple. What do funds say about price, debt, managers and ways to add value? And does it match what business schools teach?{{問いは単純だ。ファンドは、会社の値段の付け方、借金の量、経営者の扱い、価値の上げ方について、何をしていると答えるか。それは、ビジネススクールで教える理論と合っているか。}} The survey has 92 questions. It started in the fall of 2011, and most answers came in 2012. The authors asked 136 firms. Of these, 79 answered, and 64 finished every question.{{調査票には92の質問がある。2011年の秋から配り始め、ほとんどの答えは2012年に集まった。136社に声をかけ、79社が答え、そのうち64社は最後まで埋めた。}} Together, the 79 firms managed over $750 billion. They include 11 of the top 25 in the world at the time. Over three quarters of the people who answered were senior people who decide on deals.{{79社が預かるお金を足すと7,500億ドルを超え、当時の世界の上位25社のうち11社が入っている。答えた人の4分の3以上は、投資を決める立場の幹部だった。}}\n\n## Method\n\nThe authors added up the answers to each question. They compared funds by size, results, age and offices abroad. They also grouped funds with similar answers, to see if there are types.{{答えを質問ごとに集計し、ファンドの大きさ、成績、古さ、海外に拠点があるかで分けて比べた。さらに、答え方の似たファンドをまとめて、いくつかの型に分けられるかも調べている。}} They compared the answers with a 2001 survey by other researchers. That one asked finance chiefs of companies about the same kind of decisions. The interesting part is how the two groups differ.{{比べる相手は、2001年に別の研究者が行った、上場会社の財務の責任者への調査だ。同じ「お金の決め方」を聞かれて、会社の財務担当者とファンドで答えがどう違うかが見どころになる。}}\n\n**Term**: 〈Internal rate of return (IRR)〉This is the yearly rate at which invested money grew. It counts when money goes out and when it comes back. For the same total gain, the rate is higher if the money comes back sooner.{{投資したお金が、1年あたり何%で増えたことになるかを表す率。いつお金が出て、いつ戻るかまで考えに入れる。同じ倍率でも、早く戻るほど高くなる。}}\n\n## Findings\n\n### Funds did not use the textbook method\n\nBusiness schools teach one main way to value a company. You guess the money it will make, and turn it into today's value with a rate that fits the risk. But funds used this in only about 10% of deals.{{ビジネススクールで会社の価値を教えるときの主役は、将来生むお金を予想し、リスクに見合う率で割り引いて今の価値に直す方法だ。ところが、この方法を使う案件は1割ほどしかない。}} In over 90% of deals, they used two things instead: the IRR, and how many times the money grows. This is very different from finance chiefs of companies, who said they use both methods about equally.{{代わりに9割を超える案件で使われていたのが、IRRと「元手の何倍になるか」の2つだ。上場会社の財務責任者は、教科書の方法もIRRも同じくらい使うと答えていたので、はっきり違う。}} Almost all firms plan only five years ahead. They expect to sell after that. To guess the sale price, they look at similar companies: how many times the profit do buyers pay?{{案件の見積もりは、ほぼ全社が5年先までしか作らない。5年たったら売る、という前提だ。売る値段は、似た会社が利益の何倍で取引されているかから見当をつける。}}\n\n### The goal is 25% a year, and managers' plans are cut by 20%\n\nThe middle value of the target IRR was 25%, and the average was 27%. For the money multiple, the middle was 2.5 times. The authors work out that, given the risk, under 18% should be enough.{{目標のIRRは、真ん中の値が25%、平均が27%だった。元手の倍率では、真ん中が2.5倍。著者は、投資のリスクから計算すると18%未満で足りるはずだと見積もっている。}} One reason for the high goal is fees. Funds take their own pay from the profit. To give investors enough, they must aim higher.{{目標が高い理由の1つは、手数料だ。ファンドはもうけの中から自分たちの報酬を取るので、お金を出した人に十分な利益を渡すには、その分だけ高く狙う必要がある。}} They do not simply believe the profit plan from the company. The middle firm cuts the forecast by 20%.{{会社が出してくる利益の計画は、そのまま信じない。利益の見通しを、真ん中の値で2割引いて計算していた。}}\n\n### Investors do not compare with the market either\n\nHow do pension funds and other investors judge a fund? Almost two thirds of the funds said they look at the return itself, or the multiple. Fewer than 8% said the most important thing is how it compares with the stock market.{{ファンドにお金を預ける年金などは、何を見て成績を判断しているのか。ファンドの答えでは、3分の2近くが「利回りそのもの」や「何倍になったか」だった。株式市場と比べてどうだったかがいちばん大事、という答えは8%に満たない。}} The authors find this strange. If you make 15% while stocks rise more, you could have done better with stocks. They guess at a reason. Pension funds must pay fixed amounts in the future, so the actual return may matter more to them.{{著者はこれを不思議がる。株が大きく上がった時期に年15%もうけても、株を買っていればもっともうかったかもしれないからだ。年金は将来払う額が決まっているので、相場との差より金額そのものが大事なのかもしれない、と理由を推し量っている。}}\n\n### Debt depends on both theory and the market\n\nThe middle firm uses debt for 60% of the money in a deal. The debt is about four times the company's yearly profit (EBITDA).{{買収に使うお金のうち、借金の割合は真ん中の値で6割。借金は、会社が1年に稼ぐ利益（EBITDA）の4倍が目安だった。}} Over 90% said they think about both the type of business and the interest rate at the time. Two thirds also said they borrow as much as the market will lend.{{量を決めるときに考えることとして、9割を超えるファンドが、業種と、そのときの金利の両方を挙げた。3分の2は「市場が貸してくれるだけ借りる」とも答えている。}} Finance chiefs of companies cared most about keeping room to act in trouble. Fewer than 10% of funds named this. The authors explain that funds can simply add more of their own money.{{会社の財務責任者がいちばん気にしていたのは、いざというときに動ける余裕だった。ファンドでこれを挙げたのは1割もいない。困ったら自分たちがお金を足せばよいからだ、と著者は説明する。}}\n\n### Give managers shares, and change them if needed\n\nFunds give managers and staff 17% of the shares on average. The CEO alone gets 8%. CEOs of listed U.S. companies hold about 3.6%, so this is over twice as much. If the company sells for more, the managers gain a lot too.{{投資先の経営者と社員には、合わせて平均17%の株を持たせる。社長だけで平均8%だ。米国の上場会社の社長が持つのは平均3.6%ほどなので、2倍を超える。会社が高く売れれば自分も大きくもうかる形にして、やる気を引き出す。}} Boards are small. Over 90% of the funds want five to seven members. About three come from the fund, with one or two each from the managers and from outside.{{取締役会は小さい。9割を超えるファンドが5〜7人を望んでいた。ファンドから3人ほど、経営陣と外部の人がそれぞれ1〜2人という形だ。}} They also change people. On average, they replace the CEO in one third of deals after buying. And 58% said they bring in their own managers, either before or after the deal.{{人も替える。買ったあとに社長を替える案件は、平均で3分の1。買う前か後のどちらかで自分たちの経営陣を連れてくる、と答えたファンドは58%だった。}}\n\n### They look at 100 and buy six\n\nOut of 100 chances, they study about 24 deeply. About 14 reach a basic agreement, and only six are bought. Larger and older funds move ahead more often.{{候補が100件あれば、くわしく調べるのは24件ほど。基本の合意まで進むのは14件、最後まで買うのは6件だ。大きなファンドや古いファンドほど、先へ進む割合が高い。}} What matters most is the business itself and how strong it is against rivals. Next come the managers, the chance to add value, and the price, all about equal. So the business comes before the people.{{選ぶときにいちばん重く見るのは、事業の中身と、競争での強さだった。経営陣、自分たちが価値を足せるか、値段は、その次にほぼ横並びで続く。人より事業が先、という順番だ。}} The funds said 48% of their deals were ones only they had found. Without an auction, they can buy for less, so this is something to be proud of. But the authors say they cannot check if it is true.{{買った案件の48%は「自分たちだけが見つけた案件」だとファンドは答えた。競りにならなければ安く買えるので、見つける力は自慢になる。ただし、本当に独自だったのかは確かめようがないと著者は断っている。}}\n\n### The aim is sales growth. Cost cuts grow later\n\nBefore buying, the most common plan was to grow sales, in 70% of deals. Better rewards for managers came next at 61%, and buying more companies at 51%. Cutting costs was only 36%.{{買う前に見込む価値の源で、いちばん多かったのは売上を伸ばすことで、案件の7割だった。社員や経営者のやる気を引き出す仕組みが61%、別の会社を買い足すことが51%と続く。費用の削減は36%にとどまる。}} But after buying, cost cuts rose to 47%. Changing the CEO or finance chief rose from 31% to 43%. Changing other senior managers rose from 33% to 47%. Sales growth stayed at about 70%.{{ところが、買ったあとの答えでは、費用の削減が47%に増える。社長か財務責任者の交代も31%から43%へ、ほかの幹部の交代も33%から47%へ上がった。売上は70%のまま、ほとんど動かない。}} Funds probably find waste and people problems only after they get inside. But we can also read it this way: they buy with a promise to grow, and the cutting comes later.{{中に入って初めて見えるむだや、人の問題があるのだろう。同時に、「伸ばす」と言って買い、買ってから「削る」が増える、という順番も読み取れる。}}\n\n### Half are sold to companies in the same business\n\nAs an exit, they expect to sell 51% to companies in the same business, 30% to other funds, and list 19% on the stock market. Another study of real sales found 53%, 30% and 17%. So these answers look true.{{出口として見込むのは、同じ業界の会社への売却が51%、別のファンドへの売却が30%、株式の上場が19%。実際の売却を調べた別の研究の53%、30%、17%とほぼ同じで、この部分の答えは信用できそうだ。}} Two things decide when to sell: whether the plan was reached, and how the market looks. Over 90% named each.{{売る時期を決めるのは、計画どおりに会社が良くなったかと、市場の様子の2つ。どちらも9割を超えるファンドが挙げた。}}\n\n### Funds have types, shaped by their founders\n\nWhen similar funds were put together, there were three types. One makes money with debt and price. One works on the business and changes managers. The third is in between.{{答えの似たファンドをまとめると、お金の仕組みで稼ぐ型、事業の改善に力を入れて経営者も替える型、その中間の3つに分かれた。}} Funds started by people from banks lean toward money methods, and keep the current managers. Funds started by people from other funds go further into the business. They cut costs and change CEOs more often. The founder's past stays in the firm for a long time.{{創業者が銀行など金融の出身だと、お金の仕組みに寄り、今の経営陣と組みやすい。別のファンドで働いたあとに独立した人のファンドは、費用の削減や社長の交代まで踏み込むことが多かった。会社の性格は、作った人の経歴を長く引きずる。}}\n\n## How sure are the results?\n\nThis industry does not often show its inside. No other survey had such detailed answers from the people who move the money. About half of the firms answered. In the survey of finance chiefs, it was only about 9%.{{ふだん中を見せない業界の、お金を動かす本人たちから、これだけ細かい答えを集めた調査はほかにない。回答率も約5割と高い。財務責任者への調査は9%ほどだった。}} The weak point is how the firms were chosen. The authors asked people they knew, or were introduced to. They admit there may be too many graduates of their own two schools. The firms' latest results were 2.7 points above the industry average.{{弱点は、相手の選び方だ。著者の知り合いや、紹介してもらえた相手に頼んだので、2つの大学の卒業生が多く入っている可能性がある、と著者も認めている。答えたファンドの直近の成績は、業界の平均を2.7ポイント上回っていた。}}\n\n### How far can we trust what they say?\n\nThe authors promised not to show any names, so there is little to gain from a lie. Still, they point out where funds may want to look good. One is the share of deals found on their own. The other is talking about growth more than cuts.{{名前は出さない約束なので、うそをつく得はない、と著者は言う。そのうえで、良く見せたくなる項目も自分で挙げている。独自に見つけた案件の割合と、「削る」より「伸ばす」を強調した答えだ。}} People often say this industry cuts jobs. So we should be a little careful with sales growth in first place. The paper does not link the answers to real results. We do not know if funds that promised growth really delivered it.{{雇用を減らすと批判されがちな業界なので、売上の成長が1位という結果は、少し割り引いて読みたい。この論文は、答えと実際の業績をつなげていない。売上を伸ばすと答えたファンドが、本当に伸ばしたかは分からない。}}\n\n### Eight years later, the goal was lower\n\nThe same three authors ran another survey in the summer of 2020, with over 200 fund managers. The average target IRR for new deals was 22.6%, down from 27.0% in 2012.{{同じ3人は2020年の夏に、200人を超えるファンドの担当者へ、もう一度調査をしている。新しい投資で狙うIRRの平均は22.6%で、2012年の27.0%から下がった。}} The first paper said it would be interesting to see if the goal falls as competition grows. It did. Sales growth was named even more strongly as a source of value. Cost cuts were a distant second.{{2012年の論文は、業界の競争が激しくなれば目標が下がるか見ものだ、と書いていた。そのとおりになった形だ。価値の源は、売上の成長がさらに強まり、費用の削減は大きく離れた2番目だった。}}\n\n### What about Japan?\n\nWe did not find a peer-reviewed survey that asked Japanese funds the same things. But some numbers look similar. A 2022 report by PwC looked at 22 main sales by funds in Japan in 2021. Nine were sales to other funds.{{日本のファンドに同じ内容を聞いた、査読のある調査は見つからなかった。ただ、似た動きは統計に出ている。PwCの2022年の報告によると、2021年の主な売却22件のうち9件は、ファンドから別のファンドへの売却だった。}} People may be treated differently. A 2021 paper on buyouts in Japan found that the companies added regular workers. We should not use the U.S. numbers for Japan as they are.{{人の扱いは違うかもしれない。日本のファンドによる買収を調べた2021年の論文では、買われた会社は正社員を増やしていた。米国のやり方の数字を、そのまま日本に当てはめるのは避けたい。}}\n\n## Lessons for work\n\nFor people who sell a company or a hotel, this shows how the buyer thinks. The price depends on the sale value in five years, and how many times the money grows. It helps to show what your business will be in five years, and who may buy it next.{{会社やホテルを売る側にとっては、買い手の計算の中身が分かる。5年後にいくらで売れるかと、そこまでに何倍になるかで値段が決まる。自社の5年後の姿と、だれが次に買うかを示せれば、話が進みやすい。}} Expect your profit plan to be cut by 20%. Numbers with clear reasons will probably lose less than very bold ones.{{利益の計画は2割引いて見られるのが前提だ。強気の数字を出すより、根拠を付けた数字のほうが、引かれる幅を小さくできると考えられる。}} The authors also leave homework for researchers. Which type does better: money, or improvement? Is it better to change the CEO, or to trust the current one? Nobody knows yet.{{研究する側に対しては、著者は宿題を残している。お金の型と改善の型のどちらの成績が良いのか、社長を替える型と任せる型のどちらが良いのかは、まだ分かっていない。}}\n\n**Note**: 〈Claude's view (not in the paper)〉When you read news about a buyout, these numbers can help. If money grows 2.5 times in five years, that is about 20% a year. Take the price and the debt in the news. Work out the sale price needed to reach that. Then you can see what the fund plans to change.{{買収のニュースを読むとき、この論文の数字は物差しになる。元手が5年で2.5倍なら、年20%くらいにあたる。発表された買値と借金の額から、いくらで売ればそこに届くかを逆算してみると、ファンドが何を変えるつもりかが見えてくる。}} One more thing. A statement such as we will support growth is the answer before the deal. In the paper, cost cuts and changes of managers rose by over 10 points after buying. If you work there or trade with the company, look at what happens a year later, not at the words.{{もう1つ。「成長を後押しする」という発表文は、買う前の答えだ。論文では、買ったあとに費用の削減と幹部の交代が1割あまり増えていた。働く側や取引先なら、発表の言葉より、1年後に何が起きたかを見るほうが確かだと思う。}}"
+ },
+ "charts": [
+  {
+   "after": {
+    "ja": "買う前に見込む価値の源で、",
+    "en": "Before buying, the most common plan"
+   },
+   "type": "table",
+   "title": {
+    "ja": "価値を上げる方法は、買ったあとに変わる",
+    "en": "Plans to add value change after buying"
+   },
+   "unit": {
+    "ja": "その方法を使うと答えた案件の割合の平均",
+    "en": "Average share of deals using each way"
+   },
+   "cols": [
+    {
+     "ja": "買う前",
+     "en": "Before"
+    },
+    {
+     "ja": "買ったあと",
+     "en": "After"
+    }
+   ],
+   "rows": [
+    {
+     "ja": "売上を伸ばす",
+     "en": "Grow sales",
+     "cells": [
+      {
+       "ja": "70%",
+       "en": "70%"
+      },
+      {
+       "ja": "70%",
+       "en": "70%"
+      }
+     ]
+    },
+    {
+     "ja": "報酬の仕組みを変える",
+     "en": "Better rewards",
+     "cells": [
+      {
+       "ja": "61%",
+       "en": "61%"
+      },
+      {
+       "ja": "65%",
+       "en": "65%"
+      }
+     ]
+    },
+    {
+     "ja": "別の会社を買い足す",
+     "en": "Buy more companies",
+     "cells": [
+      {
+       "ja": "51%",
+       "en": "51%"
+      },
+      {
+       "ja": "48%",
+       "en": "48%"
+      }
+     ]
+    },
+    {
+     "ja": "費用を減らす",
+     "en": "Cut costs",
+     "cells": [
+      {
+       "ja": "36%",
+       "en": "36%"
+      },
+      {
+       "ja": "47%",
+       "en": "47%"
+      }
+     ]
+    },
+    {
+     "ja": "社長か財務責任者を替える",
+     "en": "Change the CEO or CFO",
+     "cells": [
+      {
+       "ja": "31%",
+       "en": "31%"
+      },
+      {
+       "ja": "43%",
+       "en": "43%"
+      }
+     ]
+    },
+    {
+     "ja": "ほかの幹部を替える",
+     "en": "Change other managers",
+     "cells": [
+      {
+       "ja": "33%",
+       "en": "33%"
+      },
+      {
+       "ja": "47%",
+       "en": "47%"
+      }
+     ]
+    }
+   ],
+   "source": {
+    "ja": "論文の表23と表25をもとに作成",
+    "en": "Made for this article from Tables 23 and 25"
+   }
+  },
+  {
+   "after": {
+    "ja": "候補が100件あれば、",
+    "en": "Out of 100 chances,"
+   },
+   "type": "flow",
+   "title": {
+    "ja": "100件の候補が、6件になるまで",
+    "en": "From 100 chances to six deals"
+   },
+   "cols": [
+    {
+     "head": {
+      "ja": "残る件数",
+      "en": "How many are left"
+     },
+     "steps": [
+      {
+       "ja": "候補として見る　100件",
+       "en": "Look at: 100"
+      },
+      {
+       "ja": "経営陣と会う　53件",
+       "en": "Meet the managers: 53"
+      },
+      {
+       "ja": "くわしく調べる　24件",
+       "en": "Study deeply: 24"
+      },
+      {
+       "ja": "基本の合意に署名　14件",
+       "en": "Sign a basic agreement: 14"
+      },
+      {
+       "ja": "買う　6件",
+       "en": "Buy: 6"
+      }
+     ]
+    }
+   ],
+   "source": {
+    "ja": "論文の表19（平均）をもとに作成",
+    "en": "Made for this article from Table 19 (averages)"
+   }
+  }
+ ],
+ "paper": {
+  "title": "What do private equity firms say they do?",
+  "info": [
+   [
+    "著者",
+    "Paul Gompers（ハーバード・ビジネス・スクール）、Steven N. Kaplan（シカゴ大学）、Vladimir Mukharlyamov（当時ハーバード大学）"
+   ],
+   [
+    "雑誌",
+    "Journal of Financial Economics 121巻3号、449〜476ページ（査読あり）"
+   ],
+   [
+    "発表",
+    "2016年"
+   ],
+   [
+    "読んだ版",
+    "ハーバード・ビジネス・スクールが無料で公開している著者の原稿（2015年4月の日付、全文と表）。雑誌の最終版は有料で、著者による紹介の記事で大きな結論が同じことだけを確かめた。細かい数字は最終版と違う可能性がある。2020年の調査は、著者による紹介の記事で確かめた。"
+   ],
+   [
+    "資金",
+    "ハーバード・ビジネス・スクールの研究部門、シカゴ大学のファーマ・ミラー・センター"
+   ],
+   [
+    "利害関係",
+    "ゴンパース氏とカプラン氏は、ファンドの運営会社やお金を出す側に助言した経験がある"
+   ],
+   [
+    "ライセンス",
+    "著作権は著者と出版社。論文の図表は載せず、図は論文の数字から作った。"
+   ]
+  ],
+  "links": [
+   [
+    "論文（DOI）",
+    "https://doi.org/10.1016/j.jfineco.2016.06.003"
+   ],
+   [
+    "読んだ全文（HBS、PDF）",
+    "https://www.hbs.edu/ris/Publication%20Files/15-081_9baffe73-8ec2-404f-9d62-ee0d825ca5b5.pdf"
+   ],
+   [
+    "2020年の調査（著者による紹介）",
+    "https://corpgov.law.harvard.edu/2020/10/19/private-equity-and-covid-19/"
+   ],
+   [
+    "日本のファンドの動き（PwC、2022年、PDF）",
+    "https://www.pwc.com/jp/ja/knowledge/thoughtleadership/2022/assets/pdf/trends-and-considerations-of-pe-in-japan2022.pdf"
+   ]
+  ]
+ }
+}
