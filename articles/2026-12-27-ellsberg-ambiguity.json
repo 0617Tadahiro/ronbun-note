@@ -1,0 +1,242 @@
+{
+ "id": "2026-12-27-ellsberg-ambiguity",
+ "week": "2026-12-27",
+ "headline": "確率さえ分からない賭けを、人は避ける　理論を作った本人も",
+ "summary": "中身の分かる壺と分からない壺、どちらに賭けるか。1961年の「エルスバーグの逆説」のもとの論文。見込みの大きさとは別に「その見込みを信用できるか」が選択を左右し、新しい試みを不利にする。",
+ "fields": [
+  "お金と市場",
+  "ビジネスに使える心理学"
+ ],
+ "kind": "読書カードの本から",
+ "journal": "The Quarterly Journal of Economics",
+ "year": "1961年",
+ "doi": "10.2307/1884324",
+ "book": {
+  "id": "globis-finance-kyoshitsu",
+  "title": "［実況］ファイナンス教室",
+  "author": "グロービス"
+ },
+ "body": "## 結論\n\n当たる確率が分かっている賭けと、確率さえ分からない賭けがあれば、多くの人は、条件が同じでも、分かっているほうを選ぶ。1961年に出たこの論文は、簡単な玉の入った壺の問題で、それを示した。人は心の中で確率を見積もって行動する、という当時の有力な理論では、この選び方を説明できない。しかも、理論との食い違いを指摘されても、多くの人は考えを変えなかった。著者は、これを単なる間違いとは呼べないと主張した。\n\n## 論文の背景\n\n著者はダニエル・エルスバーグ氏。発表のときは、米国の政策研究機関ランド研究所にいた。米ハーバード大学が編集する経済学の一流誌、The Quarterly Journal of Economicsの1961年11月号に載った。「エルスバーグの逆説」と呼ばれて今も教科書に載る話の、もとの論文だ。投資や新規事業で、見通しにくいものに高い上乗せを求めるのはなぜか、という話の出発点にもなっている。\n\n### 分からなさには2種類ある、という主張\n\n経済学者のフランク・ナイト氏は1921年の本で、先の見えなさを2つに分けた。さいころのように確率を数字で表せるものを「リスク」、過去の例がなく数字にできないものを「不確実性」と呼んだ。だが、この区別に意味があるのかは疑われていた。数字が分からないときも、人は「たぶん7割くらい」と見当をつけて行動しているのではないか、という反論だ。\n\n### 「すべてはリスクに直せる」という理論\n\nこの反論を理論にまとめたのが、統計学者のサベージ氏が1954年に出した本だ。人が筋の通った選び方をしているなら、その人がどちらに賭けるかを見るだけで、心の中の確率を読み取れる。英国が先攻になるほうに喜んで賭ける人は、英国が先攻の見込みを高く見ている、というわけだ。ここで「筋の通った選び方」とは、いくつかの約束ごとを守ることを指す。エルスバーグ氏が疑ったのは、その中の1つだった。\n\n**用語**：〈確実性の原理〉2つの選択肢に共通する部分は、どちらを選ぶかに影響しないはずだ、という約束ごと。たとえば、雨が降ったときの結果がどちらを選んでも同じなら、雨の日のことは忘れて、晴れの日の結果だけで決めればよい、と考える。\n\n**補足**：〈著者のエルスバーグ氏とはどんな人か〉1931年生まれ。ハーバード大学で経済学を学び、海兵隊の勤務を経て、1959年にランド研究所に入った。この論文のもとになった研究で、1962年に博士号を取っている。のちに、ベトナム戦争についての政府の秘密の報告書を1971年に新聞社へ渡した人として、世界に知られた。2023年に亡くなった。\n\n## 問いとデータ\n\n問いは、確率に直せない「分からなさ」が、本当に人の行動に表れるのか。この論文に、統計や調査の表は出てこない。エルスバーグ氏が、有名な学者を含む多くの人に問題を出し、答えを聞いた結果が書かれているだけだ。人数も割合も書かれていない。本人も「実験とはまったく言えない条件」で集めた答えだと断っている。\n\n## 分析の方法\n\n使うのは、想像上の問題だ。読者も一緒に答えられるように書かれている。答えの組み合わせが、確率の考え方と両立するかどうかを調べる。どんな確率を当てはめてもつじつまが合わなければ、その人は確率に従って選んでいないことになる。\n\n### 問題1：2つの壺\n\n壺が2つある。1つ目には赤と黒の玉が合わせて100個入っているが、割合は分からない。赤が0個かもしれないし、100個かもしれない。2つ目には、赤50個、黒50個が入っていると確かめてある。決めた色の玉が出れば100ドルもらえる。まず、1つ目の壺で赤と黒のどちらに賭けたいかを聞く。たいていの人は、どちらでもよいと答える。2つ目の壺でも同じだ。次に、赤に賭けるなら、どちらの壺から引きたいかを聞く。黒に賭ける場合も聞く。\n\n### 問題2：3色の玉\n\n壺が1つある。赤い玉が30個、黒と黄色の玉が合わせて60個。黒と黄色の割合は分からない。1つ目の選択。赤が出たら100ドルか、黒が出たら100ドルか。2つ目の選択。赤か黄色が出たら100ドルか、黒か黄色が出たら100ドルか。\n\n## 明らかになったこと\n\n### 多くの人が、中身の分かる壺を選ぶ\n\n問題1では、多数派は、赤でも黒でも、中身の分かっている2つ目の壺を選んだ。一見もっともだが、これを確率で説明しようとすると行き詰まる。赤で2つ目の壺を選ぶなら、1つ目の壺の赤は50%より少ないと思っているはずだ。すると黒は50%より多いのだから、黒に賭けるときは1つ目の壺を選ばなければおかしい。ところが、黒でも2つ目を選ぶ。どんな確率を考えていても、両方を同時に満たすことはできない。\n\n少数派は逆に、どちらの色でも中身の分からない壺を選んだ。どちらでもよいと答え続ける人もいた。理論と合うのは、この最後の人たちだけだ。1つ目の壺から玉を少し引かせて、赤1個と黒1個が出たと教えても、傾向は大きく変わらなかったという。\n\n### 3色でも、同じことが起きる\n\n問題2でよくある答えは、1つ目の選択では赤、2つ目の選択では「黒か黄色」だった。2つの選択の違いは、黄色が出たときの賞金だけだ。その賞金は、同じ選択の中ではどちらを選んでも変わらない。確実性の原理に従えば、黄色のことは忘れてよいので、1つ目で赤を選ぶ人は、2つ目でも赤の側を選ぶはずになる。多くの人は、そうしなかった。理由は分かりやすい。赤は30個と決まっている。「黒か黄色」は60個と決まっている。人は、数のはっきりしたほうを選んでいた。\n\n### 理論を作った本人も、逆らった\n\n答えを聞かれた学者の反応は分かれた。経済学者のサミュエルソン氏らは、理論のとおりに答えるか、そうすると言った。楽しそうに理論を破る人もいれば、残念がりながらも自分の答えを変えない人、破ったことを気にして考え直す人もいた。著者が大事だと言うのは、理論をよく知る思慮深い人の中に、食い違いを知ってもなお、答えを変えたくない人が何人もいたことだ。その中には、理論を作ったサベージ氏自身も入っていた。もう一度試すのは気が進まない、と著者は書き添えている。\n\n### 3つ目の物差し「あいまいさ」\n\nふつう、賭けは2つの物差しで考える。当たったときの得の大きさと、当たる見込みだ。著者は、もう1つの物差しが要ると言う。その見込みを、どれだけ信用できるかだ。情報が少ない、当てにならない、人によって言うことが違う。そういうときの頼りなさを、著者は「あいまいさ」と呼んだ。例に挙げたのは、研究開発の結果、新しい大統領の働きぶり、初めて戦う相手の出方などだ。\n\nあいまいなとき、慎重な人は「一番ありそうな見込み」だけでなく、「あり得る中で最悪ならどうなるか」にも目を向ける。著者は、この2つを混ぜて点数を付ける式を示した。見込みに自信があるほど前者を重く、自信がないほど後者を重く見る。3色の問題でこの式を使うと、多くの人の答えがそのまま出てくる。\n\n多くの人は、少しくらい損でも、分かっているほうを選ぶ。中身の分かる壺の赤と黒を49対51に減らしても、赤ならその壺に賭けたいという人は多かったという。ただし、減らし続ければ、どこかで選択は入れ替わる。見込みと安心は、ある程度まで交換できるというわけだ。\n\n### 新しいことは、不利になる\n\n著者は、この選び方から出てくる実際の影響も書いている。慣れたやり方は、うまくいかない危険が大きくても、どのくらい危険かは分かっている。新しい試みは、結果の見込みそのものが当てにならない。だから、平均の見込みが同じくらいでも、人は新しいほうを避け、今のやり方を続けやすい。\n\n## 結果の確かさ\n\nもとの論文は、想像上の問題への答えを集めたもので、人数も書かれていない。それだけなら、証拠としては弱い。しかし、その後の60年あまりで、お金を賭けた実験がくり返され、基本の結果は確かめられてきた。米国の約3,000人を調べた2016年の研究では、52%があいまいなほうを避け、38%は逆に好み、10%はどちらでもなかった。あいまいさを避ける人ほど、株を持たない傾向もあった。\n\n一方で、いつでも避けるわけではないことも分かった。約500人の実験をした2018年の論文では、損をする場面や、当たる見込みが低い賭けでは、あいまいなほうを避けない人や、好む人のほうが多かった。\n\n比べる相手があるかどうかでも変わる。フォックス氏とトベルスキー氏が1995年に出した論文は、中身の分かる壺と分からない壺に、いくらまで払うかを聞いた。2つを並べて見せると、払ってもよい額は平均24.34ドルと14.85ドルで、大きな差が出た。ところが、別々の人に1つずつ見せると、17.94ドルと18.42ドルで、差は消えた。人はあいまいさそのものを嫌うというより、「もっとよく分かるもの」と比べたときに嫌う、という見方だ。\n\n**補足**：〈日本ではどうか〉2018年に全国の20〜80歳の5,848人に聞いたインターネット調査では、中身の割合が分かっている壺を選んだ人が約81%だった。賞金を実際に払ったわけではない仮の質問で、聞き方も米国の調査とは違うので、日本人のほうが慎重だと言い切ることはできない。\n\n**補足**：〈『ファイナンス教室』で読んだ人へ〉本は、中身の分かる箱に約24ドル、分からない箱に約15ドルまでなら払うという数字を紹介している。この数字は、エルスバーグ氏の論文には出てこない。同じ数字が載っているのは、上で紹介した1995年の論文のほうだ。本が挙げているのは、2つの箱を並べて見せたときの数字にあたる。1つずつ見せれば差が消えることまでは書かれていない。もう1つ、ナイトの本との関係も面白い。ナイトも壺の話を書いているが、割合を知らない人も「半々とみなして動くしかない」と考えていた。エルスバーグ氏が見つけた答えは、その逆だった。\n\n## 実務への示唆\n\n論文は、あいまいさを避ける人を責めてはいない。「自分もその1人だ」と書き、損を避けるための筋の通った決め方だと弁護している。そのうえで、この決め方は新しい試みを不利にするので、それを良いと見るか悪いと見るかは人によるだろう、と述べる。\n\n**補足**：〈Claudeの考え（論文には書かれていない）〉新しい事業の案が通らないとき、見込みの数字が低いのか、数字が信用されていないのかを分けて考えるとよいと思う。後のほうなら、楽観的な予想を足しても効かない。小さく試して数字のもとを見せる、似た事業の実績を集める、最悪の場合の損の大きさをはっきり書く。そうして分からなさを減らすほうが効く。1995年の論文にならえば、見せ方にも工夫がいる。数字のそろった既存の事業と並べて見せると、新しい案は実力以上に頼りなく見える。自分が選ぶ側のときは、「知らないから怖いだけではないか」と一度自分に聞いてみたい。",
+ "en": {
+  "level": 1,
+  "headline": "People avoid bets with unknown chances, even the man who built the theory",
+  "body": "## Conclusion\n\nThink of two bets. In one, you know the chance of winning. In the other, you do not even know the chance. Many people choose the first, even when there is no other difference.{{当たる確率が分かっている賭けと、確率さえ分からない賭けがあれば、多くの人は、条件が同じでも、分かっているほうを選ぶ。}} This paper from 1961 showed this with simple questions about urns with balls. An urn is a kind of jar.{{1961年に出たこの論文は、簡単な玉の入った壺の問題で、それを示した。}} At the time, a strong theory said that people act on chances they estimate in their minds. This theory cannot explain the choice.{{人は心の中で確率を見積もって行動する、という当時の有力な理論では、この選び方を説明できない。}} Many people also kept their choice after they were told about the conflict. The author argued that we cannot simply call this a mistake.{{しかも、理論との食い違いを指摘されても、多くの人は考えを変えなかった。著者は、これを単なる間違いとは呼べないと主張した。}}\n\n## Background of the paper\n\nThe author is Daniel Ellsberg. At the time, he worked at the RAND Corporation, a U.S. policy research group.{{著者はダニエル・エルスバーグ氏。発表のときは、米国の政策研究機関ランド研究所にいた。}} The paper came out in November 1961 in The Quarterly Journal of Economics, a top journal edited at Harvard.{{米ハーバード大学が編集する経済学の一流誌、The Quarterly Journal of Economicsの1961年11月号に載った。}} Textbooks still teach it as the Ellsberg paradox. This is the original. It is also a starting point for one question. Why do we ask for much higher returns from things we cannot see clearly, such as new businesses?{{「エルスバーグの逆説」と呼ばれて今も教科書に載る話の、もとの論文だ。投資や新規事業で、見通しにくいものに高い上乗せを求めるのはなぜか、という話の出発点にもなっている。}}\n\n### Are there two kinds of not knowing?\n\nIn a 1921 book, the economist Frank Knight divided the unknown future into two kinds.{{経済学者のフランク・ナイト氏は1921年の本で、先の見えなさを2つに分けた。}} Some things have chances you can write as numbers, like dice. He called this risk. Others have no past examples, so no number is possible. He called this uncertainty.{{さいころのように確率を数字で表せるものを「リスク」、過去の例がなく数字にできないものを「不確実性」と呼んだ。}} But many people doubted this. Even without numbers, they said, we make a guess such as \"about 70%\" and act on it.{{だが、この区別に意味があるのかは疑われていた。数字が分からないときも、人は「たぶん7割くらい」と見当をつけて行動しているのではないか、という反論だ。}}\n\n### A theory that turns everything into risk\n\nThe statistician L. J. Savage built a theory on this idea in a 1954 book.{{この反論を理論にまとめたのが、統計学者のサベージ氏が1954年に出した本だ。}} Suppose a person makes consistent choices. Then we can read the chances in that person's mind just by watching the bets. If you gladly bet that England will bat first in a cricket match, you must think this is likely.{{人が筋の通った選び方をしているなら、その人がどちらに賭けるかを見るだけで、心の中の確率を読み取れる。英国が先攻になるほうに喜んで賭ける人は、英国が先攻の見込みを高く見ている、というわけだ。}} Here, consistent means following some rules. Ellsberg had doubts about one of them.{{ここで「筋の通った選び方」とは、いくつかの約束ごとを守ることを指す。エルスバーグ氏が疑ったのは、その中の1つだった。}}\n\n**Term**: 〈Sure-thing principle〉This is a rule for choices. If two options share the same part, that part should not change which one you choose.{{2つの選択肢に共通する部分は、どちらを選ぶかに影響しないはずだ、という約束ごと。}} For example, say the result on a rainy day is the same for both options. Then forget rain, and decide only by the result on a sunny day.{{たとえば、雨が降ったときの結果がどちらを選んでも同じなら、雨の日のことは忘れて、晴れの日の結果だけで決めればよい、と考える。}}\n\n**Note**: 〈Who is Daniel Ellsberg?〉Ellsberg was born in 1931. He studied economics at Harvard, served in the Marines, and joined RAND in 1959. In 1962 he got his PhD with the research behind this paper.{{1931年生まれ。ハーバード大学で経済学を学び、海兵隊の勤務を経て、1959年にランド研究所に入った。この論文のもとになった研究で、1962年に博士号を取っている。}} He later became famous around the world. In 1971 he gave newspapers a secret government report on the Vietnam War. He died in 2023.{{のちに、ベトナム戦争についての政府の秘密の報告書を1971年に新聞社へ渡した人として、世界に知られた。2023年に亡くなった。}}\n\n## Question and data\n\nHere is the question. Some uncertainty cannot be turned into chances. Does it really show in what people do?{{問いは、確率に直せない「分からなさ」が、本当に人の行動に表れるのか。}} There are no statistics or survey tables in this paper. Ellsberg asked many people, including famous scholars, and wrote about their answers.{{この論文に、統計や調査の表は出てこない。エルスバーグ氏が、有名な学者を含む多くの人に問題を出し、答えを聞いた結果が書かれているだけだ。}} He does not give the number of people or the shares. He says himself that the conditions were not those of an experiment.{{人数も割合も書かれていない。本人も「実験とはまったく言えない条件」で集めた答えだと断っている。}}\n\n## Method\n\nHe uses imaginary questions. They are written so that readers can answer too.{{使うのは、想像上の問題だ。読者も一緒に答えられるように書かれている。}} Then he checks if a person's answers fit any set of chances. Suppose no set of numbers can explain them. Then that person is not choosing by chances.{{答えの組み合わせが、確率の考え方と両立するかどうかを調べる。どんな確率を当てはめてもつじつまが合わなければ、その人は確率に従って選んでいないことになる。}}\n\n### Question 1: two urns\n\nThere are two urns. The first has 100 balls, red and black. You do not know how many of each. There could be 0 red balls or 100.{{壺が2つある。1つ目には赤と黒の玉が合わせて100個入っているが、割合は分からない。赤が0個かもしれないし、100個かもしれない。}} The second has 50 red and 50 black balls. You have checked this. If your color comes out, you get 100 dollars.{{2つ目には、赤50個、黒50個が入っていると確かめてある。決めた色の玉が出れば100ドルもらえる。}} First, which color would you bet on with the first urn? Most people say either is fine. It is the same with the second urn.{{まず、1つ目の壺で赤と黒のどちらに賭けたいかを聞く。たいていの人は、どちらでもよいと答える。2つ目の壺でも同じだ。}} Next, if you bet on red, which urn do you want? And if you bet on black?{{次に、赤に賭けるなら、どちらの壺から引きたいかを聞く。黒に賭ける場合も聞く。}}\n\n### Question 2: balls in three colors\n\nThere is one urn. It has 30 red balls. It also has 60 balls that are black or yellow, but you do not know how many of each.{{壺が1つある。赤い玉が30個、黒と黄色の玉が合わせて60個。黒と黄色の割合は分からない。}} The first choice is this. Do you want 100 dollars if red comes out, or 100 dollars if black comes out?{{1つ目の選択。赤が出たら100ドルか、黒が出たら100ドルか。}} The second choice is this. Do you want 100 dollars if red or yellow comes out, or 100 dollars if black or yellow comes out?{{2つ目の選択。赤か黄色が出たら100ドルか、黒か黄色が出たら100ドルか。}}\n\n## Findings\n\n### Many choose the urn they know\n\nIn question 1, most people chose the second urn, the one they knew, for both red and black.{{問題1では、多数派は、赤でも黒でも、中身の分かっている2つ目の壺を選んだ。}} This looks natural. But try to explain it with chances, and you get stuck.{{一見もっともだが、これを確率で説明しようとすると行き詰まる。}} If you choose the second urn for red, you must think red is less than 50% in the first urn. Then black must be more than 50% there. So for black, you should choose the first urn.{{赤で2つ目の壺を選ぶなら、1つ目の壺の赤は50%より少ないと思っているはずだ。すると黒は50%より多いのだから、黒に賭けるときは1つ目の壺を選ばなければおかしい。}} But people choose the second urn for black, too. No set of chances can fit both choices.{{ところが、黒でも2つ目を選ぶ。どんな確率を考えていても、両方を同時に満たすことはできない。}}\n\nA small group did the opposite. They chose the unknown urn for both colors. Others kept saying either was fine. Only this last group fits the theory.{{少数派は逆に、どちらの色でも中身の分からない壺を選んだ。どちらでもよいと答え続ける人もいた。理論と合うのは、この最後の人たちだけだ。}} What if people first draw two balls from the first urn, and get one red and one black? He says the choices did not change much.{{1つ目の壺から玉を少し引かせて、赤1個と黒1個が出たと教えても、傾向は大きく変わらなかったという。}}\n\n### The same thing happens with three colors\n\nIn question 2, there was a very common answer. People chose red first. Then they chose black or yellow.{{問題2でよくある答えは、1つ目の選択では赤、2つ目の選択では「黒か黄色」だった。}} The two choices differ only in the prize for yellow. And within each choice, that prize is the same for both options.{{2つの選択の違いは、黄色が出たときの賞金だけだ。その賞金は、同じ選択の中ではどちらを選んでも変わらない。}} By the sure-thing principle, you can forget yellow. So a person who chose red first should choose the red side again. Many people did not.{{確実性の原理に従えば、黄色のことは忘れてよいので、1つ目で赤を選ぶ人は、2つ目でも赤の側を選ぶはずになる。多くの人は、そうしなかった。}} The reason is easy to see. Red is always 30 balls. Black or yellow is always 60. People chose the side with a clear number.{{理由は分かりやすい。赤は30個と決まっている。「黒か黄色」は60個と決まっている。人は、数のはっきりしたほうを選んでいた。}}\n\n### Even the man who built the theory broke it\n\nThe scholars reacted in different ways. Paul Samuelson and some others followed the theory, or said they would.{{答えを聞かれた学者の反応は分かれた。経済学者のサミュエルソン氏らは、理論のとおりに答えるか、そうすると言った。}} Some broke it happily. Some were sorry but did not change their answers. Others felt bad and went back to think again.{{楽しそうに理論を破る人もいれば、残念がりながらも自分の答えを変えない人、破ったことを気にして考え直す人もいた。}} Ellsberg says one point is important. Several careful people who knew the theory well did not want to change, even after they saw the conflict.{{著者が大事だと言うのは、理論をよく知る思慮深い人の中に、食い違いを知ってもなお、答えを変えたくない人が何人もいたことだ。}} Savage himself, who built the theory, was one of them. The author adds that he has not wanted to test him again.{{その中には、理論を作ったサベージ氏自身も入っていた。もう一度試すのは気が進まない、と著者は書き添えている。}}\n\n### A third measure: ambiguity\n\nWe usually judge a bet by two things. One is how much you can win. The other is how likely you are to win.{{ふつう、賭けは2つの物差しで考える。当たったときの得の大きさと、当たる見込みだ。}} The author says we need one more. How much can you trust that estimate?{{著者は、もう1つの物差しが要ると言う。その見込みを、どれだけ信用できるかだ。}} Sometimes there is little information, or you cannot trust it, or people disagree. He called this weak footing ambiguity.{{情報が少ない、当てにならない、人によって言うことが違う。そういうときの頼りなさを、著者は「あいまいさ」と呼んだ。}} His examples are the results of research and development, the work of a new president, and the moves of an opponent you do not know.{{例に挙げたのは、研究開発の結果、新しい大統領の働きぶり、初めて戦う相手の出方などだ。}}\n\nIn such a case, a careful person looks at two things. One is the best guess. The other is the worst result that is still reasonable.{{あいまいなとき、慎重な人は「一番ありそうな見込み」だけでなく、「あり得る中で最悪ならどうなるか」にも目を向ける。}} The author gives a formula that mixes the two into one score. If you trust your guess, the first counts more. If you do not, the second counts more.{{著者は、この2つを混ぜて点数を付ける式を示した。見込みに自信があるほど前者を重く、自信がないほど後者を重く見る。}} With the three colors, this formula gives exactly the answers that many people chose.{{3色の問題でこの式を使うと、多くの人の答えがそのまま出てくる。}}\n\nMany people choose the known side even at a small cost. He made the known urn a little worse, with 49 red to 51 black. Many still wanted that urn for red.{{多くの人は、少しくらい損でも、分かっているほうを選ぶ。中身の分かる壺の赤と黒を49対51に減らしても、赤ならその壺に賭けたいという人は多かったという。}} But if it keeps getting worse, at some point they will switch. So people trade a little of their chance for safety, but only up to a point.{{ただし、減らし続ければ、どこかで選択は入れ替わる。見込みと安心は、ある程度まで交換できるというわけだ。}}\n\n### New things are at a disadvantage\n\nThe author also writes about real effects. With the usual way of doing things, the danger may be large. But at least you know how large it is.{{著者は、この選び方から出てくる実際の影響も書いている。慣れたやり方は、うまくいかない危険が大きくても、どのくらい危険かは分かっている。}} With something new, you cannot trust even the estimate. So people tend to avoid it and stay with the present way, even when the average result looks about the same.{{新しい試みは、結果の見込みそのものが当てにならない。だから、平均の見込みが同じくらいでも、人は新しいほうを避け、今のやり方を続けやすい。}}\n\n## How sure are the results?\n\nThe original paper has only answers to imaginary questions, with no numbers of people. By itself, this is weak evidence.{{もとの論文は、想像上の問題への答えを集めたもので、人数も書かれていない。それだけなら、証拠としては弱い。}} But in the 60 years since, many experiments with real money have confirmed the basic result.{{しかし、その後の60年あまりで、お金を賭けた実験がくり返され、基本の結果は確かめられてきた。}} A 2016 study asked about 3,000 people in the U.S. In it, 52% avoided ambiguity, 38% liked it, and 10% did neither. People who avoid it were also less likely to own shares.{{米国の約3,000人を調べた2016年の研究では、52%があいまいなほうを避け、38%は逆に好み、10%はどちらでもなかった。あいまいさを避ける人ほど、株を持たない傾向もあった。}}\n\nBut people do not always avoid it. A 2018 paper tested about 500 people. When they could lose money, or when the chance of winning was low, most did not avoid ambiguity. Some even liked it.{{一方で、いつでも避けるわけではないことも分かった。約500人の実験をした2018年の論文では、損をする場面や、当たる見込みが低い賭けでは、あいまいなほうを避けない人や、好む人のほうが多かった。}}\n\nIt also depends on whether people can compare. A 1995 paper by Craig Fox and Amos Tversky asked how much people would pay for each urn.{{比べる相手があるかどうかでも変わる。フォックス氏とトベルスキー氏が1995年に出した論文は、中身の分かる壺と分からない壺に、いくらまで払うかを聞いた。}} When people saw both side by side, the average prices were 24.34 dollars and 14.85 dollars. The gap was large.{{2つを並べて見せると、払ってもよい額は平均24.34ドルと14.85ドルで、大きな差が出た。}} But when each person saw only one urn, the prices were 17.94 and 18.42 dollars. The gap was gone.{{ところが、別々の人に1つずつ見せると、17.94ドルと18.42ドルで、差は消えた。}} In this view, people do not simply hate ambiguity. They dislike it when they compare it with something they know better.{{人はあいまいさそのものを嫌うというより、「もっとよく分かるもの」と比べたときに嫌う、という見方だ。}}\n\n**Note**: 〈What about Japan?〉In 2018, an online survey asked 5,848 people aged 20 to 80 across Japan. About 81% chose the urn with a known mix.{{2018年に全国の20〜80歳の5,848人に聞いたインターネット調査では、中身の割合が分かっている壺を選んだ人が約81%だった。}} It was an imaginary question with no real prize. The way of asking was also different from the U.S. study. So we cannot say that Japanese people are more careful.{{賞金を実際に払ったわけではない仮の質問で、聞き方も米国の調査とは違うので、日本人のほうが慎重だと言い切ることはできない。}}\n\n**Note**: 〈If you read about this in the finance book〉The book gives two numbers. People would pay about 24 dollars for the known box and about 15 dollars for the unknown box. These numbers are not in Ellsberg's paper.{{本は、中身の分かる箱に約24ドル、分からない箱に約15ドルまでなら払うという数字を紹介している。この数字は、エルスバーグ氏の論文には出てこない。}} They match the 1995 paper above.{{同じ数字が載っているのは、上で紹介した1995年の論文のほうだ。}} The book gives the prices from when both boxes were shown side by side. It does not say that the gap is gone when each is shown alone.{{本が挙げているのは、2つの箱を並べて見せたときの数字にあたる。1つずつ見せれば差が消えることまでは書かれていない。}} There is one more interesting point about Knight. He also wrote about such an urn. He thought a person who does not know the mix must act as if it were half and half. Ellsberg found the opposite.{{もう1つ、ナイトの本との関係も面白い。ナイトも壺の話を書いているが、割合を知らない人も「半々とみなして動くしかない」と考えていた。エルスバーグ氏が見つけた答えは、その逆だった。}}\n\n## Lessons for work\n\nThe paper does not blame people who avoid ambiguity. The author writes that he is one of them. He defends it as a sensible way to stay safe.{{論文は、あいまいさを避ける人を責めてはいない。「自分もその1人だ」と書き、損を避けるための筋の通った決め方だと弁護している。}} He also says that it works against new ideas. Whether this is good or bad depends on the person.{{そのうえで、この決め方は新しい試みを不利にするので、それを良いと見るか悪いと見るかは人によるだろう、と述べる。}}\n\n**Note**: 〈Claude's view (not in the paper)〉When people say no to your new business idea, ask yourself which it is. Is the number too low? Or do they not trust the number?{{新しい事業の案が通らないとき、見込みの数字が低いのか、数字が信用されていないのかを分けて考えるとよいと思う。}} If they do not trust it, a brighter forecast will not help. Reduce what is unknown. Run a small test and show where the numbers come from. Collect results from similar businesses. Write clearly how much you could lose at worst.{{後のほうなら、楽観的な予想を足しても効かない。小さく試して数字のもとを見せる、似た事業の実績を集める、最悪の場合の損の大きさをはっきり書く。そうして分からなさを減らすほうが効く。}} The 1995 paper gives another hint. If you show the new idea next to an old business with full data, it may look weaker than it really is.{{1995年の論文にならえば、見せ方にも工夫がいる。数字のそろった既存の事業と並べて見せると、新しい案は実力以上に頼りなく見える。}} And when you are the one who chooses, ask yourself once. Am I afraid only because I do not know it?{{自分が選ぶ側のときは、「知らないから怖いだけではないか」と一度自分に聞いてみたい。}}"
+ },
+ "charts": [
+  {
+   "after": {
+    "ja": "問題2でよくある答えは",
+    "en": "In question 2, there was"
+   },
+   "type": "table",
+   "title": {
+    "ja": "人は、数のはっきりしたほうを選ぶ",
+    "en": "People choose the side with a clear number"
+   },
+   "unit": {
+    "ja": "赤30個、黒と黄色が合わせて60個の壺。当たれば100ドル",
+    "en": "An urn with 30 red balls and 60 black or yellow balls. The prize is 100 dollars"
+   },
+   "cols": [
+    {
+     "ja": "当たりの玉の数",
+     "en": "Winning balls"
+    },
+    {
+     "ja": "よくある答え",
+     "en": "Common answer"
+    }
+   ],
+   "rows": [
+    {
+     "ja": "選択1：赤",
+     "en": "Choice 1: red",
+     "cells": [
+      {
+       "ja": "30個",
+       "en": "30"
+      },
+      {
+       "ja": "選ぶ",
+       "en": "Chosen"
+      }
+     ]
+    },
+    {
+     "ja": "選択1：黒",
+     "en": "Choice 1: black",
+     "cells": [
+      {
+       "ja": "0〜60個のどれか",
+       "en": "0 to 60"
+      },
+      {
+       "ja": "選ばない",
+       "en": "Not chosen"
+      }
+     ]
+    },
+    {
+     "ja": "選択2：赤か黄色",
+     "en": "Choice 2: red or yellow",
+     "cells": [
+      {
+       "ja": "30〜90個のどれか",
+       "en": "30 to 90"
+      },
+      {
+       "ja": "選ばない",
+       "en": "Not chosen"
+      }
+     ]
+    },
+    {
+     "ja": "選択2：黒か黄色",
+     "en": "Choice 2: black or yellow",
+     "cells": [
+      {
+       "ja": "60個",
+       "en": "60"
+      },
+      {
+       "ja": "選ぶ",
+       "en": "Chosen"
+      }
+     ]
+    }
+   ],
+   "source": {
+    "ja": "論文の問題をもとに作成",
+    "en": "Made for this article from the questions in the paper"
+   }
+  },
+  {
+   "after": {
+    "ja": "比べる相手があるかどうか",
+    "en": "It also depends on whether"
+   },
+   "plain": true,
+   "title": {
+    "ja": "並べて見せたときだけ、差が出る",
+    "en": "The gap appears only side by side"
+   },
+   "unit": {
+    "ja": "払ってもよい額の平均（ドル）",
+    "en": "Average price people would pay (dollars)"
+   },
+   "series": [
+    {
+     "ja": "中身が不明",
+     "en": "Unknown mix"
+    },
+    {
+     "ja": "中身が分かる",
+     "en": "Known mix"
+    }
+   ],
+   "groups": [
+    {
+     "label": {
+      "ja": "2つを並べて見せた",
+      "en": "Shown side by side"
+     },
+     "values": [
+      14.85,
+      24.34
+     ]
+    },
+    {
+     "label": {
+      "ja": "別々の人に1つずつ見せた",
+      "en": "Each person saw only one"
+     },
+     "values": [
+      18.42,
+      17.94
+     ]
+    }
+   ],
+   "source": {
+    "ja": "フォックス氏とトベルスキー氏の1995年の論文の表1をもとに作成",
+    "en": "Made for this article from Table I of Fox and Tversky (1995)"
+   }
+  }
+ ],
+ "recall": [
+  {
+   "section": "第3章 2節「プロジェクトのリスク特性」",
+   "text": "期待利回りは、リスクフリーレート、マーケットリスクプレミアム、不確実性プレミアムの3つの足し算だと説明する節。まったく収益が読めない新規事業なら、不確実性の分だけで20%を乗せる見積もりもありうるとし、人は「見えにくいこと」のリスクをかなり大きく見積もると述べる。"
+  },
+  {
+   "section": "第3章「ワンランク上の解説」",
+   "text": "赤50個・黒50個と分かっている箱Aと、割合の分からない箱Bの話が出てくる節。期待値は同じなのに、ほとんどの人が箱Aを好む。不確実性プレミアムが大きく見積もられやすい、という仮説の根拠として挙げ、ナイトの不確実性へつなげている。"
+  },
+  {
+   "section": "第6章 3節「IR、説明責任と企業価値はどうつながるか」",
+   "text": "箱の話をもう一度使う節。事業のリスクをはっきり説明すれば、投資家が求める上乗せが小さくなり、資本コストが下がって企業価値が上がる、と説明する。"
+  }
+ ],
+ "reread": [
+  "第3章 リスク水準が事業価値を決める",
+  "第6章 ファイナンスから見た企業価値の本質"
+ ],
+ "paper": {
+  "title": "Risk, Ambiguity, and the Savage Axioms",
+  "info": [
+   [
+    "著者",
+    "Daniel Ellsberg（ランド研究所）。所属は発表時"
+   ],
+   [
+    "雑誌",
+    "The Quarterly Journal of Economics 75巻4号、643〜669ページ"
+   ],
+   [
+    "発表",
+    "1961年11月"
+   ],
+   [
+    "読んだ版",
+    "雑誌に載った最終版の全文（JSTOR）。無料では公開されておらず、読むには図書館などの契約がいる。その後の研究は、1995年の論文は本文の実験1と表1を、ほかは公開ページと要旨で確かめた。"
+   ],
+   [
+    "この論文を取り上げている本",
+    "グロービス著『グロービスMBA集中講義［実況］ファイナンス教室』第3章"
+   ],
+   [
+    "資金",
+    "もとの研究は、1957年にハーバード大学のソサエティ・オブ・フェローズの一員として行った"
+   ],
+   [
+    "ライセンス",
+    "オックスフォード大学出版局が権利を管理。論文の図表は載せず、図は論文の問題と数字をもとに作った。"
+   ]
+  ],
+  "links": [
+   [
+    "論文（DOI）",
+    "https://doi.org/10.2307/1884324"
+   ],
+   [
+    "並べて見せたときだけ差が出る、という研究（1995年、PDF）",
+    "http://static.luiss.it/hey/ambiguity/papers/Fox_Tversky_1995.pdf"
+   ],
+   [
+    "米国の約3,000人の調査（2016年、PDF）",
+    "https://repub.eur.nl/pub/80063/DKMP-JFE-2016.pdf"
+   ],
+   [
+    "いつでも避けるわけではない、という実験（2018年）",
+    "https://www.sciencedirect.com/science/article/abs/pii/S001429211730185X"
+   ],
+   [
+    "日本の5,848人の調査（掲載前の公開版、PDF）",
+    "https://www.kansai-u.ac.jp/riss/output/paper/pdf/RISS_DP_No77.pdf"
+   ],
+   [
+    "エルスバーグ氏の経歴（本人のサイト）",
+    "https://www.ellsberg.net/?p=3"
+   ]
+  ]
+ }
+}

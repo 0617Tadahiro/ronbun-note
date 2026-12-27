@@ -1,0 +1,212 @@
+{
+ "id": "2026-12-27-ceo-overconfidence-ma",
+ "week": "2026-12-27",
+ "headline": "自信過剰な社長ほど会社を買い、株主は損をする　米大企業394社",
+ "summary": "自社株の権利を期限まで抱え込む社長を「自信過剰」とみなして調べた代表的な研究。買収のオッズは1.65倍で、発表時の株価の下げも大きい。1割の社長が、買収で失われた価値の44%を占めた。",
+ "fields": [
+  "M&Aと買収ファンド",
+  "組織とリーダーシップ",
+  "ビジネスに使える心理学"
+ ],
+ "kind": "有名な論文",
+ "journal": "Journal of Financial Economics",
+ "year": "2008年",
+ "doi": "10.1016/j.jfineco.2007.07.002",
+ "body": "## 結論\n\n自分の会社の株を売らずに持ち続ける「自信過剰」な社長は、ほかの社長より会社をよく買い、買収を発表したときの株価の下げも大きかった。米国の大企業394社の15年分を調べると、ある年に買収をする見込みは、オッズで見て65%高い。発表の前後3日間で、株価は平均0.90%下がった。ほかの社長では0.12%だった。会社を大きく見せたいからではなく、株主のためになると本気で信じて買っている、というのが著者の読みだ。\n\n## 論文の背景\n\n著者は、米カリフォルニア大学バークレー校のマルメンディア氏と、同ロサンゼルス校のテイト氏。所属は発表時のもの。金融の分野で最も評価の高い学術誌の一つ、Journal of Financial Economicsの2008年7月号に、査読を経て載った。人の思い込みが会社の大きな決定をどう曲げるかを、実際の会社の数字で示した代表的な研究で、M&Aを心理の面から読むときの出発点になる。\n\n### 買う側は損をしていることが多い\n\n米国の会社は1980年からの約20年で、1万2,000件を超える買収に3兆4,000億ドル以上を使った。ところが、別の研究によれば、1980〜2001年の買収発表のときに、買う側の株主は合わせて2,200億ドル以上を失っている。売られる側の株主は、上乗せされた値段を受け取るので得をする。損をするのは買う側だ。論文の冒頭には、投資家のバフェット氏が1981年の年次報告に書いた冗談が引かれている。買収したがる経営者は、自分がキスすればヒキガエルが王子に戻ると信じるお姫様のようだ。キスはたくさん見たが、奇跡はほとんど見ていない、という内容だ。では、なぜ経営者は買い続けるのか。\n\nそれまでの有力な説明は、経営者が自分の力を広げたくて株主の金を使う、というものだった。もう1つが、1986年にリチャード・ロール氏が唱えた「思い上がり」説だ。買収の価値を高く見積もりすぎた人が競り勝つので、払いすぎになる、と考える。ただ、発表のときに株価が平均で下がるという事実だけでは、思い上がりのせいだとは言い切れない。どの社長が思い上がっているのかを、直接測った人がいなかったからだ。この論文は、そこを初めて大きなデータで測った。\n\n### 思い上がりは、買収を減らすこともある\n\n著者は、話はロール氏の説より少し複雑だと言う。自信過剰な社長は、2つのものを高く見すぎるからだ。1つは買収の効果。もう1つは自分の会社の値打ちだ。自分の会社の株は安く見られすぎていると感じるので、株を新しく出して資金を集めるのは損だと思う。すると、手元にお金がなければ、買収をあきらめることもある。だから、買収が増えるとはっきり言えるのは、手元のお金が豊かな会社の場合だけだ。これが1つ目の予想になる。2つ目の予想は、増えた分の買収は質が低く、発表のときの株価の反応も悪くなる、というものだ。\n\n**補足**：〈著者のマルメンディア氏とはどんな人か〉ドイツ出身の経済学者。経営者や投資家の判断のくせを、実際の行動の記録から調べてきた。スポーツジムの会費を払いすぎる人の研究や、大恐慌を経験した世代の投資の研究でも知られる。40歳未満の優れた金融学者に贈られるフィッシャー・ブラック賞を2013年に受けた。2022年からは、ドイツ政府に助言する経済専門家の委員会にも入っている。\n\n## 問いとデータ\n\n問いは2つ。自信過剰な社長は、会社を多く買うのか。その買収は、株主にとって悪いものなのか。調べたのは、フォーブス誌の大企業一覧に4回以上載った米国の上場会社394社と、その社長738人。期間は1980〜1994年だ。買収は、相手の株の51%以上を手に入れ、自社の価値の5%以上にあたる大きさのものに絞った。\n\n### 自信は、自分の財布に出る\n\n自信過剰かどうかは、本人に聞いても分からない。著者は、社長が自分の財産をどう扱うかに目を付けた。米国の大企業の社長は、報酬として自社株を決まった値段で買う権利をたくさん受け取る。\n\n**用語**：〈ストックオプション〉自社の株を、あらかじめ決めた値段で買える権利。株価が上がるほど得をする。ここで調べた権利の多くは期限が10年で、4年たつとすべて使えるようになる。\n\n社長の給料も経験も、すでに自分の会社に偏っている。会社が傾けば、仕事も財産も一度に失う。だから、株価が十分に上がったら、権利を早めに使って株を売り、財産をほかへ分けるのが合理的だ。ところが、値上がりした権利を、期限が切れる年まで抱え続ける社長がいる。「まだ上がる」と信じているからだ、と著者は考える。\n\nそこで、買う値段より株価が40%以上高い権利を、期限の年まで一度でも持ち越した社長を、自信過剰と分類した。あてはまったのは、全体の10.8%。年齢や会社の規模、利益などは、ほかの社長とほとんど変わらない。\n\n## 分析の方法\n\nまず、自信過剰な社長とほかの社長で、買収をした年の割合を比べる。ただし、買収の多い会社に、たまたま自信家の社長がいただけかもしれない。そこで、同じ会社の中で、社長が代わったときの違いも見た。会社の規模、割安さ、手元のお金、社長の持ち株、取締役会の大きさ、年ごとの流行もそろえている。\n\n具体例で見ると分かりやすい。日用品大手のコルゲート・パルモリーブの社長だったクレーン氏は、権利を期限まで持ち越したことがなく、4年間で買収もしなかった。1984年に後を継いだマーク氏は、持ち越しがあり、その後の11年間で4件買った。ビデオレンタルのブロックバスターを率いたハイゼンガ氏は、持ち越しがあり、7年間で7件。一方、ホテルのマリオットの社長は、15年間で持ち越しも買収もなかった。\n\n買収の質は、発表の前日から翌日までの3日間の株価で測る。株式市場全体の動きを引いた残りを、その買収への評価とみなす。\n\n## 明らかになったこと\n\n### 買収の多さは、オッズで1.65倍\n\n自信過剰な社長は、のべ662年のうち108年で買収をした。ほかの社長は、のべ3,249年のうち343年だった。オッズで比べると1.65倍になる。会社の条件をそろえると、差は約2.2倍に広がった。\n\n**用語**：〈オッズ〉起きた回数を、起きなかった回数で割った数。ここでは、買収をした年の数を、しなかった年の数で割る。「オッズが1.65倍」は、割合が1.65倍という意味ではない。割合で見ると、約16%と約11%で、およそ1.5倍になる。\n\n### お金が余っていて、本業と違う会社を買う\n\n手元のお金が豊かな会社では、自信過剰な社長のオッズは約2.0倍。乏しい会社では約1.5倍だった。予想どおりの並びだが、この2つの差は、統計のうえでははっきりしない。買い方にも特徴がある。違う業種の会社を買うオッズは約2.5倍と高い。同じ業種を買うほうは、はっきりした差がなかった。本業と離れた買収は価値を減らしやすいという研究が多く、著者はこれを、質の低い買収が増えている印と見る。電話会社のAT&Tが1990年にコンピューター会社のNCRを買った件は、失敗例としてよく研究されている。このときのAT&Tの社長も、この物差しでは自信過剰に入る。\n\n支払い方も予想に合う。自社の株価が同業より割安なとき、自信過剰な社長は、株ではなく現金で払う傾向が強かった。安すぎると思っている株を、人に渡したくないからだ、と著者は説明する。\n\n### 株価は、ほかの社長より大きく下がる\n\n買収を発表すると、自信過剰な社長の会社の株価は3日間で平均0.90%下がった。ほかの社長では0.12%の下げで、ゼロとの差ははっきりしない。条件をそろえても、約1.1ポイントの差が残った。現金での買収なら、ほかの社長の場合は株価が0.70%上がる。自信過剰な社長では、現金でも株でも下がった。\n\n金額に直すと、この10.8%の社長が、買収のときに失われた株主の価値の44%を占めていた。15年間の合計は21億5,000万ドル。1件あたりでは、ほかの社長より770万ドル多く失わせた計算になる。\n\n### ほかの説明を、1つずつ消していく\n\n権利を長く持つ理由は、自信過剰だけとは限らない。著者は、ほかの説明を順に調べた。本当に良い知らせを知っていた場合。それなら持ち続けて得をしたはずだ。ところが、1年早く使って株価指数に投資していた場合と比べて、平均では得をしていない。しかも、買収が多いのは、持ち続けて損をした社長のほうだった。得をした社長では、はっきりした差がない。\n\n危険を好む性格という説明もある。だが、それなら現金を選んだり、業種を広げて危険を散らしたりする理由がない。面倒で放っておいただけ、という説明も合わない。68%を超える社長は、期限の前の2年間に、自分の株や権利をほかの形で動かしていた。帝国を広げたいだけの社長なら、価値を壊すと知っているので、自分の財産は会社から早く引き上げるはずだ、とも述べる。\n\n### 新聞が「自信家」と書いた社長でも同じ\n\n最後に、まったく別の物差しでも確かめた。経済紙と雑誌5つの記事を集め、社長が「自信がある」「楽観的」と書かれた数と、「慎重」「堅実」などと書かれた数を比べた。記事は1,200本。うち895本が自信家、305本が慎重派としての描写だった。自信家と書かれることの多い社長は、最初の買収をするオッズが1.8倍、社長の経歴などもそろえると2.5倍だった。\n\n## 結果の確かさ\n\n自分の財布と新聞の書き方という、まったく違う2つの物差しが、同じ向きを指している。ここが、この論文の強みだ。ただし、社長をくじで割り当てた実験ではない。著者たち自身が2015年の論文で、自分たちの研究も含めて、多くは相関にもとづいていて、原因とは言い切れないと書いている。手元のお金が多い会社と少ない会社の差や、業種の違う買収と同じ業種の買収の差も、統計のうえでははっきりしない。\n\n自信過剰と分類された社長は約80人で、買収の発表も178件と多くない。1994年までの米国の大企業の話でもある。株価の反応は、発表のときの市場の見立てだ。何年かたって、その買収が実際にうまくいったかどうかを見たものではない。\n\n**補足**：〈その後の研究では〉著者の2015年のまとめによると、新しいデータでは、同じ物差しで自信過剰とされる社長が約40%に増える。社長の報酬に占める権利が増えた時期と重なり、人が変わったのか、測り方の問題なのかは分かっていない。良い面も見つかっている。自信過剰な社長の会社は、技術の開発で成果を上げやすいという研究がある。\n\n**補足**：〈日本ではどうか〉東京証券取引所に上場する会社が買い手になった、1962〜2005年の1万件を超える買収発表を調べた2008年の研究がある。思い上がりの度合いが高い買い手ほど、発表のときの株価の反応が悪いことが多かった。日本では権利を期限まで持つかどうかでは測りにくいので、社長が出す業績予想の外れ方で測る研究もある。2007〜2017年の上場会社を調べた2022年の論文では、自分の情報に自信を持ちすぎる社長に代わると、会社が持つ現金が増えていた。外から資金を集めるのを嫌うという、この論文の説明と合う。\n\n## 実務への示唆\n\n著者は、報酬の仕組みを変えるだけでは直らないと言う。本人は株主のために働いているつもりなので、株主と利害をそろえても行動は変わらない。効くのは、お金の面での歯止めだ。手元のお金が限られていれば、買いすぎは抑えられる。社外取締役が、買収案をもっと積極的に吟味することも必要だと述べている。\n\n**補足**：〈Claudeの考え（論文には書かれていない）〉買収のニュースでは、払う値段や相乗効果の前に、本業との近さと、お金の出どころを見ると読みやすい。手元の現金が多く、違う業種を買い、「当社の株は安すぎる」と社長がくり返しているなら、この論文の自信過剰な社長の姿に近い。新しい事業や買収の案を自分で出すときも、「なぜ自分たちなら価値を上げられるのか」を、案に反対の人に先に問いつめてもらうのがよいと思う。1人の社長の自信が本物かどうかは、この論文の物差しでは決められない。平均の話だからだ。",
+ "en": {
+  "level": 1,
+  "headline": "Overconfident CEOs buy more companies, and their shareholders lose",
+  "body": "## Conclusion\n\nSome CEOs keep their own company's stock options far too long. The authors call them overconfident. These CEOs bought more companies, and share prices fell more when they announced the deals.{{自分の会社の株を売らずに持ち続ける「自信過剰」な社長は、ほかの社長より会社をよく買い、買収を発表したときの株価の下げも大きかった。}} The study covers 394 large U.S. companies over 15 years. In any year, the odds of a purchase were 65% higher for these CEOs.{{米国の大企業394社の15年分を調べると、ある年に買収をする見込みは、オッズで見て65%高い。}} Over the three days around the news, their share prices fell 0.90% on average. For other CEOs, the fall was 0.12%.{{発表の前後3日間で、株価は平均0.90%下がった。ほかの社長では0.12%だった。}} The authors do not think these CEOs just want a bigger company. They think the CEOs truly believe the deals are good for shareholders.{{会社を大きく見せたいからではなく、株主のためになると本気で信じて買っている、というのが著者の読みだ。}}\n\n## Background of the paper\n\nThe authors are Ulrike Malmendier of the University of California, Berkeley, and Geoffrey Tate of UCLA. These were their schools at the time.{{著者は、米カリフォルニア大学バークレー校のマルメンディア氏と、同ロサンゼルス校のテイト氏。所属は発表時のもの。}} The peer-reviewed paper came out in July 2008 in the Journal of Financial Economics. It is one of the top journals in finance.{{金融の分野で最も評価の高い学術誌の一つ、Journal of Financial Economicsの2008年7月号に、査読を経て載った。}} It is a famous study of how a leader's beliefs can bend big company decisions. It uses real company data. It is a good place to start if you want to see M&A from the side of psychology.{{人の思い込みが会社の大きな決定をどう曲げるかを、実際の会社の数字で示した代表的な研究で、M&Aを心理の面から読むときの出発点になる。}}\n\n### Buyers often lose\n\nIn about 20 years from 1980, U.S. companies spent more than 3.4 trillion dollars on over 12,000 deals.{{米国の会社は1980年からの約20年で、1万2,000件を超える買収に3兆4,000億ドル以上を使った。}} But another study found a problem. When deals were announced in 1980-2001, shareholders of the buyers lost over 220 billion dollars in total.{{ところが、別の研究によれば、1980〜2001年の買収発表のときに、買う側の株主は合わせて2,200億ドル以上を失っている。}} Shareholders of the company being bought receive a higher price, so they gain. The buyers are the ones who lose.{{売られる側の株主は、上乗せされた値段を受け取るので得をする。損をするのは買う側だ。}} The paper opens with a joke by the investor Warren Buffett from a 1981 report. CEOs who love deals are like a princess in a story. They believe their kiss will turn a toad into a prince. He has seen many kisses but very few miracles.{{論文の冒頭には、投資家のバフェット氏が1981年の年次報告に書いた冗談が引かれている。買収したがる経営者は、自分がキスすればヒキガエルが王子に戻ると信じるお姫様のようだ。キスはたくさん見たが、奇跡はほとんど見ていない、という内容だ。}} Then why do CEOs keep buying?{{では、なぜ経営者は買い続けるのか。}}\n\nOne strong answer was already known. CEOs use shareholders' money to make their own empire bigger.{{それまでの有力な説明は、経営者が自分の力を広げたくて株主の金を使う、というものだった。}} The other answer came from Richard Roll in 1986. He called it hubris. The person who sees too much value in a deal wins the bidding, and so pays too much.{{もう1つが、1986年にリチャード・ロール氏が唱えた「思い上がり」説だ。買収の価値を高く見積もりすぎた人が競り勝つので、払いすぎになる、と考える。}} But share prices falling on average does not prove that hubris is the reason.{{ただ、発表のときに株価が平均で下がるという事実だけでは、思い上がりのせいだとは言い切れない。}} Nobody had directly measured which CEOs had hubris. This paper did so with a large set of data.{{どの社長が思い上がっているのかを、直接測った人がいなかったからだ。この論文は、そこを初めて大きなデータで測った。}}\n\n### Hubris can also stop deals\n\nThe authors say the story is a little more complex. An overconfident CEO sees two things as better than they are.{{著者は、話はロール氏の説より少し複雑だと言う。自信過剰な社長は、2つのものを高く見すぎるからだ。}} One is the effect of the deal. The other is the value of the CEO's own company.{{1つは買収の効果。もう1つは自分の会社の値打ちだ。}} Such a CEO feels that the market prices the company's shares too low. So selling new shares looks like a loss. Without cash in hand, the CEO may give up the deal.{{自分の会社の株は安く見られすぎていると感じるので、株を新しく出して資金を集めるのは損だと思う。すると、手元にお金がなければ、買収をあきらめることもある。}} So we can expect more deals clearly only in one case. That is when the company has plenty of its own money. This is the first prediction.{{だから、買収が増えるとはっきり言えるのは、手元のお金が豊かな会社の場合だけだ。これが1つ目の予想になる。}} The second prediction is about quality. The extra deals will be worse, so the share price will react worse.{{2つ目の予想は、増えた分の買収は質が低く、発表のときの株価の反応も悪くなる、というものだ。}}\n\n**Note**: 〈Who is Ulrike Malmendier?〉Malmendier is an economist from Germany. She studies how leaders and investors make biased choices, using records of what they really did.{{ドイツ出身の経済学者。経営者や投資家の判断のくせを、実際の行動の記録から調べてきた。}} She is also known for studies of people who pay too much for gyms and of investors who lived through the Great Depression.{{スポーツジムの会費を払いすぎる人の研究や、大恐慌を経験した世代の投資の研究でも知られる。}} In 2013 she won the Fischer Black Prize, given to a top finance scholar under 40. Since 2022, she has also been on a council of experts that advises the German government.{{40歳未満の優れた金融学者に贈られるフィッシャー・ブラック賞を2013年に受けた。2022年からは、ドイツ政府に助言する経済専門家の委員会にも入っている。}}\n\n## Question and data\n\nThere are two questions. Do overconfident CEOs buy more companies? And are those deals bad for shareholders?{{問いは2つ。自信過剰な社長は、会社を多く買うのか。その買収は、株主にとって悪いものなのか。}} They studied 394 listed U.S. companies and their 738 CEOs. Each company was on Forbes magazine's lists of large firms at least four times. The period is 1980-1994.{{調べたのは、フォーブス誌の大企業一覧に4回以上載った米国の上場会社394社と、その社長738人。期間は1980〜1994年だ。}} They counted only deals where the buyer got at least 51% of the shares. The deal also had to be worth at least 5% of the buyer.{{買収は、相手の株の51%以上を手に入れ、自社の価値の5%以上にあたる大きさのものに絞った。}}\n\n### Confidence shows in the CEO's own wallet\n\nYou cannot learn this by asking the CEO. So the authors looked at how CEOs handle their own money.{{自信過剰かどうかは、本人に聞いても分からない。著者は、社長が自分の財産をどう扱うかに目を付けた。}} CEOs of large U.S. companies receive many stock options as pay. An option is a right to buy the company's shares at a fixed price.{{米国の大企業の社長は、報酬として自社株を決まった値段で買う権利をたくさん受け取る。}}\n\n**Term**: 〈Stock option〉This is a right to buy shares of your company at a set price. The higher the share price, the more you gain. Most options here last 10 years, and all can be used after four years.{{自社の株を、あらかじめ決めた値段で買える権利。株価が上がるほど得をする。ここで調べた権利の多くは期限が10年で、4年たつとすべて使えるようになる。}}\n\nA CEO's pay and experience already depend on one company. If the company fails, the CEO loses both job and wealth.{{社長の給料も経験も、すでに自分の会社に偏っている。会社が傾けば、仕事も財産も一度に失う。}} So once the share price is high enough, it makes sense to use the options early, sell the shares, and spread the money.{{だから、株価が十分に上がったら、権利を早めに使って株を売り、財産をほかへ分けるのが合理的だ。}} But some CEOs hold valuable options until the last year. The authors think they believe the price will keep going up.{{ところが、値上がりした権利を、期限が切れる年まで抱え続ける社長がいる。「まだ上がる」と信じているからだ、と著者は考える。}}\n\nSo they set a rule. It looks at options where the share price was at least 40% above the set price. If a CEO kept such an option until its last year even once, that CEO was called overconfident.{{そこで、買う値段より株価が40%以上高い権利を、期限の年まで一度でも持ち越した社長を、自信過剰と分類した。}} The rule fits 10.8% of the CEOs. In age, company size and profits, they look almost the same as the others.{{あてはまったのは、全体の10.8%。年齢や会社の規模、利益などは、ほかの社長とほとんど変わらない。}}\n\n## Method\n\nFirst, they compare how often the two groups of CEOs made deals.{{まず、自信過剰な社長とほかの社長で、買収をした年の割合を比べる。}} But perhaps some companies always buy a lot, and just happen to have confident CEOs. So the authors also looked inside the same company when the CEO changed.{{ただし、買収の多い会社に、たまたま自信家の社長がいただけかもしれない。そこで、同じ会社の中で、社長が代わったときの違いも見た。}} They also adjusted for company size, value, cash, the CEO's shares, board size and the trend of each year.{{会社の規模、割安さ、手元のお金、社長の持ち株、取締役会の大きさ、年ごとの流行もそろえている。}}\n\nExamples make this clear. Colgate-Palmolive sells daily goods. Its CEO Keith Crane never kept options to the end. In four years he made no deals.{{具体例で見ると分かりやすい。日用品大手のコルゲート・パルモリーブの社長だったクレーン氏は、権利を期限まで持ち越したことがなく、4年間で買収もしなかった。}} Reuben Mark took over in 1984. He did keep options to the end. In the next 11 years he made four deals.{{1984年に後を継いだマーク氏は、持ち越しがあり、その後の11年間で4件買った。}} Wayne Huizenga led the video rental chain Blockbuster. He kept options to the end and made seven deals in seven years. At the hotel company Marriott, the CEO did neither in 15 years.{{ビデオレンタルのブロックバスターを率いたハイゼンガ氏は、持ち越しがあり、7年間で7件。一方、ホテルのマリオットの社長は、15年間で持ち越しも買収もなかった。}}\n\nThe quality of a deal is measured by the share price over three days, from the day before the news to the day after.{{買収の質は、発表の前日から翌日までの3日間の株価で測る。}} They take away the move of the whole market. What is left is seen as the market's view of the deal.{{株式市場全体の動きを引いた残りを、その買収への評価とみなす。}}\n\n## Findings\n\n### The odds of a deal are 1.65 times higher\n\nOverconfident CEOs made deals in 108 of 662 years in total. Other CEOs did so in 343 of 3,249 years.{{自信過剰な社長は、のべ662年のうち108年で買収をした。ほかの社長は、のべ3,249年のうち343年だった。}} Comparing the odds gives 1.65 times. After adjusting for differences between companies, it grew to about 2.2 times.{{オッズで比べると1.65倍になる。会社の条件をそろえると、差は約2.2倍に広がった。}}\n\n**Term**: 〈Odds〉This is the number of times something happened, divided by the number of times it did not. Here, it is years with a deal divided by years without one.{{起きた回数を、起きなかった回数で割った数。ここでは、買収をした年の数を、しなかった年の数で割る。}} Odds of 1.65 times do not mean the share is 1.65 times. As shares, the numbers are about 16% and 11%. That is about 1.5 times.{{「オッズが1.65倍」は、割合が1.65倍という意味ではない。割合で見ると、約16%と約11%で、およそ1.5倍になる。}}\n\n### With spare cash, they buy in other fields\n\nIn companies with plenty of cash, the odds were about 2.0 times. In companies with little cash, they were about 1.5 times.{{手元のお金が豊かな会社では、自信過剰な社長のオッズは約2.0倍。乏しい会社では約1.5倍だった。}} The order is as predicted. But the gap between the two is not clear in the statistics.{{予想どおりの並びだが、この2つの差は、統計のうえでははっきりしない。}} There is also a pattern in what they buy. For companies in a different industry, the odds were about 2.5 times. For the same industry, there was no clear difference.{{買い方にも特徴がある。違う業種の会社を買うオッズは約2.5倍と高い。同じ業種を買うほうは、はっきりした差がなかった。}} Many studies say that deals far from the main business tend to lose value. So the authors see this as a sign of more low-quality deals.{{本業と離れた買収は価値を減らしやすいという研究が多く、著者はこれを、質の低い買収が増えている印と見る。}} In 1990, the phone company AT&T bought NCR, a computer company. It is often studied as a failure. By this measure, the CEO of AT&T at that time was also overconfident.{{電話会社のAT&Tが1990年にコンピューター会社のNCRを買った件は、失敗例としてよく研究されている。このときのAT&Tの社長も、この物差しでは自信過剰に入る。}}\n\nHow they paid also fits the prediction. When their shares were cheaper than others in the industry, overconfident CEOs tended to pay in cash, not shares.{{支払い方も予想に合う。自社の株価が同業より割安なとき、自信過剰な社長は、株ではなく現金で払う傾向が強かった。}} The authors explain it this way. The CEOs think their shares are too cheap, so they do not want to give them away.{{安すぎると思っている株を、人に渡したくないからだ、と著者は説明する。}}\n\n### Share prices fall more\n\nAfter the news, share prices at overconfident CEOs' companies fell 0.90% on average in three days. For other CEOs, the fall was 0.12%, which is not clearly different from zero.{{買収を発表すると、自信過剰な社長の会社の株価は3日間で平均0.90%下がった。ほかの社長では0.12%の下げで、ゼロとの差ははっきりしない。}} After adjusting for other conditions, a gap of about 1.1 points was left.{{条件をそろえても、約1.1ポイントの差が残った。}} With cash deals, share prices of other CEOs rose 0.70%. For overconfident CEOs, prices fell with cash and with shares.{{現金での買収なら、ほかの社長の場合は株価が0.70%上がる。自信過剰な社長では、現金でも株でも下がった。}}\n\nIn money, this 10.8% of CEOs caused 44% of the value that shareholders lost around deals.{{金額に直すと、この10.8%の社長が、買収のときに失われた株主の価値の44%を占めていた。}} Over 15 years, the total was 2.15 billion dollars. Per deal, they lost 7.7 million dollars more than other CEOs.{{15年間の合計は21億5,000万ドル。1件あたりでは、ほかの社長より770万ドル多く失わせた計算になる。}}\n\n### Ruling out other reasons\n\nOverconfidence is not the only reason to keep options. The authors checked other reasons one by one.{{権利を長く持つ理由は、自信過剰だけとは限らない。著者は、ほかの説明を順に調べた。}} Maybe the CEOs knew some good news. Then they should have gained by waiting. But on average they did no better than by using options a year earlier and investing in a stock index.{{本当に良い知らせを知っていた場合。それなら持ち続けて得をしたはずだ。ところが、1年早く使って株価指数に投資していた場合と比べて、平均では得をしていない。}} Also, the extra deals came from CEOs who lost by waiting. For those who gained, there was no clear difference.{{しかも、買収が多いのは、持ち続けて損をした社長のほうだった。得をした社長では、はっきりした差がない。}}\n\nMaybe they simply like risk. But then they would have no reason to prefer cash or to spread risk across industries.{{危険を好む性格という説明もある。だが、それなら現金を選んだり、業種を広げて危険を散らしたりする理由がない。}} Maybe they were just lazy. This does not fit, either. In the two years before the end, more than 68% of them made other trades in their own shares or options.{{面倒で放っておいただけ、という説明も合わない。68%を超える社長は、期限の前の2年間に、自分の株や権利をほかの形で動かしていた。}} And a CEO who only wants an empire knows that the deals destroy value. Such a CEO would take personal money out early.{{帝国を広げたいだけの社長なら、価値を壊すと知っているので、自分の財産は会社から早く引き上げるはずだ、とも述べる。}}\n\n### The press picture gives the same answer\n\nLast, they used a very different measure. They collected articles from five business papers and magazines. They counted words such as \"confident\" and \"optimistic\", and words such as \"cautious\" and \"steady\".{{最後に、まったく別の物差しでも確かめた。経済紙と雑誌5つの記事を集め、社長が「自信がある」「楽観的」と書かれた数と、「慎重」「堅実」などと書かれた数を比べた。}} There were 1,200 articles. In 895, the CEO was described as confident. In 305, the CEO was described as cautious.{{記事は1,200本。うち895本が自信家、305本が慎重派としての描写だった。}} CEOs described more often as confident had 1.8 times the odds of making their first deal. After adjusting for the CEO's background, it was 2.5 times.{{自信家と書かれることの多い社長は、最初の買収をするオッズが1.8倍、社長の経歴などもそろえると2.5倍だった。}}\n\n## How sure are the results?\n\nThe CEO's wallet and the words of the press are very different measures. Both point the same way. This is the strength of the paper.{{自分の財布と新聞の書き方という、まったく違う2つの物差しが、同じ向きを指している。ここが、この論文の強みだ。}} But this was not an experiment that gave companies CEOs by lottery.{{ただし、社長をくじで割り当てた実験ではない。}} In a 2015 paper, the authors themselves wrote about this. Many studies, including their own, are based on correlation. They do not fully prove the cause.{{著者たち自身が2015年の論文で、自分たちの研究も含めて、多くは相関にもとづいていて、原因とは言い切れないと書いている。}} Two other gaps are not clear in the statistics, either. One is between companies with much cash and little cash. The other is between deals in different industries and in the same industry.{{手元のお金が多い会社と少ない会社の差や、業種の違う買収と同じ業種の買収の差も、統計のうえでははっきりしない。}}\n\nOnly about 80 CEOs were called overconfident, and they announced 178 deals. The data is about large U.S. companies up to 1994.{{自信過剰と分類された社長は約80人で、買収の発表も178件と多くない。1994年までの米国の大企業の話でもある。}} Also, the share price shows only what the market thought at the time. It does not show whether the deal worked years later.{{株価の反応は、発表のときの市場の見立てだ。何年かたって、その買収が実際にうまくいったかどうかを見たものではない。}}\n\n**Note**: 〈What did later studies find?〉The authors looked back in 2015. In newer data, the same rule calls about 40% of CEOs overconfident. In that period, options became a larger part of pay. We do not know if CEOs changed or if the measure is the problem.{{著者の2015年のまとめによると、新しいデータでは、同じ物差しで自信過剰とされる社長が約40%に増える。社長の報酬に占める権利が増えた時期と重なり、人が変わったのか、測り方の問題なのかは分かっていない。}} Good sides were found too. Some studies say that companies with overconfident CEOs do better at innovation.{{良い面も見つかっている。自信過剰な社長の会社は、技術の開発で成果を上げやすいという研究がある。}}\n\n**Note**: 〈What about Japan?〉A 2008 study looked at more than 10,000 deals announced from 1962 to 2005. The buyers were listed on the Tokyo Stock Exchange. Buyers with more hubris often had worse share price reactions.{{東京証券取引所に上場する会社が買い手になった、1962〜2005年の1万件を超える買収発表を調べた2008年の研究がある。思い上がりの度合いが高い買い手ほど、発表のときの株価の反応が悪いことが多かった。}} In Japan, it is hard to use options to measure this. So some researchers use the CEO's profit forecasts and how wrong they were.{{日本では権利を期限まで持つかどうかでは測りにくいので、社長が出す業績予想の外れ方で測る研究もある。}} A 2022 paper studied listed companies from 2007 to 2017. When a new CEO was too sure of his or her own information, the company held more cash. This fits the idea that such CEOs do not like to raise money from outside.{{2007〜2017年の上場会社を調べた2022年の論文では、自分の情報に自信を持ちすぎる社長に代わると、会社が持つ現金が増えていた。外から資金を集めるのを嫌うという、この論文の説明と合う。}}\n\n## Lessons for work\n\nThe authors say that changing pay alone will not fix this. These CEOs believe they already work for shareholders. So tying their pay to the share price will not change them.{{著者は、報酬の仕組みを変えるだけでは直らないと言う。本人は株主のために働いているつもりなので、株主と利害をそろえても行動は変わらない。}} Limits on money do work. If there is less cash in hand, there will be fewer bad deals.{{効くのは、お金の面での歯止めだ。手元のお金が限られていれば、買いすぎは抑えられる。}} They also say that outside directors should check deals more actively.{{社外取締役が、買収案をもっと積極的に吟味することも必要だと述べている。}}\n\n**Note**: 〈Claude's view (not in the paper)〉When you read news of a deal, first check two things. How close is it to the main business? Where does the money come from?{{買収のニュースでは、払う値段や相乗効果の前に、本業との近さと、お金の出どころを見ると読みやすい。}} Suppose the company has a lot of cash and buys in another industry. The CEO keeps saying \"our shares are too cheap.\" This is close to the overconfident CEO in the paper.{{手元の現金が多く、違う業種を買い、「当社の株は安すぎる」と社長がくり返しているなら、この論文の自信過剰な社長の姿に近い。}} It also helps when you propose a deal or a new business yourself. First, ask someone who is against it to question you. Why can we raise the value?{{新しい事業や買収の案を自分で出すときも、「なぜ自分たちなら価値を上げられるのか」を、案に反対の人に先に問いつめてもらうのがよいと思う。}} But we cannot use this paper to judge one CEO. It is about averages.{{1人の社長の自信が本物かどうかは、この論文の物差しでは決められない。平均の話だからだ。}}"
+ },
+ "charts": [
+  {
+   "after": {
+    "ja": "著者は、話はロール氏の",
+    "en": "The authors say the story"
+   },
+   "type": "flow",
+   "title": {
+    "ja": "自信過剰は、買収を増やしも減らしもする",
+    "en": "Overconfidence can push deals up or down"
+   },
+   "top": {
+    "ja": "自信過剰な社長",
+    "en": "An overconfident CEO"
+   },
+   "cols": [
+    {
+     "steps": [
+      {
+       "ja": "買収の効果を高く見すぎる",
+       "en": "Sees too much value in the deal"
+      },
+      {
+       "ja": "高い値段でも買いたくなる",
+       "en": "Wants to buy even at a high price"
+      },
+      {
+       "ja": "手元のお金が豊かなら、買収が増える",
+       "en": "With plenty of cash, more deals"
+      }
+     ]
+    },
+    {
+     "steps": [
+      {
+       "ja": "自分の会社の値打ちも高く見すぎる",
+       "en": "Sees too much value in the own company"
+      },
+      {
+       "ja": "株を出して資金を集めるのは損だと感じる",
+       "en": "Feels that selling shares is a loss"
+      },
+      {
+       "ja": "手元にお金がなければ、買収をあきらめることも",
+       "en": "Without cash, may give up the deal"
+      }
+     ]
+    }
+   ],
+   "source": {
+    "ja": "論文の説明をもとに作成",
+    "en": "Made for this article from the paper's explanation"
+   }
+  },
+  {
+   "after": {
+    "ja": "買収を発表すると、",
+    "en": "After the news, share prices"
+   },
+   "type": "table",
+   "title": {
+    "ja": "買収を発表したときの株価の動き",
+    "en": "Share prices when a deal was announced"
+   },
+   "unit": {
+    "ja": "発表の前後3日間。市場全体の動きを引いた値",
+    "en": "Three days around the news, minus the move of the market"
+   },
+   "cols": [
+    {
+     "ja": "自信過剰な社長",
+     "en": "Overconfident CEOs"
+    },
+    {
+     "ja": "ほかの社長",
+     "en": "Other CEOs"
+    }
+   ],
+   "rows": [
+    {
+     "ja": "すべての買収",
+     "en": "All deals",
+     "cells": [
+      {
+       "ja": "−0.90%",
+       "en": "−0.90%"
+      },
+      {
+       "ja": "−0.12%",
+       "en": "−0.12%"
+      }
+     ]
+    },
+    {
+     "ja": "現金で払う買収",
+     "en": "Paid in cash",
+     "cells": [
+      {
+       "ja": "−0.32%",
+       "en": "−0.32%"
+      },
+      {
+       "ja": "+0.70%",
+       "en": "+0.70%"
+      }
+     ]
+    },
+    {
+     "ja": "株も使う買収",
+     "en": "Paid with shares",
+     "cells": [
+      {
+       "ja": "−1.35%",
+       "en": "−1.35%"
+      },
+      {
+       "ja": "−0.75%",
+       "en": "−0.75%"
+      }
+     ]
+    }
+   ],
+   "source": {
+    "ja": "論文の表6の数字をもとに作成。自信過剰な社長の現金の買収と、ほかの社長の全体の値は、ゼロとはっきり違うとは言えない",
+    "en": "Made for this article from Table 6. The number for cash deals of overconfident CEOs, and that for all deals of others, are not clearly different from zero"
+   }
+  }
+ ],
+ "paper": {
+  "title": "Who makes acquisitions? CEO overconfidence and the market's reaction",
+  "info": [
+   [
+    "著者",
+    "Ulrike Malmendier（カリフォルニア大学バークレー校）、Geoffrey Tate（カリフォルニア大学ロサンゼルス校）。所属は発表時"
+   ],
+   [
+    "雑誌",
+    "Journal of Financial Economics 89巻1号、20〜43ページ（査読あり）"
+   ],
+   [
+    "発表",
+    "2008年7月"
+   ],
+   [
+    "読んだ版",
+    "著者の1人が公開している2007年7月の原稿（受理された時期のもの、47ページ）を全文読み、雑誌の形に組んだ2008年2月の最終原稿と、本文の数字が同じことを確かめた。その後の研究は、著者の2015年のまとめと、日本の2本の研究の公開ページや要旨で確かめた。"
+   ],
+   [
+    "資金",
+    "ラッセル・セージ財団、ハーバード・ビジネス・スクール、ハーバード大学の社会科学の研究センター"
+   ],
+   [
+    "利害関係",
+    "記載なし"
+   ],
+   [
+    "ライセンス",
+    "出版社Elsevierが権利を持つ。論文の図表は載せず、図は論文の数字と説明をもとに作った。"
+   ]
+  ],
+  "links": [
+   [
+    "最終版（DOI。全文は有料）",
+    "https://doi.org/10.1016/j.jfineco.2007.07.002"
+   ],
+   [
+    "読んだ全文（2007年7月の原稿、PDF）",
+    "https://terpconnect.umd.edu/~gtate/OCmergers_25_jul_07.pdf"
+   ],
+   [
+    "最終原稿（2008年2月、PDF）",
+    "https://eml.berkeley.edu/~ulrike/Papers/OCmergers_Final_JFEformat_20feb2008.pdf"
+   ],
+   [
+    "著者の2015年のまとめ（PDF）",
+    "https://eml.berkeley.edu/~ulrike/Papers/JEP_BehavioralCEOs_WITH_APP.PDF"
+   ],
+   [
+    "日本の買い手の思い上がりの研究（2008年）",
+    "https://www.sciencedirect.com/science/article/abs/pii/S0927538X07000261"
+   ],
+   [
+    "日本企業の現金と社長の自信過剰（2022年、PDF）",
+    "https://aea-j.org/wp/wp-content/uploads/2020/02/aeaj_info/The_Journal_of_Business_Analysis_2022_Takehide_Ishiguro.pdf"
+   ],
+   [
+    "マルメンディア氏の紹介（バークレー校）",
+    "https://haas.berkeley.edu/faculty/malmendier-ulrike/"
+   ]
+  ]
+ }
+}
