@@ -226,7 +226,21 @@
   .info dl{margin:0 0 12px;font-size:14px;line-height:1.7;color:#333}.info dt{color:#777;font-size:12.5px;font-weight:700;margin-top:8px}.info dd{margin:0}
   .btn:focus-visible,.langsw button:focus-visible,a:focus-visible{outline:2px solid #2d5a9a;outline-offset:2px}
 
-  .htop{padding-bottom:12px}
+  .htop{padding-bottom:4px}
+  /* 分野を選ぶ：見出しの下のボタンを押すと、下から一覧が上がる */
+  .pick{display:flex;align-items:center;justify-content:space-between;width:100%;max-width:720px;min-height:44px;margin:0 auto;padding:4px 16px 8px;border:0;background:none;font-family:inherit;font-size:14px;color:var(--tag);cursor:pointer}
+  .pick b{color:#333;font-size:15px}.pick span{font-weight:700}
+  .pick[hidden]{display:block;visibility:hidden;min-height:0;height:8px;padding:0}
+  .catbox{border:0;padding:0;margin:auto auto 0;width:100%;max-width:720px;max-height:85vh;border-radius:16px 16px 0 0;color:#333;font-family:inherit;overflow:auto;overscroll-behavior:contain}
+  .catbox[open]{animation:catup .22s ease-out}
+  .catbox::backdrop{background:rgba(8,19,26,.38)}
+  @keyframes catup{from{transform:translateY(100%)}to{transform:none}}
+  @media (prefers-reduced-motion:reduce){.catbox[open]{animation:none}}
+  .catbox div{padding:10px 20px calc(env(safe-area-inset-bottom) + 18px)}
+  .catbox button{display:flex;justify-content:space-between;align-items:center;width:100%;min-height:52px;border:0;border-bottom:1px solid var(--line);background:none;padding:0 2px;font-size:16px;font-weight:700;line-height:1.4;font-family:inherit;color:#333;text-align:left;cursor:pointer}
+  .catbox button:last-child{border-bottom:0}.catbox button span{font-weight:400;font-size:14px;color:#888}
+  .catbox button.on{color:var(--tag)}
+  .pick:focus-visible,.catbox button:focus-visible{outline:2px solid #2d5a9a;outline-offset:-2px}
   .wk{font-size:13px;font-weight:700;color:#666;margin:22px 0 0;padding-bottom:6px;border-bottom:1px solid var(--line)}
   .item{width:100%;text-align:left}
   .item .lead{font-size:14px;line-height:1.7;color:#666;margin:0 0 8px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
@@ -262,6 +276,7 @@
 <body>
 <header>
   <div class="htop"><div class="brand">論文ノート</div><div class="up" id="updated"></div></div>
+  <button class="pick" id="pick" aria-haspopup="dialog"><b id="pickNow">すべて</b><span>分野を選ぶ</span></button>
 </header>
 <div class="list" id="list"></div>
 <div class="detail" id="detail">
@@ -272,11 +287,15 @@
   <button data-m="feed" class="on">論文</button><button data-m="books">本</button><button data-m="saved">保存</button>
 </div>
 <dialog class="delbox" id="delBox"><p id="delText"></p><div><button id="delNo">やめる</button><button id="delYes">削除する</button></div></dialog>
+<dialog class="catbox" id="catBox" aria-label="分野を選ぶ"><div id="catList"></div></dialog>
 <div class="undo" id="undo" role="status" hidden><span id="undoText"></span><button id="undoBtn">元に戻す</button></div>
 <div class="toast" id="toast"></div>
 <script>
 /* 一覧は articles.json（全記事の見出しだけ）、本文は articles/<id>.json。過去の記事は消さない。 */
 const BASE="./";
+/* 分野（記事の cat）。並び順もこのまま。増やすときは tools/check.py も通す */
+const CATS=["ホテル・観光","ファンド・M&A","お金・市場","経営・組織","心理・消費者","AI"], ALL="すべて";
+let cat=ALL;
 let LIST=[], BOOKS=[], mode="feed", cur=null, listY=0, lastY=0;
 const MEM={};
 const lsGet=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}};
@@ -505,12 +524,15 @@ function bookRow(b){
 }
 function delBook(t){ gone=[t,...gone.filter(x=>x!==t)]; lsSet(GONE,gone); lastGone=t; render(); undoBar(); }
 function undoBar(){ const u=$("undo"); clearTimeout(undoBar.t); u.hidden=!lastGone||mode!=="books"; if(u.hidden)return; $("undoText").textContent="『"+lastGone+"』を削除しました"; undoBar.t=setTimeout(()=>{lastGone=null;u.hidden=true},8000); }
+const inCat=c=>a=>c===ALL||a.cat===c;
+function openCats(){ $("catList").innerHTML=[ALL,...CATS].map(c=>`<button data-c="${esc(c)}" class="${c===cat?"on":""}"${c===cat?' aria-current="true"':""}>${esc(c)}<span>${LIST.filter(inCat(c)).length}本</span></button>`).join(""); $("catBox").showModal(); }
 function render(){
   const el=$("list");
   document.querySelectorAll("#bnav [data-m]").forEach(b=>b.classList.toggle("on",b.dataset.m===mode));
+  $("pick").hidden=mode!=="feed"; $("pickNow").textContent=cat;
   if(mode==="books"){ const B=BOOKS.filter(b=>!gone.includes(b.title)); el.innerHTML=B.length?'<p class="hint">長押しすると削除できます</p>'+B.map(bookRow).join(""):'<div class="empty">本はありません。</div>'; return; }
   if(mode==="saved"){ const s=saved.map(id=>LIST.find(a=>a.id===id)).filter(Boolean); el.innerHTML=s.length?s.map(row).join(""):'<div class="empty">まだ保存した記事はありません。<br>記事を開いて「保存する」を押すと、ここに並びます。</div>'; return; }
-  let w="",h=""; LIST.forEach(a=>{ if(a.week!==w){w=a.week;h+=`<div class="wk">${day(w)}の週</div>`} h+=row(a); });
+  let w="",h=""; LIST.filter(inCat(cat)).forEach(a=>{ if(a.week!==w){w=a.week;h+=`<div class="wk">${day(w)}の週</div>`} h+=row(a); });
   el.innerHTML=h||'<div class="empty">記事を準備中です。</div>';
 }
 /* 論文の数字から自作したグラフ。chart.after で始まる段落の後ろに入れる */
@@ -593,6 +615,9 @@ $("list").addEventListener("contextmenu",e=>{ const b=e.target.closest(".bk"); i
 $("delNo").onclick=()=>$("delBox").close();
 $("delYes").onclick=()=>{ const d=$("delBox"); d.close(); delBook(d.dataset.t); };
 $("delBox").onpointerdown=e=>{ if(e.target===e.currentTarget)e.currentTarget.close(); };
+$("pick").onclick=openCats;
+$("catBox").onclick=e=>{ const b=e.target.closest("[data-c]"); if(b){ cat=b.dataset.c; render(); window.scrollTo(0,0); } if(b||e.target===e.currentTarget)$("catBox").close(); };
+(()=>{ const d=$("catBox"); let y=null; d.addEventListener("touchstart",e=>{ y=d.scrollTop?null:e.touches[0].clientY; },{passive:true}); d.addEventListener("touchmove",e=>{ if(y!==null&&e.touches[0].clientY-y>60){ y=null; d.close(); } },{passive:true}); })();
 $("undoBtn").onclick=()=>{ gone=gone.filter(x=>x!==lastGone); lsSet(GONE,gone); lastGone=null; render(); undoBar(); };
 $("list").onclick=e=>{ if(held){held=false;return}  const o=e.target.closest("[data-open]")||e.target.closest("[data-id]"); if(o)openArticle(o.dataset.open||o.dataset.id); };
 $("list").onkeydown=e=>{ if(e.key==="Enter"&&e.target.matches("[data-id]"))openArticle(e.target.dataset.id); if(e.key==="Delete"&&e.target.matches("[data-book]"))askDel(e.target.dataset.book); };
@@ -600,7 +625,7 @@ $("bnav").onclick=e=>{ const b=e.target.closest("[data-m]"); if(b){mode=b.datase
 window.addEventListener("scroll",()=>{ if(cur)return; const y=window.scrollY; if(y>lastY+8&&y>120)$("bnav").classList.add("hide"); else if(y<lastY-8)$("bnav").classList.remove("hide"); lastY=y; },{passive:true});
 /* しばらくしてアプリに戻ったとき、一覧を見ていれば読み直す */
 let lastLoad=Date.now();
-document.addEventListener("visibilitychange",()=>{ if(document.hidden||cur||$("delBox").open||Date.now()-lastLoad<3e5)return; lastLoad=Date.now(); load(); });
+document.addEventListener("visibilitychange",()=>{ if(document.hidden||cur||$("delBox").open||$("catBox").open||Date.now()-lastLoad<3e5)return; lastLoad=Date.now(); load(); });
 load().then(()=>{ const id=location.hash.slice(1); if(LIST.some(a=>a.id===id)){ try{history.replaceState(null,"",location.pathname)}catch(e){} openArticle(id); } });
 if("serviceWorker" in navigator)navigator.serviceWorker.register("./sw.js").catch(()=>{});
 </script>

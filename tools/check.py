@@ -26,6 +26,8 @@ for h in arts:
         if not any(l.startswith(c["after"]["ja"]) for l in b.split("\n")): bad.append(h["id"] + ": グラフの位置が見つからない")
         if not any(re.sub(r"\{\{[^}]*\}\}", "", l).startswith(c["after"]["en"]) for l in a["en"]["body"].split("\n")): bad.append(h["id"] + ": 英語版のグラフの位置が見つからない: " + c["after"]["en"])
     if bool(a.get("book")) != bool(a.get("recall")): bad.append(h["id"] + ": book と recall（この本で振り返る）は両方そろえる")
+CATS = json.loads(re.search(r"const CATS=(\[.*?\])", open(os.path.join(R, "index.html"), encoding="utf-8").read()).group(1))
+bad += ["%s: 分野 cat が決まりにない: %s" % (h["id"], h.get("cat")) for h in arts if h.get("cat") not in CATS]
 t = [x["title"] for x in books]
 bad += ["本が重なっている: " + x for x in set(t) if t.count(x) > 1]
 bad += ["本『%s』のつながる論文が無い: %s" % (x["title"], l["id"]) for x in books for l in x["links"] if l["id"] not in ids]

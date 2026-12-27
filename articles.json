@@ -13,7 +13,8 @@
    "kind": "新しい論文",
    "journal": "Management Science",
    "year": "2025年",
-   "doi": "10.1287/mnsc.2021.03890"
+   "doi": "10.1287/mnsc.2021.03890",
+   "cat": "ファンド・M&A"
   },
   {
    "id": "2026-12-27-hotel-mergers-occupancy",
@@ -27,7 +28,8 @@
    "kind": "ホテルの論文",
    "journal": "The RAND Journal of Economics",
    "year": "2017年",
-   "doi": "10.1111/1756-2171.12172"
+   "doi": "10.1111/1756-2171.12172",
+   "cat": "ホテル・観光"
   },
   {
    "id": "2026-12-27-pe-restaurants-hygiene",
@@ -41,7 +43,8 @@
    "kind": "有名な論文",
    "journal": "The Review of Financial Studies",
    "year": "2016年",
-   "doi": "10.1093/rfs/hhw037"
+   "doi": "10.1093/rfs/hhw037",
+   "cat": "ファンド・M&A"
   },
   {
    "id": "2026-12-27-hotel-encumbered-sale",
@@ -55,7 +58,8 @@
    "kind": "ホテルの論文",
    "journal": "Cornell Hospitality Quarterly",
    "year": "2017年",
-   "doi": "10.1177/1938965516686116"
+   "doi": "10.1177/1938965516686116",
+   "cat": "ホテル・観光"
   },
   {
    "id": "2026-12-27-hotel-franchise-company-run",
@@ -69,7 +73,8 @@
    "kind": "ホテルの論文",
    "journal": "The Review of Economics and Statistics",
    "year": "2013年",
-   "doi": "10.1162/REST_a_00330"
+   "doi": "10.1162/REST_a_00330",
+   "cat": "ホテル・観光"
   },
   {
    "id": "2026-12-27-merger-wealth-destruction",
@@ -83,7 +88,8 @@
    "kind": "有名な論文",
    "journal": "The Journal of Finance",
    "year": "2005年",
-   "doi": "10.1111/j.1540-6261.2005.00745.x"
+   "doi": "10.1111/j.1540-6261.2005.00745.x",
+   "cat": "ファンド・M&A"
   },
   {
    "id": "2026-12-27-tourist-tax-manchester",
@@ -98,7 +104,8 @@
    "kind": "トレンド",
    "journal": "Tourism Management",
    "year": "2025年",
-   "doi": "10.1016/j.tourman.2025.105137"
+   "doi": "10.1016/j.tourman.2025.105137",
+   "cat": "ホテル・観光"
   },
   {
    "id": "2026-12-27-ceo-overconfidence-ma",
@@ -113,7 +120,8 @@
    "kind": "有名な論文",
    "journal": "Journal of Financial Economics",
    "year": "2008年",
-   "doi": "10.1016/j.jfineco.2007.07.002"
+   "doi": "10.1016/j.jfineco.2007.07.002",
+   "cat": "ファンド・M&A"
   },
   {
    "id": "2026-12-27-scientific-entrepreneurs",
@@ -127,7 +135,8 @@
    "kind": "新しい論文",
    "journal": "Strategic Management Journal",
    "year": "2024年",
-   "doi": "10.1002/smj.3580"
+   "doi": "10.1002/smj.3580",
+   "cat": "経営・組織"
   },
   {
    "id": "2026-12-27-star-analysts-portability",
@@ -146,7 +155,8 @@
     "id": "grant-give-and-take",
     "title": "GIVE & TAKE",
     "author": "アダム・グラント"
-   }
+   },
+   "cat": "経営・組織"
   },
   {
    "id": "2026-12-27-ellsberg-ambiguity",
@@ -165,7 +175,8 @@
     "id": "globis-finance-kyoshitsu",
     "title": "［実況］ファイナンス教室",
     "author": "グロービス"
-   }
+   },
+   "cat": "お金・市場"
   },
   {
    "id": "2026-12-27-cybernetic-teammate",
@@ -180,7 +191,8 @@
    "kind": "トレンド",
    "journal": "Organization Science",
    "year": "2026年",
-   "doi": "10.1287/orsc.2025.20702"
+   "doi": "10.1287/orsc.2025.20702",
+   "cat": "AI"
   },
   {
    "id": "2026-12-27-hybrid-work-trip-com",
@@ -194,7 +206,8 @@
    "kind": "新しい論文",
    "journal": "Nature",
    "year": "2024年",
-   "doi": "10.1038/s41586-024-07500-2"
+   "doi": "10.1038/s41586-024-07500-2",
+   "cat": "経営・組織"
   },
   {
    "id": "2026-12-27-airbnb-hotel-revenue",
@@ -208,7 +221,8 @@
    "kind": "有名な論文",
    "journal": "Journal of Marketing Research",
    "year": "2017年",
-   "doi": "10.1509/jmr.15.0204"
+   "doi": "10.1509/jmr.15.0204",
+   "cat": "ホテル・観光"
   },
   {
    "id": "2026-12-27-market-for-lemons",
@@ -227,7 +241,8 @@
     "id": "natsume-joho-no-hitaishosei",
     "title": "情報の非対称性入門",
     "author": "夏目友吾"
-   }
+   },
+   "cat": "お金・市場"
   },
   {
    "id": "2026-12-27-ikea-effect",
@@ -246,7 +261,8 @@
     "id": "ariely-yosoudoori-fugouri",
     "title": "予想どおりに不合理",
     "author": "ダン・アリエリー"
-   }
+   },
+   "cat": "心理・消費者"
   },
   {
    "id": "2026-12-27-cooperation-cascades",
@@ -265,7 +281,8 @@
     "id": "grant-give-and-take",
     "title": "GIVE & TAKE",
     "author": "アダム・グラント"
-   }
+   },
+   "cat": "心理・消費者"
   },
   {
    "id": "2026-12-26-hotel-chain-value-reviews",
@@ -279,7 +296,8 @@
    "kind": "有名な論文",
    "journal": "Journal of Marketing Research",
    "year": "2018年",
-   "doi": "10.1177/0022243718802844"
+   "doi": "10.1177/0022243718802844",
+   "cat": "ホテル・観光"
   },
   {
    "id": "2026-12-26-generative-ai-at-work",
@@ -293,7 +311,8 @@
    "kind": "新しい論文",
    "journal": "The Quarterly Journal of Economics",
    "year": "2025年",
-   "doi": "10.1093/qje/qjae044"
+   "doi": "10.1093/qje/qjae044",
+   "cat": "経営・組織"
   },
   {
    "id": "2026-12-26-beneficiary-contact",
@@ -312,7 +331,8 @@
     "id": "grant-give-and-take",
     "title": "GIVE & TAKE",
     "author": "アダム・グラント"
-   }
+   },
+   "cat": "経営・組織"
   },
   {
    "id": "2026-12-26-mistake-37-housing",
@@ -331,7 +351,8 @@
     "id": "ariely-yosoudoori-fugouri",
     "title": "予想どおりに不合理",
     "author": "ダン・アリエリー"
-   }
+   },
+   "cat": "お金・市場"
   },
   {
    "id": "2026-12-26-founder-age",
@@ -344,7 +365,8 @@
    "kind": "有名な論文",
    "journal": "American Economic Review: Insights",
    "year": "2020年",
-   "doi": "10.1257/aeri.20180582"
+   "doi": "10.1257/aeri.20180582",
+   "cat": "経営・組織"
   },
   {
    "id": "2026-12-26-board-3-0",
@@ -363,7 +385,8 @@
     "id": "ota-tekitaiteki-baishu-activist",
     "title": "敵対的買収とアクティビスト",
     "author": "太田洋"
-   }
+   },
+   "cat": "ファンド・M&A"
   },
   {
    "id": "2026-12-26-local-strategy-outsourcing",
@@ -382,7 +405,8 @@
     "id": "yokoyama-kaso-business",
     "title": "過疎ビジネス",
     "author": "横山勲"
-   }
+   },
+   "cat": "ホテル・観光"
   },
   {
    "id": "2026-12-26-fine-is-a-price",
@@ -401,7 +425,8 @@
     "id": "ariely-yosoudoori-fugouri",
     "title": "予想どおりに不合理",
     "author": "ダン・アリエリー"
-   }
+   },
+   "cat": "心理・消費者"
   },
   {
    "id": "2026-12-23-ai-hotel-booking",
@@ -416,7 +441,8 @@
    "kind": "トレンド",
    "journal": "EMNLP 2026 産業部門",
    "year": "2026年",
-   "doi": "10.18653/2026.emnlp-industry.57"
+   "doi": "10.18653/2026.emnlp-industry.57",
+   "cat": "ホテル・観光"
   },
   {
    "id": "2026-12-23-tourism-jobs-italy",
@@ -429,7 +455,8 @@
    "kind": "新しい論文",
    "journal": "IZA Discussion Paper",
    "year": "2025年",
-   "doi": "10.2139/ssrn.5282299"
+   "doi": "10.2139/ssrn.5282299",
+   "cat": "ホテル・観光"
   },
   {
    "id": "2026-12-23-nudge-meta-analysis",
@@ -443,7 +470,8 @@
    "kind": "有名な論文",
    "journal": "PNAS（米国科学アカデミー紀要）",
    "year": "2022年",
-   "doi": "10.1073/pnas.2107346118"
+   "doi": "10.1073/pnas.2107346118",
+   "cat": "心理・消費者"
   },
   {
    "id": "2026-12-23-management-india",
@@ -457,7 +485,8 @@
    "kind": "有名な論文",
    "journal": "The Quarterly Journal of Economics",
    "year": "2013年",
-   "doi": "10.1093/qje/qjs044"
+   "doi": "10.1093/qje/qjs044",
+   "cat": "経営・組織"
   },
   {
    "id": "2026-12-23-hotel-pe-specialists",
@@ -471,7 +500,8 @@
    "kind": "新しい論文",
    "journal": "Journal of Financial Economics",
    "year": "2024年",
-   "doi": "10.1016/j.jfineco.2024.103930"
+   "doi": "10.1016/j.jfineco.2024.103930",
+   "cat": "ファンド・M&A"
   }
  ]
 }
