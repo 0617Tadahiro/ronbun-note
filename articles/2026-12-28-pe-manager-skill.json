@@ -1,0 +1,248 @@
+{
+ "id": "2026-12-28-pe-manager-skill",
+ "week": "2026-12-28",
+ "headline": "買収ファンドの担当者には腕の差がある　倍率は落ちても、稼ぐ人は稼ぎ続ける",
+ "summary": "買収1万2,910件を担当者の名前と結び付けた新しい研究。前に大きく稼いだ人は次も稼ぎやすく、会社はその人に約2割多いお金を任せていた。",
+ "fields": [
+  "M&Aと買収ファンド",
+  "組織とリーダーシップ"
+ ],
+ "kind": "新しい論文",
+ "journal": "Journal of Finance",
+ "year": "2026年",
+ "doi": "10.1111/jofi.70036",
+ "cat": "ファンド・M&A",
+ "body": "## 結論\n\n買収ファンドには、腕のいい担当者がいる。買収1件ごとに担当者の名前をひも付けて調べると、前の案件で大きくもうけた人は、次の案件でも大きくもうける傾向があった。ファンドの会社はその人に、より多くのお金を任せ、早く出世させていた。ここでいう「もうける」は、何倍になったかではなく、いくら生んだかという金額のことだ。案件が大きくなるほど、倍率は下がる。それでも金額が増えるなら腕は落ちていない、というのが著者の見方だ。\n\nだれにいくら任せるかという社内の判断は、生み出した価値の約4割に関わっているという。ただし、この4割は統計上の結び付きで、「任せ方を変えれば4割増える」という意味ではない。\n\n## 論文の背景\n\n著者は、ブラウン氏とドラウ氏（ミュンヘン工科大学）、ジェンキンソン氏（オックスフォード大学）、アーバン氏（エラスムス大学ロッテルダム）の4人。財務の分野で最も権威のある雑誌の一つ、Journal of Financeの2026年6月号に、査読を経て載った。ジェンキンソン氏は、借金が安い時期にファンドが高い買い物をすることを示した2013年の論文の著者でもある。\n\n### うまくいったファンドは、手数料ではなく大きさを増やす\n\n買収ファンドは、投資家からお金を集め、会社を買い、数年後に売る。運営する会社は、集めた額の1.5〜2%を毎年の手数料として受け取り、もうけが出ればその20%をもらう。\n\nふつうの商売なら、評判が上がれば値段を上げる。ところがファンドは、この割合をほとんど変えない。次のファンドを作るとき、投資家は前の契約書と見比べるので、手数料を上げればすぐに分かってしまう。そこで、割合はそのままにして、集める額を増やす。買収ファンド全体が預かるお金は、2000年の約3,000億ドルから、2020年には約2兆4,000億ドルになった。\n\n### 大きくなると、倍率は下がる\n\n困るのは、大きなお金の使い道だ。1人が同時に面倒を見られる会社の数には限りがある。だから、案件の数ではなく、1件の大きさを増やすことになる。だが、大きな会社はよく調べられていて、掘り出し物は少ない。\n\n初期のファンドの研究では、成績のよいファンドを作った会社は、次のファンドも成績がよかった。近ごろの研究では、この続きやすさが弱くなっている。腕のいい人がいなくなったのか。それとも、成績の測り方が合わなくなったのか。\n\n### 何倍になったかより、いくら生んだか\n\nたとえば、10億円を2倍にした人は10億円を生んだ。200億円を1.3倍にした人は60億円を生んだ。倍率では前の人が上、金額では後の人が上になる。投資信託の研究では、後のほうで腕を測るべきだという考えが2015年に出されていた。この論文は、それを買収ファンドに持ち込んだ。\n\n**用語**：〈生んだ金額（NPV）〉その案件に入れたお金を、同じ時期に株式市場で運用し、さらに年2%上乗せして増やせた場合と比べて、どれだけ余分に生んだかを金額で表したもの。プラスなら、株を買うより価値を生んだことになる。英語ではnet present value。\n\n## 問いとデータ\n\n問いは3つ。ファンドが大きくなると、倍率と金額はどう変わるか。担当者一人ひとりに、腕の差はあるか。ファンドの会社は、腕のいい人に多くのお金を任せているか。\n\n使ったのは、大口の投資家3社が、投資先を選ぶときに集めた内部の記録だ。309の運営会社が作った940のファンドと、その買収1万2,910件について、毎月のお金の出入りが分かる。買収は1974〜2015年で、2018年末までの動きを追っている。\n\nこの論文の新しさは、買収と人の名前を結び付けたことだ。業界の名簿、会社の役員の記録、ネット上の経歴などから、4,873件について、だれが担当したかを突き止めた。出てきた担当者は3,857人。平均の年齢は約40歳で、96%が男性、半分がMBAを持っている。1件には、たいてい2人の名前が付いている。\n\n## 分析の方法\n\n成績は2つの物差しで測る。1つは倍率で、同じお金を株式市場に入れた場合の何倍になったか。もう1つが、さきほどの「生んだ金額」だ。どちらも、手数料を引く前の数字を使っている。投資家の手取りではなく、案件そのものの出来を見るためだ。\n\n次に、同じ人の前の案件と今の案件を並べる。前がよければ今もよい、という関係があれば、運だけではなく腕があると考える。そして、会社の中の同じ年の案件と比べて、これまでの案件の半分以上で真ん中を上回った人を「成績のよい担当者」とし、その後どれだけのお金を任され、出世したかを見る。\n\n## 明らかになったこと\n\n### 後のファンドほど大きく、倍率は低く、金額は多い\n\n同じ会社が作るファンドを、1本目から順に並べる。1本目の平均の大きさは約3億7,000万ドルで、5本目以降は約22億6,000万ドルになる。案件の数は14.5件から18.8件にしか増えず、1件の大きさが4倍になった。\n\n倍率は、市場の2.21倍から1.62倍へ下がる。一方、生んだ金額は、平均2億3,800万ドルから5億4,400万ドルへ増えた。大きなファンドは、大当たりが出にくい代わりに、成績のばらつきも小さい。大口の投資家には、これが使いやすい場合もある。\n\nただし、大きくすれば金額が必ず増えるわけではない。2005〜2010年に作られたファンドは、その前の5年より平均で約2倍の大きさになったのに、生んだ金額は4億6,800万ドルから3億3,000万ドルに減った。金融危機の直前に買った会社が多く、倍率の下がり方が大きさの効果を上回った。案件で見ても、44%は株式市場に2%を足した基準に届いていない。\n\n### 生んだ価値の3分の1強は、運営会社が受け取る\n\n手数料の割合が分かる328のファンドをもとに、全体の取り分も見積もっている。生んだ金額のうち、運営会社の受け取りは平均で36%、残りの64%が投資家に渡る。会社の費用もここから出すので、36%がそのまま利益になるわけではない。ファンドが大きくなっても、この割合はあまり変わらない。だから、大きくするほど会社の収入は増える。\n\n### 続くのは、倍率ではなく金額\n\n担当者ごとに見ると、2004年までの案件では、前の案件の倍率が高い人は、次の倍率も高かった。2005年からの案件では、この関係は見えなくなる。ここだけを見れば、腕の差は消えたように思える。\n\n金額で見ると、逆になる。前の案件で多く生んだ人は、次も多く生む。この結び付きは2005年からのほうが強い。著者は、腕が消えたのではなく、大きな案件で金額を稼ぐ形に変わったのだと読む。ただ、結び付きそのものは強くない。前の案件で1億円多く生んだ人が、次に多く生む額は、2005年からの案件で平均2,000万円ほどだ。1回の成功で、次を言い当てられるわけではない。\n\n終わった案件が5件以上ある412人については、一人ひとりの腕と、大きな案件への強さを別々に計算した。74%の人は、案件が大きくなるほど倍率が下がる。平均では、大きさが2倍になると、倍率は0.3下がった。担当した件数を重ねても、成績はとくに良くならない。経験の長さと腕は、別のものらしい。\n\n### 成績のよい人には、大きな案件と昇進が来る\n\n成績のよい担当者が次に手がける案件は、真ん中の値で4,460万ドル。そうでない人は3,300万ドルだった。担当者1人あたりの額にして、年齢や学歴、業種や年の違いをそろえても、約2割多い。\n\n昇進も違う。まだ共同経営者（パートナー）でない人のうち、3年以内に昇進したのは、成績のよい人で15.7%、そうでない人で11.7%。条件をそろえた計算でも、差は5.6ポイントあった。パートナーのうち、3年以内にこの業界を去った人は1.5%と2.9%で、成績の悪い人のほうが多い。\n\n### 任せ方が、価値の約4割と結び付く\n\n最後に、会社の判断の値打ちを測っている。1人あたりの担当額が前の案件の1.5倍を超えて増えたとき、その案件が生む額は、担当額があまり変わらないときより、1人あたり1,290万ドル多かった。案件の大きさや、人ごと、ファンドごとの違いは差し引いてある。全体の平均は3,170万ドルなので、割ると約41%になる。\n\n前と今の案件が同じファンドの中にある場合だけで計算すると、割合は61%に上がるが、数字の確かさは弱い。区切り方を変えると33〜45%になった。著者はまとめて「約4割」と書く。投資信託で同じことを調べた2017年の研究の約3割より、少し大きい。投資家は、一度お金を預けると途中で引き出せず、だれが優秀かも見えにくい。会社が中でお金の配り方を決めることが、その代わりを果たしている、と著者は考える。\n\n## 結果の確かさ\n\n### 強いところと弱いところ\n\n1件ごとのお金の出入りと、担当者の名前がそろった資料は、ほかにない。買収の成績を個人まで結び付けたのは、この論文が初めてだと著者は書いている。\n\n弱いところは、名前が分かったのが全体の4割ほどの案件だけなことだ。大きくて新しい案件に偏っている。もっと心配なのは、うまくいった案件だけ「自分がやった」と名乗る人がいることだ。著者は、結果が出る前に毎年聞き取りをしている名簿だけで計算し直し、似た結果になったとしている。\n\n成績の悪い人が途中で会社を去ると、その先は記録に残らない。だから、任せる額を減らしたときの効果は測りにくく、はっきりした結果も出ていない。価値を生んだのが、経営の改善か、借金の使い方かも分けていない。\n\n### 「約4割」の読み方\n\nお金を増やしてもらった人は、くじで選ばれたわけではない。よい案件を見つけた人に、会社が多く出しただけかもしれない。その場合、価値を生んだのは会社の配り方というより、案件のよさになる。著者も、投資の大きさは、その時に買える会社があるかどうかにも左右されると認めている。本文も「結び付いている」という控えめな言い方をしている所が多い。\n\n### 本文と表で、合わない所がある\n\n論文の初めの部分には、成績の悪い担当者は「今の会社を去る割合が2倍を超える」とある。だが表では、会社を去る割合は2.9%と2.2%で、差ははっきりしない。2倍近い差が出ているのは、業界そのものを去る割合（2.9%と1.5%）のほうだ。この記事は表に合わせた。\n\n「約2割多いお金」と「昇進の5.6ポイントの差」にも、分かりにくい所がある。本文は、成績のよい人とそうでない人の差だと書く。だが表の説明では、過去の案件のうち何%がうまくいったかという割合を使っている。そのとおりなら、一度も成功していない人と、全部成功した人の差になる。どちらにしても、向きは変わらない。\n\n最後に、「担当者の79%に腕がある」という数字だ。これは、100万ドルの小さな案件を任せたら倍率が何倍になるかを計算して、その値が0より大きい人の割合を数えている。だが倍率は、1を超えて初めて株式市場に勝ったことになる。0より大きいだけでは、損をしている人も入ってしまう。これはこちらで気づいた点で、論文には説明がない。\n\n### ほかの研究と合わせると\n\n成長前の会社に投資するベンチャー投資では、成績を分けるのは会社より個人だという2015年の研究がある。買収ファンドでも個人の差が見えた今回の結果は、これと同じ向きだ。一方、証券アナリストの研究では、スターは会社を移ると成績が落ちた。腕は、本人だけでなく、周りの仲間や会社の仕組みとも結び付いている。この論文は、同じ会社の中で続けて働く人を主に見ているので、優秀な人がよそへ移っても同じ成績を出せるかどうかは、答えていない。\n\n### 日本ではどうか\n\nこの論文の資料は、北米が49%、ヨーロッパが45%で、アジアなどは残りの6%しかない。日本の買収ファンドについて、担当者ごとの成績を調べた研究は、探した範囲では見つからなかった。\n\n## 実務への示唆\n\nファンドにお金を預ける側への助言は、はっきりしている。会社の名前と過去の倍率だけでなく、どの案件をだれが担当し、いくら生んだのかを聞くことだ。稼ぎ頭が辞めたら、心配したほうがよい。その人が新しくファンドを作るなら、機会にもなる。\n\n働く側には、倍率のきれいな小さな案件だけでは評価されにくい、という話でもある。近ごろの会社は、倍率より生んだ金額のほうを、次に任せる額の決め手にしていた。\n\nほかの業種でも、考え方は使える。大きな店を任された店長の利益率が下がっても、腕が落ちたとは限らない。任せた大きさと合わせて、いくら生んだかを見る必要がある。\n\n**補足**：〈Claudeの考え（論文には書かれていない）〉ホテルの支配人や運営会社を評価するときも、同じ落とし穴がある。客室50室のホテルで利益率40%を出す人と、300室で30%を出す人では、率だけ見れば前の人が上に見える。だが、持ち主の手元に残る額は後の人のほうがずっと多い。もう1つ気になるのは、金額で測ると、大きな案件を任された人が有利になることだ。最初にたまたま大きな案件が回ってきた人が、ずっと評価され続けるかもしれない。この論文は大きさの違いを差し引く工夫もしているが、評価に使うなら、率と金額の両方を並べて見るのがよいと思う。",
+ "en": {
+  "level": 1,
+  "headline": "Skill at buyout funds: the rate falls, but good managers keep making money",
+  "body": "## Conclusion\n\nSome managers at buyout funds are better than others. This study linked each deal to the names of the people in charge. People who made a lot of money in one deal tended to do so in the next. Their firms gave them more money to invest and promoted them faster.{{買収ファンドには、腕のいい担当者がいる。買収1件ごとに担当者の名前をひも付けて調べると、前の案件で大きくもうけた人は、次の案件でも大きくもうける傾向があった。ファンドの会社はその人に、より多くのお金を任せ、早く出世させていた。}} Here, making money means the amount, not how many times it grew. As deals get larger, the growth rate falls. If the amount still rises, the skill is still there, the authors say.{{ここでいう「もうける」は、何倍になったかではなく、いくら生んだかという金額のことだ。案件が大きくなるほど、倍率は下がる。それでも金額が増えるなら腕は落ちていない、というのが著者の見方だ。}}\n\nThe paper says that about 40% of the value is linked to the firm's choice of who gets how much. But this is a link in the statistics. It does not mean that a better choice adds 40%.{{だれにいくら任せるかという社内の判断は、生み出した価値の約4割に関わっているという。ただし、この4割は統計上の結び付きで、「任せ方を変えれば4割増える」という意味ではない。}}\n\n## Background of the paper\n\nThe authors are Reiner Braun and Nils Dorau of the Technical University of Munich, Tim Jenkinson of Oxford and Daniel Urban of Erasmus University. It came out in June 2026 in the Journal of Finance, a top journal with peer review. Jenkinson also wrote the 2013 paper which showed that funds pay high prices when debt is cheap.{{著者は、ブラウン氏とドラウ氏（ミュンヘン工科大学）、ジェンキンソン氏（オックスフォード大学）、アーバン氏（エラスムス大学ロッテルダム）の4人。財務の分野で最も権威のある雑誌の一つ、Journal of Financeの2026年6月号に、査読を経て載った。ジェンキンソン氏は、借金が安い時期にファンドが高い買い物をすることを示した2013年の論文の著者でもある。}}\n\n### Good funds grow in size, not in fees\n\nA buyout fund collects money from investors, buys companies, and sells them after several years. The firm that runs it receives a fee of 1.5% to 2% of the money each year. If there is a profit, it also takes 20% of that.{{買収ファンドは、投資家からお金を集め、会社を買い、数年後に売る。運営する会社は、集めた額の1.5〜2%を毎年の手数料として受け取り、もうけが出ればその20%をもらう。}}\n\nIn normal business, a good name lets you raise your price. But funds hardly change these rates. When a new fund starts, investors compare the contract with the old one, so a higher fee is easy to see. So the firm keeps the rate and collects more money. In 2000, buyout funds held about 300 billion dollars. By 2020, it was about 2.4 trillion.{{ふつうの商売なら、評判が上がれば値段を上げる。ところがファンドは、この割合をほとんど変えない。次のファンドを作るとき、投資家は前の契約書と見比べるので、手数料を上げればすぐに分かってしまう。そこで、割合はそのままにして、集める額を増やす。買収ファンド全体が預かるお金は、2000年の約3,000億ドルから、2020年には約2兆4,000億ドルになった。}}\n\n### As funds grow, the growth rate falls\n\nThe problem is how to use all that money. One person can look after only a few companies at once. So the firm makes each deal larger, not the number of deals. But large companies are well studied. It is hard to find one at a low price.{{困るのは、大きなお金の使い道だ。1人が同時に面倒を見られる会社の数には限りがある。だから、案件の数ではなく、1件の大きさを増やすことになる。だが、大きな会社はよく調べられていて、掘り出し物は少ない。}}\n\nIn early studies, a firm with one good fund often had another good one. In newer studies, this pattern is weaker. Did the good managers disappear? Or did we start to use the wrong measure?{{初期のファンドの研究では、成績のよいファンドを作った会社は、次のファンドも成績がよかった。近ごろの研究では、この続きやすさが弱くなっている。腕のいい人がいなくなったのか。それとも、成績の測り方が合わなくなったのか。}}\n\n### How much, not how many times\n\nTake an example. One person doubles 1 billion yen and makes 1 billion. Another makes 20 billion yen grow 1.3 times and makes 6 billion. The first has the better rate. The second makes more money. In 2015, a study of mutual funds said that skill should be measured in the second way. This paper brings the idea to buyout funds.{{たとえば、10億円を2倍にした人は10億円を生んだ。200億円を1.3倍にした人は60億円を生んだ。倍率では前の人が上、金額では後の人が上になる。投資信託の研究では、後のほうで腕を測るべきだという考えが2015年に出されていた。この論文は、それを買収ファンドに持ち込んだ。}}\n\n**Term**: 〈Value made (NPV)〉How much extra money a deal made. We compare it with putting the same money in the stock market and earning 2% more a year. If the number is above zero, the deal made more value than stocks. It is called net present value.{{その案件に入れたお金を、同じ時期に株式市場で運用し、さらに年2%上乗せして増やせた場合と比べて、どれだけ余分に生んだかを金額で表したもの。プラスなら、株を買うより価値を生んだことになる。英語ではnet present value。}}\n\n## Question and data\n\nThere are three questions. How do the rate and the amount change as funds grow? Do single managers differ in skill? Do firms give more money to the good ones?{{問いは3つ。ファンドが大きくなると、倍率と金額はどう変わるか。担当者一人ひとりに、腕の差はあるか。ファンドの会社は、腕のいい人に多くのお金を任せているか。}}\n\nThe authors used private records from three large investors. The investors had collected them to choose funds. The records cover 940 funds from 309 firms and 12,910 deals, with the money going in and out each month. The deals are from 1974 to 2015, and the data runs to the end of 2018.{{使ったのは、大口の投資家3社が、投資先を選ぶときに集めた内部の記録だ。309の運営会社が作った940のファンドと、その買収1万2,910件について、毎月のお金の出入りが分かる。買収は1974〜2015年で、2018年末までの動きを追っている。}}\n\nWhat is new is the link between deals and people. The authors used industry directories, records of board members and career pages on the internet. They found who was in charge of 4,873 deals. There were 3,857 people. They are about 40 years old on average, 96% are men, and half have an MBA. Most deals have two names.{{この論文の新しさは、買収と人の名前を結び付けたことだ。業界の名簿、会社の役員の記録、ネット上の経歴などから、4,873件について、だれが担当したかを突き止めた。出てきた担当者は3,857人。平均の年齢は約40歳で、96%が男性、半分がMBAを持っている。1件には、たいてい2人の名前が付いている。}}\n\n## Method\n\nResults are measured in two ways. One is the rate. How many times more was it than the same money in the stock market? The other is the value made, as above. Both are before fees. The goal is to judge the deal itself, not what the investors kept.{{成績は2つの物差しで測る。1つは倍率で、同じお金を株式市場に入れた場合の何倍になったか。もう1つが、さきほどの「生んだ金額」だ。どちらも、手数料を引く前の数字を使っている。投資家の手取りではなく、案件そのものの出来を見るためだ。}}\n\nNext, they put each person's last deal and present deal side by side. If a good one follows a good one, it is not only luck. Then they compared each deal with other deals of the same firm and year. A person who beat the middle in at least half of the past deals is a good manager. What happened next? How much money and what job did they get?{{次に、同じ人の前の案件と今の案件を並べる。前がよければ今もよい、という関係があれば、運だけではなく腕があると考える。そして、会社の中の同じ年の案件と比べて、これまでの案件の半分以上で真ん中を上回った人を「成績のよい担当者」とし、その後どれだけのお金を任され、出世したかを見る。}}\n\n## Findings\n\n### Later funds are larger, with lower rates and more value\n\nLine up the funds of each firm from the first. The first fund has about 370 million dollars on average. The fifth and later funds have about 2.26 billion. The number of deals grew only from 14.5 to 18.8. But each deal became four times as large.{{同じ会社が作るファンドを、1本目から順に並べる。1本目の平均の大きさは約3億7,000万ドルで、5本目以降は約22億6,000万ドルになる。案件の数は14.5件から18.8件にしか増えず、1件の大きさが4倍になった。}}\n\nThe rate fell from 2.21 times the market to 1.62 times. But the value made rose from 238 million to 544 million dollars on average. Large funds rarely have a huge success, but their results also vary less. For large investors, this can be useful.{{倍率は、市場の2.21倍から1.62倍へ下がる。一方、生んだ金額は、平均2億3,800万ドルから5億4,400万ドルへ増えた。大きなファンドは、大当たりが出にくい代わりに、成績のばらつきも小さい。大口の投資家には、これが使いやすい場合もある。}}\n\nBut a larger fund does not always make more. Funds started from 2005 to 2010 were about twice as large as those of the five years before. Yet the value made fell from 468 million to 330 million dollars. Many bought companies just before the financial crisis. The rate fell so much that size could not help. Of all deals, 44% did not reach the line of the stock market plus 2%.{{ただし、大きくすれば金額が必ず増えるわけではない。2005〜2010年に作られたファンドは、その前の5年より平均で約2倍の大きさになったのに、生んだ金額は4億6,800万ドルから3億3,000万ドルに減った。金融危機の直前に買った会社が多く、倍率の下がり方が大きさの効果を上回った。案件で見ても、44%は株式市場に2%を足した基準に届いていない。}}\n\n### The firm receives more than a third\n\nThe authors knew the fees of 328 funds, and used them to estimate the share for all. The firm receives 36% of the value made, and the investors receive 64%. The firm must also pay its costs, so the 36% is not all profit. The share hardly changes as funds grow. So a larger fund brings the firm more money.{{手数料の割合が分かる328のファンドをもとに、全体の取り分も見積もっている。生んだ金額のうち、運営会社の受け取りは平均で36%、残りの64%が投資家に渡る。会社の費用もここから出すので、36%がそのまま利益になるわけではない。ファンドが大きくなっても、この割合はあまり変わらない。だから、大きくするほど会社の収入は増える。}}\n\n### What lasts is the amount, not the rate\n\nNow look at single managers. For deals up to 2004, a high rate in the last deal meant a high rate in the next. For deals from 2005, this link can no longer be seen. From this alone, it seems that skill has disappeared.{{担当者ごとに見ると、2004年までの案件では、前の案件の倍率が高い人は、次の倍率も高かった。2005年からの案件では、この関係は見えなくなる。ここだけを見れば、腕の差は消えたように思える。}}\n\nWith the amount, it is the opposite. Those who made more value in the last deal also make more in the next. This link is stronger from 2005. The authors say that skill did not disappear. It changed its form, into making large amounts in large deals.{{金額で見ると、逆になる。前の案件で多く生んだ人は、次も多く生む。この結び付きは2005年からのほうが強い。著者は、腕が消えたのではなく、大きな案件で金額を稼ぐ形に変わったのだと読む。}} But the link itself is not strong. Suppose that someone made 100 million yen more than others in the last deal. For deals from 2005, that person makes about 20 million more in the next, on average. One success does not tell you the next result.{{ただ、結び付きそのものは強くない。前の案件で1億円多く生んだ人が、次に多く生む額は、2005年からの案件で平均2,000万円ほどだ。1回の成功で、次を言い当てられるわけではない。}}\n\nFor 412 people with at least five finished deals, the authors measured two things. One is skill, and the other is strength in large deals. For 74%, the rate falls as deals get larger. On average, when the size doubles, the rate falls by 0.3. Doing more deals did not bring better results, either. Experience and skill seem to be different things.{{終わった案件が5件以上ある412人については、一人ひとりの腕と、大きな案件への強さを別々に計算した。74%の人は、案件が大きくなるほど倍率が下がる。平均では、大きさが2倍になると、倍率は0.3下がった。担当した件数を重ねても、成績はとくに良くならない。経験の長さと腕は、別のものらしい。}}\n\n### Good managers get larger deals and better jobs\n\nThe next deal of a good manager was 44.6 million dollars, in the middle value. For the others, it was 33 million. The authors then used the amount per person. They took account of age, school, type of business and year. The gap was still about 20%.{{成績のよい担当者が次に手がける案件は、真ん中の値で4,460万ドル。そうでない人は3,300万ドルだった。担当者1人あたりの額にして、年齢や学歴、業種や年の違いをそろえても、約2割多い。}}\n\nPromotion was different, too. Some people were not yet partners, the owners who run the firm. Within three years, 15.7% of the good managers became partners, against 11.7% of the others. With other conditions equal, the gap was 5.6 points. Among partners, 1.5% of the good ones and 2.9% of the others left the industry within three years.{{昇進も違う。まだ共同経営者（パートナー）でない人のうち、3年以内に昇進したのは、成績のよい人で15.7%、そうでない人で11.7%。条件をそろえた計算でも、差は5.6ポイントあった。パートナーのうち、3年以内にこの業界を去った人は1.5%と2.9%で、成績の悪い人のほうが多い。}}\n\n### The choice of who gets the money is linked to about 40%\n\nAt the end, the authors measured the value of the firm's choices. Sometimes the money per person rose to more than 1.5 times that of the last deal. Such deals made 12.9 million dollars more per person than deals with about the same money as before. Differences in size, person and fund are removed. The average is 31.7 million, so this is about 41%.{{最後に、会社の判断の値打ちを測っている。1人あたりの担当額が前の案件の1.5倍を超えて増えたとき、その案件が生む額は、担当額があまり変わらないときより、1人あたり1,290万ドル多かった。案件の大きさや、人ごと、ファンドごとの違いは差し引いてある。全体の平均は3,170万ドルなので、割ると約41%になる。}}\n\nWith only pairs of deals inside the same fund, the share rises to 61%, but the number is less certain. With other cutting points, it was 33% to 45%. The authors put it at about 40%. A 2017 study of mutual funds found about 30%, so this is a little larger.{{前と今の案件が同じファンドの中にある場合だけで計算すると、割合は61%に上がるが、数字の確かさは弱い。区切り方を変えると33〜45%になった。著者はまとめて「約4割」と書く。投資信託で同じことを調べた2017年の研究の約3割より、少し大きい。}} Investors cannot take their money out in the middle, and they cannot easily see who is good. The authors think that the firm does this job for them, by moving money inside.{{投資家は、一度お金を預けると途中で引き出せず、だれが優秀かも見えにくい。会社が中でお金の配り方を決めることが、その代わりを果たしている、と著者は考える。}}\n\n## How sure are the results?\n\n### Strong and weak points\n\nNo other data has both the money of each deal and the names. The authors say that this is the first study to link buyout results to single people.{{1件ごとのお金の出入りと、担当者の名前がそろった資料は、ほかにない。買収の成績を個人まで結び付けたのは、この論文が初めてだと著者は書いている。}}\n\nThe weak point is that names are known for only about 40% of the deals. These are larger and newer. There is also a worse problem. People may put their name only on deals that went well. So the authors used only a directory that asks people every year, before results are known. The results were similar.{{弱いところは、名前が分かったのが全体の4割ほどの案件だけなことだ。大きくて新しい案件に偏っている。もっと心配なのは、うまくいった案件だけ「自分がやった」と名乗る人がいることだ。著者は、結果が出る前に毎年聞き取りをしている名簿だけで計算し直し、似た結果になったとしている。}}\n\nWhen a weak manager leaves the firm, the record stops. So it is hard to measure what happens when the money is cut, and no clear result came out. The paper also does not separate the source of the value. It may be better management or the use of debt.{{成績の悪い人が途中で会社を去ると、その先は記録に残らない。だから、任せる額を減らしたときの効果は測りにくく、はっきりした結果も出ていない。価値を生んだのが、経営の改善か、借金の使い方かも分けていない。}}\n\n### How to read the 40%\n\nThe people who got more money were not chosen by lottery. Perhaps someone found a good deal, and the firm put in more. Then the value comes from the deal, not from how the firm shares its money. The authors also say that size depends on which companies are for sale at the time. In many places, the paper uses a careful word, associated.{{お金を増やしてもらった人は、くじで選ばれたわけではない。よい案件を見つけた人に、会社が多く出しただけかもしれない。その場合、価値を生んだのは会社の配り方というより、案件のよさになる。著者も、投資の大きさは、その時に買える会社があるかどうかにも左右されると認めている。本文も「結び付いている」という控えめな言い方をしている所が多い。}}\n\n### Where the text and the tables do not match\n\nEarly in the paper, the authors say that weak managers are more than twice as likely to leave their current firm. But in the table, the shares are 2.9% and 2.2%, and the gap is not clear. The gap of almost two times is about leaving the industry, at 2.9% and 1.5%. This article follows the table.{{論文の初めの部分には、成績の悪い担当者は「今の会社を去る割合が2倍を超える」とある。だが表では、会社を去る割合は2.9%と2.2%で、差ははっきりしない。2倍近い差が出ているのは、業界そのものを去る割合（2.9%と1.5%）のほうだ。この記事は表に合わせた。}}\n\nThe 20% more money and the gap of 5.6 points are also not fully clear. The text says that these compare good managers with the others. But the note under the table says that it uses the share of past deals that went well. If so, the gap is between a person with no success and a person with only success. In both cases, the direction is the same.{{「約2割多いお金」と「昇進の5.6ポイントの差」にも、分かりにくい所がある。本文は、成績のよい人とそうでない人の差だと書く。だが表の説明では、過去の案件のうち何%がうまくいったかという割合を使っている。そのとおりなら、一度も成功していない人と、全部成功した人の差になる。どちらにしても、向きは変わらない。}}\n\nThe last point is this. The paper says that 79% of the managers have skill. It works out the rate that each person would reach with a small deal of 1 million dollars. Then it counts the people above 0. But a rate must be above 1 to beat the stock market. Above 0 can still include losses. This is our own point, and the paper does not explain it.{{最後に、「担当者の79%に腕がある」という数字だ。これは、100万ドルの小さな案件を任せたら倍率が何倍になるかを計算して、その値が0より大きい人の割合を数えている。だが倍率は、1を超えて初めて株式市場に勝ったことになる。0より大きいだけでは、損をしている人も入ってしまう。これはこちらで気づいた点で、論文には説明がない。}}\n\n### Together with other studies\n\nFor investors in young companies, a 2015 study said that the person matters more than the firm. This paper also finds differences between people at buyout funds. The direction is the same.{{成長前の会社に投資するベンチャー投資では、成績を分けるのは会社より個人だという2015年の研究がある。買収ファンドでも個人の差が見えた今回の結果は、これと同じ向きだ。}} But a study of stock analysts found that stars did worse after they moved to another firm. Skill is tied to the team and the firm, not only to the person. This paper mostly looks at people who stay in the same firm. So it does not tell us if a good manager can do the same elsewhere.{{一方、証券アナリストの研究では、スターは会社を移ると成績が落ちた。腕は、本人だけでなく、周りの仲間や会社の仕組みとも結び付いている。この論文は、同じ会社の中で続けて働く人を主に見ているので、優秀な人がよそへ移っても同じ成績を出せるかどうかは、答えていない。}}\n\n### What about Japan?\n\nIn this data, 49% of the funds are in North America and 45% in Europe. Asia and other places are only 6%. We found no study on single managers at Japanese buyout funds.{{この論文の資料は、北米が49%、ヨーロッパが45%で、アジアなどは残りの6%しかない。日本の買収ファンドについて、担当者ごとの成績を調べた研究は、探した範囲では見つからなかった。}}\n\n## Lessons for work\n\nThe advice to investors is clear. Do not look only at the name of the firm and its past rates. Ask who was in charge of each deal, and how much value it made. If a star leaves, you should worry. If that person starts a new fund, it may be a chance.{{ファンドにお金を預ける側への助言は、はっきりしている。会社の名前と過去の倍率だけでなく、どの案件をだれが担当し、いくら生んだのかを聞くことだ。稼ぎ頭が辞めたら、心配したほうがよい。その人が新しくファンドを作るなら、機会にもなる。}}\n\nFor people who work there, small deals with a beautiful rate may not be enough. In recent years, firms looked more at the amount made than at the rate. That decided how much money they gave next.{{働く側には、倍率のきれいな小さな案件だけでは評価されにくい、という話でもある。近ごろの会社は、倍率より生んだ金額のほうを、次に任せる額の決め手にしていた。}}\n\nOther businesses can use the idea, too. A manager gets a larger shop, and the profit rate falls. This does not always mean less skill. Look at the size, and at how much value was made.{{ほかの業種でも、考え方は使える。大きな店を任された店長の利益率が下がっても、腕が落ちたとは限らない。任せた大きさと合わせて、いくら生んだかを見る必要がある。}}\n\n**Note**: 〈Claude's view (not in the paper)〉The same trap exists when we judge a hotel manager or an operator. One runs 50 rooms with a profit rate of 40%. Another runs 300 rooms with 30%. By rate, the first looks better. But the second leaves much more money for the owner.{{ホテルの支配人や運営会社を評価するときも、同じ落とし穴がある。客室50室のホテルで利益率40%を出す人と、300室で30%を出す人では、率だけ見れば前の人が上に見える。だが、持ち主の手元に残る額は後の人のほうがずっと多い。}} One thing worries me. If we measure by amount, people with large deals have an advantage. Someone may get a large deal first, only by luck, and be praised forever. The paper tries to remove the effect of size in some places. For real use, I think it is best to look at the rate and the amount side by side.{{もう1つ気になるのは、金額で測ると、大きな案件を任された人が有利になることだ。最初にたまたま大きな案件が回ってきた人が、ずっと評価され続けるかもしれない。この論文は大きさの違いを差し引く工夫もしているが、評価に使うなら、率と金額の両方を並べて見るのがよいと思う。}}"
+ },
+ "charts": [
+  {
+   "after": {
+    "ja": "倍率は、市場の2.21倍から1.62倍へ下がる。",
+    "en": "The rate fell from 2.21 times the market to 1.62 times."
+   },
+   "type": "table",
+   "title": {
+    "ja": "同じ会社が作るファンドの、順番ごとの平均",
+    "en": "Average by the order of a firm's funds"
+   },
+   "cols": [
+    {
+     "ja": "1本目",
+     "en": "First"
+    },
+    {
+     "ja": "3本目",
+     "en": "Third"
+    },
+    {
+     "ja": "5本目以降",
+     "en": "Fifth and later"
+    }
+   ],
+   "rows": [
+    {
+     "ja": "ファンドの大きさ",
+     "en": "Fund size",
+     "cells": [
+      {
+       "ja": "3.7億ドル",
+       "en": "$372 million"
+      },
+      {
+       "ja": "8.4億ドル",
+       "en": "$839 million"
+      },
+      {
+       "ja": "22.6億ドル",
+       "en": "$2,258 million"
+      }
+     ]
+    },
+    {
+     "ja": "1件の投資額",
+     "en": "Size of one deal",
+     "cells": [
+      {
+       "ja": "2,110万ドル",
+       "en": "$21 million"
+      },
+      {
+       "ja": "4,240万ドル",
+       "en": "$42 million"
+      },
+      {
+       "ja": "8,650万ドル",
+       "en": "$87 million"
+      }
+     ]
+    },
+    {
+     "ja": "市場と比べた倍率",
+     "en": "Rate against the market",
+     "cells": [
+      {
+       "ja": "2.21倍",
+       "en": "2.21 times"
+      },
+      {
+       "ja": "1.82倍",
+       "en": "1.82 times"
+      },
+      {
+       "ja": "1.62倍",
+       "en": "1.62 times"
+      }
+     ]
+    },
+    {
+     "ja": "生んだ金額",
+     "en": "Value made",
+     "cells": [
+      {
+       "ja": "2.4億ドル",
+       "en": "$238 million"
+      },
+      {
+       "ja": "3.8億ドル",
+       "en": "$377 million"
+      },
+      {
+       "ja": "5.4億ドル",
+       "en": "$544 million"
+      }
+     ]
+    }
+   ],
+   "source": {
+    "ja": "論文の表3から作成。手数料を引く前の成績。金額は2000年の値打ちに直したドル",
+    "en": "Made for this article from Table 3. Before fees, in dollars of the year 2000"
+   }
+  },
+  {
+   "after": {
+    "ja": "昇進も違う。",
+    "en": "Promotion was different, too."
+   },
+   "type": "table",
+   "title": {
+    "ja": "これまでの成績と、その後の扱い",
+    "en": "Past results and what came next"
+   },
+   "cols": [
+    {
+     "ja": "成績のよい担当者",
+     "en": "Good managers"
+    },
+    {
+     "ja": "そうでない担当者",
+     "en": "Others"
+    }
+   ],
+   "rows": [
+    {
+     "ja": "次の案件の大きさ（真ん中の値）",
+     "en": "Next deal (middle value)",
+     "cells": [
+      {
+       "ja": "4,460万ドル",
+       "en": "$44.6 million"
+      },
+      {
+       "ja": "3,300万ドル",
+       "en": "$33.0 million"
+      }
+     ]
+    },
+    {
+     "ja": "3年以内にパートナーへ昇進",
+     "en": "Partner within three years",
+     "cells": [
+      {
+       "ja": "15.7%",
+       "en": "15.7%"
+      },
+      {
+       "ja": "11.7%",
+       "en": "11.7%"
+      }
+     ]
+    },
+    {
+     "ja": "3年以内に会社を去る",
+     "en": "Leaves the firm",
+     "cells": [
+      {
+       "ja": "2.2%",
+       "en": "2.2%"
+      },
+      {
+       "ja": "2.9%（差ははっきりしない）",
+       "en": "2.9% (gap not clear)"
+      }
+     ]
+    },
+    {
+     "ja": "3年以内に業界を去る",
+     "en": "Leaves the industry",
+     "cells": [
+      {
+       "ja": "1.5%",
+       "en": "1.5%"
+      },
+      {
+       "ja": "2.9%",
+       "en": "2.9%"
+      }
+     ]
+    }
+   ],
+   "source": {
+    "ja": "論文の表7から作成。去る割合はパートナーだけのもの",
+    "en": "Made for this article from Table 7. The shares of people who leave are for partners only"
+   }
+  }
+ ],
+ "paper": {
+  "title": "Size, Returns, and Value: Do Private Equity Firms Allocate Capital According to Manager Skill?",
+  "info": [
+   [
+    "著者",
+    "Reiner Braun、Nils Dorau（ミュンヘン工科大学）、Tim Jenkinson（オックスフォード大学）、Daniel Urban（エラスムス大学ロッテルダム）"
+   ],
+   [
+    "雑誌",
+    "Journal of Finance 81巻3号、1661〜1700ページ（査読あり）"
+   ],
+   [
+    "発表",
+    "2026年6月（オンライン公開は2026年4月）"
+   ],
+   [
+    "読んだ版",
+    "だれでも読める雑誌の版の全文。ネット限定の付録は読んでいない"
+   ],
+   [
+    "資金",
+    "記載なし"
+   ],
+   [
+    "利害関係",
+    "ないと申告"
+   ],
+   [
+    "ライセンス",
+    "CC BY。図は論文の数字から作った。"
+   ]
+  ],
+  "links": [
+   [
+    "論文（DOI、全文無料）",
+    "https://doi.org/10.1111/jofi.70036"
+   ]
+  ]
+ }
+}
