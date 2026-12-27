@@ -1,0 +1,251 @@
+{
+ "id": "2026-12-27-merger-wealth-destruction",
+ "week": "2026-12-27",
+ "headline": "買収で消えた2,400億ドル、犯人は2%の巨大案件　平均は黒字",
+ "summary": "1998〜2001年の米国の買収ブームで、買い手の株主がいくら失ったかを金額で数えた研究。1件ずつの平均はプラスなのに、87件の大失敗がすべてを消した。損をしたのは、株価が高く、買収で伸びてきた会社だった。",
+ "fields": [
+  "M&Aと買収ファンド",
+  "お金と市場"
+ ],
+ "kind": "有名な論文",
+ "journal": "The Journal of Finance",
+ "year": "2005年",
+ "doi": "10.1111/j.1540-6261.2005.00745.x",
+ "body": "## 結論\n\n1998〜2001年の4年間に、米国で会社を買った側の株主は、買収の発表のときだけで合わせて2,400億ドルを失った。買収に使ったお金1ドルにつき、12セントが消えた計算になる。1980年代は1.6セントだった。ところが、買収1件ごとの成績を平均すると、買い手の株価はむしろ少し上がっている。損のほとんどは、4,136件のうちわずか87件の、とびぬけて大きな失敗から生まれていた。それを除けば、株主は1,570億ドル得をしていた。\n\n## 論文の背景\n\n著者は、ウェイクフォレスト大学のモラー氏、ピッツバーグ大学のシュリンゲマン氏、オハイオ州立大学のスタルツ氏。所属は発表時のもの。金融の最高峰の学術誌、The Journal of Financeの2005年4月号に、査読を経て載った。「買収は、買い手の株主の損になる」とよく言われる。その損がどこから来るのかを金額で突き止めた研究なので選んだ。\n\n### 史上最大の買収ブーム\n\n1990年代の後半、米国では株価が大きく上がり、会社の買収がかつてない規模に膨らんだ。この論文の対象だけでも、1998〜2001年の4年間に使われたお金は約2兆ドル。1980〜1990年の11年間のおよそ4倍にあたる。高くなった自社の株を、お金の代わりに使う買収も増えた。\n\n### 率で見るか、金額で見るか\n\nそれまでの研究は、買収を発表した会社の株価が何%動いたかを、1件ずつ同じ重みで平均していた。この見方では、小さな会社の5%の上げと、巨大な会社の5%の下げが打ち消し合って、ゼロになる。だが株主の財布で見れば、まったく違う。時価総額10億ドルの会社の5%は5,000万ドル、1,000億ドルの会社の5%は50億ドルだ。そこで著者は、率ではなく、増えたり消えたりした金額を足し上げた。\n\n**補足**：〈著者のスタルツ氏とはどんな人か〉オハイオ州立大学の金融学の教授。企業の財務と、会社がリスクをどう管理するかの研究で知られる。The Journal of Financeの編集長を12年務め、米国金融学会の会長にもなった。銀行などの取締役の経験もある。\n\n## 問いとデータ\n\n問いは3つ。1990年代の買収ブームで、買い手の株主は本当に損をしたのか。その損は、どんな買収から生まれたのか。なぜその時期に集中したのか。調べたのは、1980〜2001年に米国の上場会社が行い、完了した買収1万2,023件。相手には、上場会社のほか、非上場の会社や、ほかの会社の子会社・事業部門も入る。買い手の規模の1%以上にあたる、ある程度大きなものに絞った。金額は、2001年の物価にそろえてある。\n\n## 分析の方法\n\n発表の前後3日間で、買い手の会社の時価総額がいくら変わったかを1件ずつ出し、年ごとに足す。株価の動きには、相場全体の上げ下げも混じる。そこで、市場全体の動きを引いた率も別に計算し、結論が変わらないことを確かめている。\n\n**用語**：〈時価総額〉株価に、発行している株の数をかけた金額。株主が持っている会社の値打ちの合計にあたる。\n\nさらに、10億ドルを超える損を出した買収を「大損の買収」と名づけ、ほかの買収と比べた。相手が上場会社の場合は、買い手と相手の値打ちを合わせた増減も見る。買い手が損をしても、相手の株主が同じだけ得をしていれば、お金が移っただけだからだ。\n\n## 明らかになったこと\n\n### 1997年までは、買い手も得をしていた\n\n買い手の株主は、1980〜1990年に42億ドルを失い、1991〜1997年には240億ドル近く得をした。流れが変わったのは1998年だ。その年に188億ドル、1999年に266億ドル、2000年に1,511億ドル、2001年に434億ドルを失った。4年間の合計は2,400億ドル。それまでの稼ぎを、すべて消してなお余る額だった。\n\n### 平均は、むしろプラス\n\n不思議なのは、同じ4年間でも、1件ずつの平均では買い手の株価が0.69%上がっていたことだ。ふつうの買収は、買い手の株主にとって悪くなかった。平均を見ているだけでは、2,400億ドルの損には気づけない。\n\n### わずか2%の買収が、損のすべて\n\n10億ドルを超える損を出した買収は、4年間の4,136件のうち87件、全体の2.1%だった。この87件だけで、失われた額は3,970億ドルにのぼる。残りの約4,000件は、合わせて1,570億ドルの得だった。件数は2%でも、買収に使われたお金では43%を占める。とびきり大きな買い物が、とびきり大きく外れたのだ。1997年までの18年間では、同じ規模の大損は17件しかなかった。\n\n損の大きさは、使ったお金と比べても異様だ。大損の買収では、1ドル使うごとに平均2.31ドルが消えた。著者は、買収のためのお金を燃やしてしまったほうがまだ良かった計算だと書く。つまり、買い物の失敗だけでは説明がつかない。投資家は発表を見て、買い手の会社そのものの値打ちまで疑い直した。これが著者の読みだ。\n\n### ほかの理由では説明できない\n\n著者は、ほかの可能性を1つずつ確かめた。相場が荒れていただけではないか。会社ごとのふだんの値動きと比べても、87件のうち83件は、はっきり異常な下げだった。業界全体が下がったのではないか。同じ業界のほかの会社の下げは0.55%で、大損の買収をした会社の下げは平均10%を超える。相手の株主にお金が移っただけではないか。上場会社どうしの大損の買収では、両方の値打ちを足しても7%を超える下げだった。消えたのであって、移ったのではない。同じ日に出た別の悪い知らせのせいではないか。その疑いがある件をすべて除いても、損は3,000億ドルを超えていた。\n\n### 大損をしたのは、買収の上手な人気企業\n\n大損の買収をした会社は規模が大きく、株価がとても割高だった。資産に対する値打ちの倍率は平均6.6倍で、ほかの買い手の2.7倍を大きく上回る。相手は上場会社が多く、代金の7割は自社の株で払っていた。ただし、割高な会社が必ず失敗するわけではない。同じ会社が大損の前の2年間に行った買収では、株主は合わせて200億ドル得をしていた。ところが大損のあとの2年間では、買収のたびに株価が下がり、合わせて1,100億ドルを失っている。\n\n著者は2つの説明を挙げる。1つは、株価が高いと、経営者は株主から文句を言われにくくなり、良い案件が尽きても買い続けられる、というもの。もう1つは、その買収を見た投資家が、「買収を重ねて大きくなるやり方は、もう続かない」と気づいた、というものだ。\n\n### その後の株価も振るわない\n\n大損の買収を発表した会社の株を、発表のあとに買い、2002年の終わりまで持ち続けたとすると、53%の損になる。同じ期間の市場全体は5%の下げ、同じ業界の似た規模の会社は14%の下げだった。発表のときの下げは慌てすぎではなく、むしろ足りなかったと読める。\n\n## 結果の確かさ\n\n22年分の1万件を超える買収を、同じ物差しで調べている。大きな結論は、絞り込みの条件を変えても変わらない。一方で、大損の原因については「こう考えられる」という段階で、証明まではできていない。1980〜1997年の法則を当てはめても、大損の下げの5分の1までしか説明できなかった。その後の株価についても、1つの時代の1回きりの出来事なので慎重に読むべきだと、著者自身が断っている。\n\n**補足**：〈ITバブルの時代だったこと〉1998〜2001年は、インターネット関連の株が急騰し、2000年から崩れた時期と重なる。損の6割以上は2000年の1年に集まっている。「買収は株主に損をさせる」という一般的な法則より、「株価がふくらんだ時代の巨大な買収は危ない」という話として読むほうがよいと、私たちは考える。\n\n**補足**：〈その後の研究では〉2017年の論文によると、2009年より後の米国では様子が変わった。5億ドル以上の大きな買収でも、発表のときに買い手の株主は1件あたり平均で約6,200万ドルの得をしている。1990〜2009年と比べると、3億2,500万ドルの改善になる。大きな買収がいつも損になるわけではなく、時代で変わる。\n\n**補足**：〈日本ではどうか〉2003〜2010年の主な買収700件余りを調べた、経済産業研究所の2013年の研究がある。発表のときの買い手の株価は、平均で約2%上がっていた。ただし、これは1件ずつの率の平均だ。この論文が見せたとおり、平均がプラスでも、金額の合計がどうなるかは別に調べないと分からない。\n\n## 実務への示唆\n\n論文が教えるのは、買収の損得は一握りの巨大な案件で決まる、ということだ。数多くの小さな成功は、1つの大失敗で消える。成功を重ねてきた会社ほど、次の大きな案件で足をすくわれる可能性がある。\n\n**補足**：〈Claudeの考え（論文には書かれていない）〉大型買収のニュースでは、3つを確かめるとよいと思う。買い手の株価は同業より割高か。代金に自社の株を多く使うか。これまで買収を重ねて伸びてきた会社か。3つともあてはまるなら、大損の買収をした会社の姿に近い。発表の日の株価が、買収額を超えて下がっていないかも見たい。ホテル会社の統合でも同じだ。客室数が何室増えるかより、払った額と時価総額の動きを並べて見ると、市場の評価が分かる。数字を読むときの教訓もある。平均がプラスという報告を見たら、「大きいものに絞るとどうか、合計ではどうか」と聞き返したい。",
+ "en": {
+  "level": 1,
+  "headline": "2% of deals wiped out 240 billion dollars, though the average deal was a gain",
+  "body": "## Conclusion\n\nFrom 1998 to 2001, shareholders of U.S. buyers lost a total of 240 billion dollars. This counts only the days when deals were announced.{{1998〜2001年の4年間に、米国で会社を買った側の株主は、買収の発表のときだけで合わせて2,400億ドルを失った。}} That is 12 cents for every dollar spent on deals. In the 1980s, it was 1.6 cents.{{買収に使ったお金1ドルにつき、12セントが消えた計算になる。1980年代は1.6セントだった。}} But the average result per deal was different. Share prices of the buyers actually rose a little.{{ところが、買収1件ごとの成績を平均すると、買い手の株価はむしろ少し上がっている。}} Almost all of the loss came from a very small number of huge failures. There were just 87 of them among 4,136 deals. Without these, shareholders would have gained 157 billion dollars.{{損のほとんどは、4,136件のうちわずか87件の、とびぬけて大きな失敗から生まれていた。それを除けば、株主は1,570億ドル得をしていた。}}\n\n## Background of the paper\n\nThe authors are Sara Moeller of Wake Forest University, Frederik Schlingemann of the University of Pittsburgh, and René Stulz of Ohio State University. These were their schools at the time.{{著者は、ウェイクフォレスト大学のモラー氏、ピッツバーグ大学のシュリンゲマン氏、オハイオ州立大学のスタルツ氏。所属は発表時のもの。}} The peer-reviewed paper came out in April 2005 in The Journal of Finance, a top journal in the field.{{金融の最高峰の学術誌、The Journal of Financeの2005年4月号に、査読を経て載った。}} People often say that deals are bad for the buyer's shareholders. This study shows, in dollars, where the loss comes from. That is why we chose it.{{「買収は、買い手の株主の損になる」とよく言われる。その損がどこから来るのかを金額で突き止めた研究なので選んだ。}}\n\n### The largest merger wave in history\n\nIn the late 1990s, U.S. share prices rose sharply. Deals grew to a size never seen before.{{1990年代の後半、米国では株価が大きく上がり、会社の買収がかつてない規模に膨らんだ。}} In this study alone, about 2 trillion dollars was spent from 1998 to 2001. That is about four times the amount for the 11 years from 1980 to 1990.{{この論文の対象だけでも、1998〜2001年の4年間に使われたお金は約2兆ドル。1980〜1990年の11年間のおよそ4倍にあたる。}} More buyers also used their own expensive shares in place of cash.{{高くなった自社の株を、お金の代わりに使う買収も増えた。}}\n\n### Percent or dollars?\n\nEarlier studies looked at how many percent the buyer's share price moved. Every deal counted the same in the average.{{それまでの研究は、買収を発表した会社の株価が何%動いたかを、1件ずつ同じ重みで平均していた。}} Seen this way, a rise of 5% at a small company and a fall of 5% at a giant cancel out. The result is zero.{{この見方では、小さな会社の5%の上げと、巨大な会社の5%の下げが打ち消し合って、ゼロになる。}} For shareholders' wallets, they are not the same at all. At a company worth 1 billion dollars, 5% is 50 million dollars. At one worth 100 billion dollars, it is 5 billion dollars.{{だが株主の財布で見れば、まったく違う。時価総額10億ドルの会社の5%は5,000万ドル、1,000億ドルの会社の5%は50億ドルだ。}} So the authors did not use percent. They added up the dollars that were gained or lost.{{そこで著者は、率ではなく、増えたり消えたりした金額を足し上げた。}}\n\n**Note**: 〈Who is René Stulz?〉Stulz is a professor of finance at Ohio State University. He is known for work on corporate finance and on how companies manage risk.{{オハイオ州立大学の金融学の教授。企業の財務と、会社がリスクをどう管理するかの研究で知られる。}} He was editor of The Journal of Finance for 12 years and president of the American Finance Association. He has also served on boards of banks.{{The Journal of Financeの編集長を12年務め、米国金融学会の会長にもなった。銀行などの取締役の経験もある。}}\n\n## Question and data\n\nThere are three questions. Did buyers' shareholders really lose in the wave of the 1990s? Which deals caused the loss? And why did it happen in those years?{{問いは3つ。1990年代の買収ブームで、買い手の株主は本当に損をしたのか。その損は、どんな買収から生まれたのか。なぜその時期に集中したのか。}} They studied 12,023 completed deals by listed U.S. companies from 1980 to 2001. The companies they bought were listed firms, private firms, and units of other firms.{{調べたのは、1980〜2001年に米国の上場会社が行い、完了した買収1万2,023件。相手には、上場会社のほか、非上場の会社や、ほかの会社の子会社・事業部門も入る。}} Each deal was worth at least 1% of the buyer. All amounts are in 2001 dollars.{{買い手の規模の1%以上にあたる、ある程度大きなものに絞った。金額は、2001年の物価にそろえてある。}}\n\n## Method\n\nFor each deal, they took the change in the buyer's market value over the three days around the news. Then they added these up by year.{{発表の前後3日間で、買い手の会社の時価総額がいくら変わったかを1件ずつ出し、年ごとに足す。}} Share prices also move with the whole market. So they also calculated results without the move of the market, and the conclusion was the same.{{株価の動きには、相場全体の上げ下げも混じる。そこで、市場全体の動きを引いた率も別に計算し、結論が変わらないことを確かめている。}}\n\n**Term**: 〈Market value〉This is the share price times the number of shares. It is the total value of the company in shareholders' hands.{{株価に、発行している株の数をかけた金額。株主が持っている会社の値打ちの合計にあたる。}}\n\nThey gave a name to deals that lost more than 1 billion dollars: large loss deals. They compared these with other deals.{{さらに、10億ドルを超える損を出した買収を「大損の買収」と名づけ、ほかの買収と比べた。}} When both companies were listed, they looked at the two values together. If the buyer loses and the other side gains the same amount, money has only moved from one to the other.{{相手が上場会社の場合は、買い手と相手の値打ちを合わせた増減も見る。買い手が損をしても、相手の株主が同じだけ得をしていれば、お金が移っただけだからだ。}}\n\n## Findings\n\n### Until 1997, buyers were gaining\n\nBuyers' shareholders lost 4.2 billion dollars from 1980 to 1990. Then they gained nearly 24 billion dollars from 1991 to 1997.{{買い手の株主は、1980〜1990年に42億ドルを失い、1991〜1997年には240億ドル近く得をした。}} Things changed in 1998. They lost 18.8 billion dollars that year and 26.6 billion in 1999. The loss was 151.1 billion in 2000 and 43.4 billion in 2001.{{流れが変わったのは1998年だ。その年に188億ドル、1999年に266億ドル、2000年に1,511億ドル、2001年に434億ドルを失った。}} The four-year total was 240 billion dollars. This wiped out all the earlier gains and much more.{{4年間の合計は2,400億ドル。それまでの稼ぎを、すべて消してなお余る額だった。}}\n\n### The average was above zero\n\nHere is the strange part. In the same four years, the average move per deal was a rise of 0.69% for the buyer.{{不思議なのは、同じ4年間でも、1件ずつの平均では買い手の株価が0.69%上がっていたことだ。}} A typical deal was not bad for the buyer's shareholders. If you look only at the average, you will miss the loss of 240 billion dollars.{{ふつうの買収は、買い手の株主にとって悪くなかった。平均を見ているだけでは、2,400億ドルの損には気づけない。}}\n\n### Just 2% of deals made all the loss\n\nIn those four years, 87 of the 4,136 deals lost more than 1 billion dollars each. That is 2.1%.{{10億ドルを超える損を出した買収は、4年間の4,136件のうち87件、全体の2.1%だった。}} These 87 deals lost 397 billion dollars. The other 4,000 or so gained 157 billion dollars in total.{{この87件だけで、失われた額は3,970億ドルにのぼる。残りの約4,000件は、合わせて1,570億ドルの得だった。}} They were only 2% of the deals, but 43% of the money spent. The biggest purchases failed in the biggest way.{{件数は2%でも、買収に使われたお金では43%を占める。とびきり大きな買い物が、とびきり大きく外れたのだ。}} In the 18 years up to 1997, there were only 17 losses of this size.{{1997年までの18年間では、同じ規模の大損は17件しかなかった。}}\n\nThe losses are strange even compared with the price paid. On average, these deals lost 2.31 dollars for every dollar spent.{{損の大きさは、使ったお金と比べても異様だ。大損の買収では、1ドル使うごとに平均2.31ドルが消えた。}} The authors say it would have been better to burn the money. So a bad purchase alone cannot explain the loss.{{著者は、買収のためのお金を燃やしてしまったほうがまだ良かった計算だと書く。つまり、買い物の失敗だけでは説明がつかない。}} When investors saw the news, they began to doubt the value of the buyer itself. This is how the authors see it.{{投資家は発表を見て、買い手の会社そのものの値打ちまで疑い直した。これが著者の読みだ。}}\n\n### Other reasons do not explain it\n\nThe authors checked other reasons one by one.{{著者は、ほかの可能性を1つずつ確かめた。}} Was the market just rough? They compared each fall with the company's normal moves. In 83 of the 87 cases, the fall was clearly unusual.{{相場が荒れていただけではないか。会社ごとのふだんの値動きと比べても、87件のうち83件は、はっきり異常な下げだった。}} Did the whole industry fall? Other companies in the same industry fell 0.55%. Companies with large loss deals fell more than 10% on average.{{業界全体が下がったのではないか。同じ業界のほかの会社の下げは0.55%で、大損の買収をした会社の下げは平均10%を超える。}} Did the money just move to the other side? In large loss deals between listed companies, the combined value fell more than 7%. The money did not move. It was gone.{{相手の株主にお金が移っただけではないか。上場会社どうしの大損の買収では、両方の値打ちを足しても7%を超える下げだった。消えたのであって、移ったのではない。}} Was there other bad news on the same day? Even without all such cases, the loss was over 300 billion dollars.{{同じ日に出た別の悪い知らせのせいではないか。その疑いがある件をすべて除いても、損は3,000億ドルを超えていた。}}\n\n### The big losers were popular and good at deals\n\nThe companies behind these deals were large, and their shares were very expensive. Their value was 6.6 times their assets on average. For other buyers, it was 2.7 times.{{大損の買収をした会社は規模が大きく、株価がとても割高だった。資産に対する値打ちの倍率は平均6.6倍で、ほかの買い手の2.7倍を大きく上回る。}} They mostly bought listed companies, and paid about 70% of the price with their own shares.{{相手は上場会社が多く、代金の7割は自社の株で払っていた。}} But expensive shares do not always lead to failure. In the two years before the large loss, the same companies made other deals. Shareholders gained 20 billion dollars from them.{{ただし、割高な会社が必ず失敗するわけではない。同じ会社が大損の前の2年間に行った買収では、株主は合わせて200億ドル得をしていた。}} In the two years after it, their share prices fell with new deals. They lost 110 billion dollars in total.{{ところが大損のあとの2年間では、買収のたびに株価が下がり、合わせて1,100億ドルを失っている。}}\n\nThe authors give two explanations. One is about freedom. When the share price is high, nobody complains to the CEO. So the CEO can keep buying even after the good deals run out.{{著者は2つの説明を挙げる。1つは、株価が高いと、経営者は株主から文句を言われにくくなり、良い案件が尽きても買い続けられる、というもの。}} The other is about investors. Seeing the deal, they realize that growing by buying companies cannot go on.{{もう1つは、その買収を見た投資家が、「買収を重ねて大きくなるやり方は、もう続かない」と気づいた、というものだ。}}\n\n### Share prices stayed weak\n\nSuppose you bought shares of these companies after the news and kept them until the end of 2002. You would have lost 53%.{{大損の買収を発表した会社の株を、発表のあとに買い、2002年の終わりまで持ち続けたとすると、53%の損になる。}} The whole market fell 5% in the same period. Similar companies in the same industries fell 14%.{{同じ期間の市場全体は5%の下げ、同じ業界の似た規模の会社は14%の下げだった。}} So it seems the first fall was not too much. It was not enough.{{発表のときの下げは慌てすぎではなく、むしろ足りなかったと読める。}}\n\n## How sure are the results?\n\nThe study uses one measure for more than 10,000 deals over 22 years. The main conclusion stays the same under different conditions.{{22年分の1万件を超える買収を、同じ物差しで調べている。大きな結論は、絞り込みの条件を変えても変わらない。}} But the cause of the large losses is still a possible explanation, not a proof. The authors used patterns from 1980 to 1997. These could explain at most one-fifth of the fall.{{一方で、大損の原因については「こう考えられる」という段階で、証明まではできていない。1980〜1997年の法則を当てはめても、大損の下げの5分の1までしか説明できなかった。}} The authors also warn about the later share prices. This is one period in history, so we should read it with care.{{その後の株価についても、1つの時代の1回きりの出来事なので慎重に読むべきだと、著者自身が断っている。}}\n\n**Note**: 〈This was the time of the tech bubble〉In this period, internet shares rose quickly and then crashed from 2000. More than 60% of the loss came in the single year 2000.{{1998〜2001年は、インターネット関連の株が急騰し、2000年から崩れた時期と重なる。損の6割以上は2000年の1年に集まっている。}} We do not read this as a general rule that deals are bad for shareholders. We read it as a warning about huge deals in a time of swollen share prices.{{「買収は株主に損をさせる」という一般的な法則より、「株価がふくらんだ時代の巨大な買収は危ない」という話として読むほうがよいと、私たちは考える。}}\n\n**Note**: 〈What did later studies find?〉A 2017 paper found a change in the U.S. after 2009. Even in large deals of 500 million dollars or more, buyers' shareholders gained about 62 million dollars per deal on average.{{2017年の論文によると、2009年より後の米国では様子が変わった。5億ドル以上の大きな買収でも、発表のときに買い手の株主は1件あたり平均で約6,200万ドルの得をしている。}} This is 325 million dollars better than in 1990-2009. So large deals are not always bad. It changes with the times.{{1990〜2009年と比べると、3億2,500万ドルの改善になる。大きな買収がいつも損になるわけではなく、時代で変わる。}}\n\n**Note**: 〈What about Japan?〉A 2013 study by RIETI, a Japanese research institute, looked at more than 700 major deals from 2003 to 2010. The buyer's share price rose about 2% on average at the time of the news.{{2003〜2010年の主な買収700件余りを調べた、経済産業研究所の2013年の研究がある。発表のときの買い手の株価は、平均で約2%上がっていた。}} But this is an average of percentages, deal by deal. As this paper shows, the average can be above zero while the total in dollars is not. We would need to check that separately.{{ただし、これは1件ずつの率の平均だ。この論文が見せたとおり、平均がプラスでも、金額の合計がどうなるかは別に調べないと分からない。}}\n\n## Lessons for work\n\nThe paper teaches us that a few giant deals decide the result. One great failure can wipe out many small successes.{{論文が教えるのは、買収の損得は一握りの巨大な案件で決まる、ということだ。数多くの小さな成功は、1つの大失敗で消える。}} A company with many successes can still fall on the next big deal.{{成功を重ねてきた会社ほど、次の大きな案件で足をすくわれる可能性がある。}}\n\n**Note**: 〈Claude's view (not in the paper)〉When you read about a very large deal, check three things. Are the buyer's shares more expensive than others in the industry? Does it pay mostly with its own shares? Has it grown by buying companies?{{大型買収のニュースでは、3つを確かめるとよいと思う。買い手の株価は同業より割高か。代金に自社の株を多く使うか。これまで買収を重ねて伸びてきた会社か。}} If all three are true, it looks like the large loss companies. Also check if the market value fell by more than the price of the deal.{{3つともあてはまるなら、大損の買収をした会社の姿に近い。発表の日の株価が、買収額を超えて下がっていないかも見たい。}} It is the same when hotel companies merge. Do not look only at how many rooms they add. Put the price next to the change in market value, and you can see what the market thinks.{{ホテル会社の統合でも同じだ。客室数が何室増えるかより、払った額と時価総額の動きを並べて見ると、市場の評価が分かる。}} There is also a lesson about numbers. When a report says the average is good, ask two more questions. What about only the largest ones? And what is the total?{{数字を読むときの教訓もある。平均がプラスという報告を見たら、「大きいものに絞るとどうか、合計ではどうか」と聞き返したい。}}"
+ },
+ "charts": [
+  {
+   "after": {
+    "ja": "買い手の株主は、1980",
+    "en": "Buyers' shareholders lost 4.2"
+   },
+   "type": "table",
+   "title": {
+    "ja": "買い手の株主の損得は、1998年に一変した",
+    "en": "Everything changed for buyers in 1998"
+   },
+   "unit": {
+    "ja": "発表の前後3日間の合計。2001年の物価",
+    "en": "Total over three days around the news, in 2001 dollars"
+   },
+   "cols": [
+    {
+     "ja": "株主の損得",
+     "en": "Gain or loss"
+    },
+    {
+     "ja": "使ったお金",
+     "en": "Money spent"
+    }
+   ],
+   "rows": [
+    {
+     "ja": "1980〜1990年",
+     "en": "1980-1990",
+     "cells": [
+      {
+       "ja": "−42億ドル",
+       "en": "−4.2 billion"
+      },
+      {
+       "ja": "4,826億ドル",
+       "en": "482.6 billion"
+      }
+     ]
+    },
+    {
+     "ja": "1991〜1997年",
+     "en": "1991-1997",
+     "cells": [
+      {
+       "ja": "+236億ドル",
+       "en": "+23.6 billion"
+      },
+      {
+       "ja": "9,387億ドル",
+       "en": "938.7 billion"
+      }
+     ]
+    },
+    {
+     "ja": "1998〜2001年",
+     "en": "1998-2001",
+     "cells": [
+      {
+       "ja": "−2,400億ドル",
+       "en": "−240 billion"
+      },
+      {
+       "ja": "1兆9,918億ドル",
+       "en": "1,991.8 billion"
+      }
+     ]
+    }
+   ],
+   "source": {
+    "ja": "論文の表1の数字をもとに作成。1991〜1997年は、表の年ごとの数字を足した",
+    "en": "Made for this article from Table I. The numbers for 1991-1997 were added up from each year"
+   }
+  },
+  {
+   "after": {
+    "ja": "10億ドルを超える損を出した買収は、4年間",
+    "en": "In those four years, 87"
+   },
+   "type": "table",
+   "title": {
+    "ja": "2%の買収が、すべてを消した",
+    "en": "2% of deals wiped out everything"
+   },
+   "unit": {
+    "ja": "1998〜2001年の4,136件",
+    "en": "4,136 deals from 1998 to 2001"
+   },
+   "cols": [
+    {
+     "ja": "大損の買収",
+     "en": "Large loss deals"
+    },
+    {
+     "ja": "ほかの買収",
+     "en": "Other deals"
+    }
+   ],
+   "rows": [
+    {
+     "ja": "件数",
+     "en": "Number",
+     "cells": [
+      {
+       "ja": "87件（2.1%）",
+       "en": "87 (2.1%)"
+      },
+      {
+       "ja": "4,049件",
+       "en": "4,049"
+      }
+     ]
+    },
+    {
+     "ja": "使ったお金の割合",
+     "en": "Share of money spent",
+     "cells": [
+      {
+       "ja": "43%",
+       "en": "43%"
+      },
+      {
+       "ja": "57%",
+       "en": "57%"
+      }
+     ]
+    },
+    {
+     "ja": "株主の損得",
+     "en": "Gain or loss",
+     "cells": [
+      {
+       "ja": "−3,970億ドル",
+       "en": "−397 billion"
+      },
+      {
+       "ja": "+1,570億ドル",
+       "en": "+157 billion"
+      }
+     ]
+    },
+    {
+     "ja": "株で払った割合",
+     "en": "Paid with shares",
+     "cells": [
+      {
+       "ja": "72%",
+       "en": "72%"
+      },
+      {
+       "ja": "35%",
+       "en": "35%"
+      }
+     ]
+    },
+    {
+     "ja": "相手が上場会社",
+     "en": "Bought a listed company",
+     "cells": [
+      {
+       "ja": "76%",
+       "en": "76%"
+      },
+      {
+       "ja": "21%",
+       "en": "21%"
+      }
+     ]
+    }
+   ],
+   "source": {
+    "ja": "論文の本文と表2・表3の数字をもとに作成",
+    "en": "Made for this article from the text and Tables II and III of the paper"
+   }
+  }
+ ],
+ "paper": {
+  "title": "Wealth Destruction on a Massive Scale? A Study of Acquiring-Firm Returns in the Recent Merger Wave",
+  "info": [
+   [
+    "著者",
+    "Sara B. Moeller（ウェイクフォレスト大学）、Frederik P. Schlingemann（ピッツバーグ大学）、René M. Stulz（オハイオ州立大学、全米経済研究所）。所属は発表時"
+   ],
+   [
+    "雑誌",
+    "The Journal of Finance 60巻2号、757〜782ページ（査読あり）"
+   ],
+   [
+    "発表",
+    "2005年4月"
+   ],
+   [
+    "読んだ版",
+    "雑誌に載った最終版の全文（著者のスタルツ氏の大学のサイトで公開）。その後の研究と日本の研究は、要旨と紹介ページで確かめた。"
+   ],
+   [
+    "資金",
+    "記載なし（スタルツ氏が滞在したノースウェスタン大学とシカゴ大学の研究所への謝辞がある）"
+   ],
+   [
+    "利害関係",
+    "記載なし"
+   ],
+   [
+    "ライセンス",
+    "米国金融学会が権利を持つ。論文の図表は載せず、図は論文の数字をもとに作った。"
+   ]
+  ],
+  "links": [
+   [
+    "論文（DOI）",
+    "https://doi.org/10.1111/j.1540-6261.2005.00745.x"
+   ],
+   [
+    "読んだ全文（著者の大学のサイト、PDF）",
+    "https://bpb-us-w2.wpmucdn.com/u.osu.edu/dist/0/30211/files/2016/05/Wealth-Destruction_JF-2g5wdvz.pdf"
+   ],
+   [
+    "2009年より後の大型買収の研究（2017年）",
+    "https://openresearch.surrey.ac.uk/esploro/outputs/99513374002346"
+   ],
+   [
+    "日本企業のM&Aの研究（経済産業研究所、2013年）",
+    "https://www.rieti.go.jp/jp/publications/nts/13e085.html"
+   ],
+   [
+    "スタルツ氏の紹介（オハイオ州立大学）",
+    "https://fisher.osu.edu/people/stulz.1"
+   ]
+  ]
+ }
+}
