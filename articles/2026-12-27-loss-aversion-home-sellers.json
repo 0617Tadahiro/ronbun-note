@@ -1,0 +1,206 @@
+{
+ "id": "2026-12-27-loss-aversion-home-sellers",
+ "week": "2026-12-27",
+ "headline": "買った値段より安く売りたくない　損する売り手は強気に出て、売れ残る",
+ "summary": "ボストンのマンション5,792件の記録。買った値段を下回りそうな売り手は、損の25〜35%を売り出し価格に上乗せし、その分だけ売れるまでが長かった。",
+ "fields": [
+  "お金と市場",
+  "ビジネスに使える心理学"
+ ],
+ "kind": "有名な論文",
+ "journal": "Quarterly Journal of Economics",
+ "year": "2001年",
+ "doi": "10.1162/003355301753265561",
+ "cat": "お金・市場",
+ "body": "## 結論\n\nマンションを売るとき、買った値段より安くしか売れそうにない人は、強気の値段を付ける。予想される損の25〜35%を、売り出し価格に上乗せしていた。その分、売れるまでに時間がかかり、売れずに終わる人も多い。値下がりした街で取引が止まる理由の一つが、この「損をしたくない」という気持ちだ。\n\n米国ボストンの中心部で、1990〜1997年に売り出された約5,800件を調べた、行動経済学の代表的な研究だ。自分で住んでいた人だけでなく、投資のために持っていた人にも、同じ傾向が見られた。\n\n## 論文の背景\n\n著者は、ジェネソブ氏（ヘブライ大学）とメイヤー氏（ペンシルベニア大学ウォートン校）。経済学で最も権威のある雑誌の一つ、Quarterly Journal of Economicsに2001年に載った。\n\n### 実験室の外でも本当か\n\nもとになったのは、心理学者のカーネマンとトヴェルスキーが1979年に発表したプロスペクト理論だ。人は、手元の額そのものではなく、何かの基準と比べて得か損かで物事を感じる。そして、同じ額なら、得のうれしさより損の痛みのほうが大きい。\n\nただ、証拠の多くは実験だった。参加者に本当に損をさせる実験は、なかなかできない。大きなお金がかかり、何度も取引するプロがいる市場なら、こんな癖は消えるはずだ、という反論もあった。実際の市場での証拠は、株の売り買いを調べたものが少しあるだけだった。\n\n住宅は、確かめるのにちょうどよい。人生でいちばん大きな買い物なのに、売り買いするのは慣れない個人で、値段は自分で決める。買ったときの値段も、はっきり記録に残っている。\n\n### 値段が下がると、なぜ取引まで消えるのか\n\nもう1つの出発点は、不動産のなぞだ。ふつうの市場なら、値段が下がれば買い手が集まり、取引は続く。住宅では逆に、値段が下がると取引まで減る。米国でも英国でもフランスでもそうだ。それまでの説明は、お金の都合だった。値下がりで手元に残る額が減ると、次の家の頭金が払えないので、売るに売れない。著者も1997年の論文でこれを確かめている。だが、2000年の原稿によれば、それで説明できるのは、売れ残りの長さなどの動きの2割もなかった。残りは何なのか。\n\n## 問いとデータ\n\n問いは、買ったときの値段が、売るときの値段の付け方を変えるかどうか。理屈の上では、過去にいくら払ったかは、いまの家の値打ちに関係がない。\n\nボストンの中心部のマンションは、1982年から1989年までに約170%値上がりし、その後の4年で40%以上値下がりした。底だった1992年には、新しく売り出された部屋の値段は、売れそうな値段を平均で35%も上回り、180日以内に売れたのは3割に届かなかった。\n\n使ったのは、この地域のほとんどの売り物が載る、不動産業者向けの情報だ。売れた部屋だけでなく、売れずに引っ込めた部屋も入っている。これに、市の税金の資料と、1982年からの売買の記録を合わせ、前にいくらで買ったかと、残っているローンの額を調べた。全部で5,792件。55%の売り手は、買った値段より安くしか売れない見込みだった。\n\n## 分析の方法\n\nまず、広さや場所などから、その部屋がいまいくらで売れそうかを計算する。買った値段のほうが高ければ、その差が「見込まれる損」になる。次に、同じくらいの値打ちの部屋で、見込まれる損の大きい売り手ほど売り出し価格が高いかを見る。ローンの残りが多くて売りにくい人の影響は、別に差し引いた。\n\n難しいのは、買った値段が高かった理由だ。前の持ち主に高く買わされただけかもしれないし、写真や数字に出ない良さ、たとえば明るさや眺めがあるのかもしれない。良い部屋なら、高く売り出すのは当たり前だ。この2つは分けられない。そこで著者は、上乗せを大きめに見積もる計算と、小さめに見積もる計算の両方を行い、本当の値はその間にあるとした。結果がいつも「25〜35%」のように幅で書かれるのは、このためだ。\n\n## 明らかになったこと\n\n### 損の4分の1から3分の1を、買い手に求める\n\n見込まれる損が10%増えると、売り出し価格は2.5〜3.5%高くなる。たとえば、1億円で買った部屋がいまは8,000万円でしか売れないとする。損は2,000万円なので、損のない隣の人が同じ部屋を売り出すより、500万〜700万円ほど高く付ける計算だ。\n\n損が大きくなるほど、上乗せの増え方はゆるやかになった。最初の100万円の損は痛いが、1,000万円の損が1,100万円になっても、痛みはそれほど増えない。プロスペクト理論が言うとおりの形だ。\n\nお金に困っているから、ではない。ローンの残りが家の値打ちの半分より少ない、余裕のある人だけで調べても、上乗せはほとんど同じだった。損を認めたくない気持ちは、お金の都合とは別に働いている。\n\n### 投資家も同じ癖を持つ。ただし半分\n\n売り手の約4割は、自分では住まない投資家だ。上乗せは、住んでいた人で損の50%、投資家で24%。住んでいた人のほうが2倍ほど強い。思い出のある家を損して手放すほうがつらいのかもしれない、と著者は書く。\n\nそれでも、投資家も損の4分の1近くを上乗せしていた。ただ、大きな損になると、投資家のほうが早く気持ちを切り替えるようだ。数字に現れない部屋の良さを考えに入れると、投資家の上乗せは統計でははっきりしなくなる。\n\n### 高く付けた分だけ、少し高く売れ、長く残る\n\n売り出し価格は、希望にすぎない。では、実際にいくらで売れたのか。損を抱えた売り手は、損の3〜18%分だけ高く売れていた。大きめの見積もりでははっきり差があるが、小さめの見積もりでは差は見分けられない。\n\n代わりに、時間がかかる。見込まれる損が10%あると、ある週に売れる見込みは3〜6%下がる。その分だけ、長く待つことになる。\n\n売れた人と、あきらめて引っ込めた人を比べると、引っ込めた人のほうが上乗せが大きい（損の45%と27%）。損の痛みに敏感な人ほど、市場から出ていく。値下がりの時期に取引が減るのは、こういう人が増えるからでもある。\n\n## 結果の確かさ\n\n### 強いところと弱いところ\n\n売れなかった部屋まで追った資料は、当時ほかになかった。売れた部屋だけを見ていれば、強気の人は最初から数に入らず、この癖は小さく見えたはずだ。\n\n弱いところは、答えが幅でしか出ないことだ。とくに、実際に売れた値段への影響は、0に近いかもしれない。原因をもっとはっきりさせる別の計算では、結果がばらつき、条件によっては関係が見えなくなった。この表は2000年の原稿にはあるが、雑誌の版では、注で触れるだけになっている。\n\n場所も限られている。1つの街の中心部で、収入の高い若い持ち主が多く、値段は大きく上がって大きく下がった。落ち着いた街でも同じ強さで出るとは限らない。\n\n### 2000年の原稿と雑誌の版\n\nこの記事は、大学が公開している2000年3月の原稿を最後まで読み、数字を2001年の雑誌の版と照らして書いた。中心の数字は同じだ。値上がり幅のように、2つで違うところは雑誌の版に合わせた。原稿の結びにだけ、日本の話が出てくる。銀行の不良債権を処理しても、売り手が損を嫌がるなら、不動産の取引はすぐには戻らないだろう、という見立てだ。\n\n### その後の研究\n\n20年ほどあとに、デンマークの全国の記録を使った研究が、2022年のAmerican Economic Reviewに載った。買った値段をわずかに上回る値段で売れた家が、不自然に多く集まっていた。損の重さは、得の約2.5倍と見積もられている。会社が売り買いする、ビルなどの事業用の不動産でも同じ癖が見つかった。2011年の米国の研究で、慣れた大きな投資家も、ほかの買い手と同じかそれ以上に損を嫌がっていた。ただし、市場全体の値段や取引の波には、あまり響いていなかったという。どちらも要旨で確かめた。\n\n### 日本ではどうか\n\n日本の住宅で、買った値段が売り出し価格を引き上げるかを確かめた研究は、探した範囲では見つからなかった。売り出し価格と実際に売れた値段の違いを調べたものはあるが、売り手がいくらで買ったかまでは扱っていない。\n\n## 実務への示唆\n\n売る側なら、値段を決める前に、買ったときの値段をいったん忘れて、同じような部屋がいまいくらで売れているかだけを見る。高く付けても、売れる値段はわずかしか上がらず、待つ時間は確実に延びる。\n\n買う側なら、相手がいつ、いくらで買ったかを調べる値打ちがある。高い時期に買った人は、理屈の通らない値段にこだわりやすい。同じ条件なら、安い時期に買った人のほうが話が早い。\n\n市場を見る人は、売り出し価格の平均をそのまま信じないほうがよい。値下がりの初めは、値段より先に、取引の数が減る。\n\n**補足**：〈Claudeの考え（論文には書かれていない）〉ホテルの売買でも、同じことが起きていると思う。高い値段で買ったホテルを、いまの市場の値段で手放すと、帳簿に損が出る。担当者は「もう少し待てば戻る」と言いたくなる。待つ間の修繕費や借入の利息は、損として目に見えにくい。だから、売るかどうかを決める場では、「いま持っていないとしたら、この値段で買うか」と聞き直すとよい。買わないと思うなら、買ったときの値段に引っぱられているだけかもしれない。",
+ "en": {
+  "level": 1,
+  "headline": "Home sellers hate a loss. They ask for more and wait longer",
+  "body": "## Conclusion\n\nSome people must sell a home for less than they paid. They ask for a high price. They add 25% to 35% of the expected loss to the asking price.{{マンションを売るとき、買った値段より安くしか売れそうにない人は、強気の値段を付ける。予想される損の25〜35%を、売り出し価格に上乗せしていた。}} So it takes longer to sell, and many never sell. When prices fall, sales in a city almost stop. This wish not to lose is one of the reasons.{{その分、売れるまでに時間がかかり、売れずに終わる人も多い。値下がりした街で取引が止まる理由の一つが、この「損をしたくない」という気持ちだ。}}\n\nThe study used about 5,800 listings in central Boston from 1990 to 1997. It is a classic of behavioral economics. People who lived in the home did this. Investors did it too, but less.{{米国ボストンの中心部で、1990〜1997年に売り出された約5,800件を調べた、行動経済学の代表的な研究だ。自分で住んでいた人だけでなく、投資のために持っていた人にも、同じ傾向が見られた。}}\n\n## Background of the paper\n\nThe authors are David Genesove of the Hebrew University and Christopher Mayer of the Wharton School. The paper came out in 2001 in the Quarterly Journal of Economics, a top journal.{{著者は、ジェネソブ氏（ヘブライ大学）とメイヤー氏（ペンシルベニア大学ウォートン校）。経済学で最も権威のある雑誌の一つ、Quarterly Journal of Economicsに2001年に載った。}}\n\n### Is it true outside the lab?\n\nThe base is prospect theory. The psychologists Daniel Kahneman and Amos Tversky published it in 1979. People do not feel the amount itself. They compare it with some starting point and see a gain or a loss. And a loss hurts more than an equal gain pleases.{{もとになったのは、心理学者のカーネマンとトヴェルスキーが1979年に発表したプロスペクト理論だ。人は、手元の額そのものではなく、何かの基準と比べて得か損かで物事を感じる。そして、同じ額なら、得のうれしさより損の痛みのほうが大きい。}}\n\nBut most of the evidence came from experiments. It is hard to make people really lose money in a lab. Some also said that the habit would disappear with big money and professional traders. In real markets, there were only a few studies, and they were on stocks.{{ただ、証拠の多くは実験だった。参加者に本当に損をさせる実験は、なかなかできない。大きなお金がかかり、何度も取引するプロがいる市場なら、こんな癖は消えるはずだ、という反論もあった。実際の市場での証拠は、株の売り買いを調べたものが少しあるだけだった。}}\n\nHomes are a good place to test this. A home is the largest purchase in life. But ordinary people buy and sell it, and they set the price themselves. The price they paid is also on record.{{住宅は、確かめるのにちょうどよい。人生でいちばん大きな買い物なのに、売り買いするのは慣れない個人で、値段は自分で決める。買ったときの値段も、はっきり記録に残っている。}}\n\n### Why do sales disappear when prices fall?\n\nAnother starting point is a puzzle in real estate. In a normal market, buyers come when prices fall, and trade goes on. For homes, trade also falls. This happens in the United States, Britain and France.{{もう1つの出発点は、不動産のなぞだ。ふつうの市場なら、値段が下がれば買い手が集まり、取引は続く。住宅では逆に、値段が下がると取引まで減る。米国でも英国でもフランスでもそうだ。}} The old answer was about cash. After prices fall, the owner has little money left for the next home, so he cannot sell. The authors showed this in 1997. But the 2000 draft says that it explained less than 20% of the changes, such as how long homes stayed unsold. What was the rest?{{それまでの説明は、お金の都合だった。値下がりで手元に残る額が減ると、次の家の頭金が払えないので、売るに売れない。著者も1997年の論文でこれを確かめている。だが、2000年の原稿によれば、それで説明できるのは、売れ残りの長さなどの動きの2割もなかった。残りは何なのか。}}\n\n## Question and data\n\nThe question is simple. Does the price you paid change the price you ask? In theory, the old price has nothing to do with the value today.{{問いは、買ったときの値段が、売るときの値段の付け方を変えるかどうか。理屈の上では、過去にいくら払ったかは、いまの家の値打ちに関係がない。}}\n\nIn central Boston, apartment prices rose by about 170% from 1982 to 1989. Then they fell by more than 40% in four years. In 1992, at the bottom, new listings asked for 35% more than the price they could expect. Fewer than 30% were sold within 180 days.{{ボストンの中心部のマンションは、1982年から1989年までに約170%値上がりし、その後の4年で40%以上値下がりした。底だった1992年には、新しく売り出された部屋の値段は、売れそうな値段を平均で35%も上回り、180日以内に売れたのは3割に届かなかった。}}\n\nThe data comes from a listing service for real estate agents. It covers most homes for sale in the area. It includes homes that never sold. The authors added the city's tax data and sales records from 1982. So they knew the old price and the loan. There are 5,792 listings. In 55% of them, the seller expected to get less than the old price.{{使ったのは、この地域のほとんどの売り物が載る、不動産業者向けの情報だ。売れた部屋だけでなく、売れずに引っ込めた部屋も入っている。これに、市の税金の資料と、1982年からの売買の記録を合わせ、前にいくらで買ったかと、残っているローンの額を調べた。全部で5,792件。55%の売り手は、買った値段より安くしか売れない見込みだった。}}\n\n## Method\n\nFirst, the authors worked out the price each home could expect now, from its size, place and so on. If the old price was higher, the gap is the expected loss. Then they compared homes of similar value. Did sellers with larger losses ask for more? They removed the effect of large loans separately.{{まず、広さや場所などから、その部屋がいまいくらで売れそうかを計算する。買った値段のほうが高ければ、その差が「見込まれる損」になる。次に、同じくらいの値打ちの部屋で、見込まれる損の大きい売り手ほど売り出し価格が高いかを見る。ローンの残りが多くて売りにくい人の影響は、別に差し引いた。}}\n\nThere is one difficult point. Why was the old price high? Perhaps the owner simply paid too much. Or perhaps the home has something good that the data does not show, such as light or a view. If it is a better home, a high price is natural.{{難しいのは、買った値段が高かった理由だ。前の持ち主に高く買わされただけかもしれないし、写真や数字に出ない良さ、たとえば明るさや眺めがあるのかもしれない。良い部屋なら、高く売り出すのは当たり前だ。}} The two cannot be separated. So the authors made two calculations, one that is too high and one that is too low. The true number is between them. This is why the results have a range, such as 25% to 35%.{{この2つは分けられない。そこで著者は、上乗せを大きめに見積もる計算と、小さめに見積もる計算の両方を行い、本当の値はその間にあるとした。結果がいつも「25〜35%」のように幅で書かれるのは、このためだ。}}\n\n## Findings\n\n### Asking buyers to pay for part of the loss\n\nWhen the expected loss grows by 10%, the asking price goes up by 2.5% to 3.5%. Imagine a home bought for 100 million yen. Now it can sell for only 80 million. The loss is 20 million. This owner asks for about 5 to 7 million yen more than a neighbor without a loss.{{見込まれる損が10%増えると、売り出し価格は2.5〜3.5%高くなる。たとえば、1億円で買った部屋がいまは8,000万円でしか売れないとする。損は2,000万円なので、損のない隣の人が同じ部屋を売り出すより、500万〜700万円ほど高く付ける計算だ。}}\n\nAs the loss gets larger, the extra price grows more slowly. The first million yen of loss hurts. But a loss of 11 million does not hurt much more than 10 million. This is the shape that prospect theory predicts.{{損が大きくなるほど、上乗せの増え方はゆるやかになった。最初の100万円の損は痛いが、1,000万円の損が1,100万円になっても、痛みはそれほど増えない。プロスペクト理論が言うとおりの形だ。}}\n\nMoney trouble is not the reason. The authors looked only at owners with small loans, less than half of the home's value. The extra price was almost the same. The wish to avoid a loss works apart from cash problems.{{お金に困っているから、ではない。ローンの残りが家の値打ちの半分より少ない、余裕のある人だけで調べても、上乗せはほとんど同じだった。損を認めたくない気持ちは、お金の都合とは別に働いている。}}\n\n### Investors have the same habit, but half as strong\n\nAbout 40% of the owners were investors who did not live there. People living in the home added 50% of the loss. Investors added 24%. So the habit was about twice as strong for people who lived there. The authors say that losing on your own home may hurt more.{{売り手の約4割は、自分では住まない投資家だ。上乗せは、住んでいた人で損の50%、投資家で24%。住んでいた人のほうが2倍ほど強い。思い出のある家を損して手放すほうがつらいのかもしれない、と著者は書く。}}\n\nStill, investors also added almost a quarter of the loss. When the loss is large, they seem to give up sooner. With hidden qualities of the home taken into account, the number for investors is no longer clear.{{それでも、投資家も損の4分の1近くを上乗せしていた。ただ、大きな損になると、投資家のほうが早く気持ちを切り替えるようだ。数字に現れない部屋の良さを考えに入れると、投資家の上乗せは統計でははっきりしなくなる。}}\n\n### A slightly higher price, and a longer wait\n\nThe asking price is only a wish. So what did they get in the end? Sellers with a loss received 3% to 18% of the loss as extra. In the high estimate, the gap is clear. In the low estimate, we cannot tell it from zero.{{売り出し価格は、希望にすぎない。では、実際にいくらで売れたのか。損を抱えた売り手は、損の3〜18%分だけ高く売れていた。大きめの見積もりでははっきり差があるが、小さめの見積もりでは差は見分けられない。}}\n\nThey pay with time instead. With an expected loss of 10%, the chance of a sale in any week falls by 3% to 6%. So they wait longer.{{代わりに、時間がかかる。見込まれる損が10%あると、ある週に売れる見込みは3〜6%下がる。その分だけ、長く待つことになる。}}\n\nThe authors compared sellers who sold and those who gave up. Those who gave up had asked for more, 45% of the loss against 27%. People who feel the pain most leave the market. This is one reason why trade falls when prices fall.{{売れた人と、あきらめて引っ込めた人を比べると、引っ込めた人のほうが上乗せが大きい（損の45%と27%）。損の痛みに敏感な人ほど、市場から出ていく。値下がりの時期に取引が減るのは、こういう人が増えるからでもある。}}\n\n## How sure are the results?\n\n### Strong and weak points\n\nAt that time, no other study followed homes that did not sell. With only sold homes, the most stubborn sellers would be missing. The habit would look smaller.{{売れなかった部屋まで追った資料は、当時ほかになかった。売れた部屋だけを見ていれば、強気の人は最初から数に入らず、この癖は小さく見えたはずだ。}}\n\nThe weak point is that the answer is only a range. The effect on the final price may be close to zero. The authors also tried another method to make the cause clearer. The results moved a lot, and in one case the link was gone. That table is in the 2000 draft. The journal version only mentions it in a note.{{弱いところは、答えが幅でしか出ないことだ。とくに、実際に売れた値段への影響は、0に近いかもしれない。原因をもっとはっきりさせる別の計算では、結果がばらつき、条件によっては関係が見えなくなった。この表は2000年の原稿にはあるが、雑誌の版では、注で触れるだけになっている。}}\n\nThe place is also limited. It is the center of one city, with many young owners on high incomes. Prices rose and fell sharply. In a calm city, the habit may be weaker.{{場所も限られている。1つの街の中心部で、収入の高い若い持ち主が多く、値段は大きく上がって大きく下がった。落ち着いた街でも同じ強さで出るとは限らない。}}\n\n### The 2000 draft and the journal version\n\nFor this article, we read the whole draft of March 2000, which a university has made public. We checked the numbers with the journal version of 2001. The main numbers are the same. Where they differ, we used the journal. Only the draft talks about Japan at the end. It says that cleaning up bad loans at banks is not enough. If sellers hate losses, trade in real estate will not come back soon.{{この記事は、大学が公開している2000年3月の原稿を最後まで読み、数字を2001年の雑誌の版と照らして書いた。中心の数字は同じだ。値上がり幅のように、2つで違うところは雑誌の版に合わせた。原稿の結びにだけ、日本の話が出てくる。銀行の不良債権を処理しても、売り手が損を嫌がるなら、不動産の取引はすぐには戻らないだろう、という見立てだ。}}\n\n### Later research\n\nAbout 20 years later, a study used records from all of Denmark. It came out in the American Economic Review in 2022. An unusual number of homes sold just above the old price. The study says that a loss weighs about 2.5 times as much as a gain.{{20年ほどあとに、デンマークの全国の記録を使った研究が、2022年のAmerican Economic Reviewに載った。買った値段をわずかに上回る値段で売れた家が、不自然に多く集まっていた。損の重さは、得の約2.5倍と見積もられている。}} The same habit was found in commercial real estate, such as office buildings. In a U.S. study of 2011, experienced investors hated losses at least as much as others. But it had little effect on the waves of the whole market. We checked both studies by their summaries.{{会社が売り買いする、ビルなどの事業用の不動産でも同じ癖が見つかった。2011年の米国の研究で、慣れた大きな投資家も、ほかの買い手と同じかそれ以上に損を嫌がっていた。ただし、市場全体の値段や取引の波には、あまり響いていなかったという。どちらも要旨で確かめた。}}\n\n### What about Japan?\n\nWe found no study that tests this with homes in Japan. Some studies compare asking prices with final prices. But they do not look at what the seller paid.{{日本の住宅で、買った値段が売り出し価格を引き上げるかを確かめた研究は、探した範囲では見つからなかった。売り出し価格と実際に売れた値段の違いを調べたものはあるが、売り手がいくらで買ったかまでは扱っていない。}}\n\n## Lessons for work\n\nIf you sell, forget the price you paid for a moment. Look only at the price of similar homes today. A high asking price raises the final price only a little. But the wait gets longer.{{売る側なら、値段を決める前に、買ったときの値段をいったん忘れて、同じような部屋がいまいくらで売れているかだけを見る。高く付けても、売れる値段はわずかしか上がらず、待つ時間は確実に延びる。}}\n\nIf you buy, find out when the seller bought and at what price. People who bought at the top may hold on to a price that makes no sense. With the same conditions, talk to people who bought when prices were low.{{買う側なら、相手がいつ、いくらで買ったかを調べる値打ちがある。高い時期に買った人は、理屈の通らない値段にこだわりやすい。同じ条件なら、安い時期に買った人のほうが話が早い。}}\n\nIf you watch the market, do not simply trust the average asking price. When prices begin to fall, the number of sales falls first.{{市場を見る人は、売り出し価格の平均をそのまま信じないほうがよい。値下がりの初めは、値段より先に、取引の数が減る。}}\n\n**Note**: 〈Claude's view (not in the paper)〉I think the same thing happens with hotels. Suppose a company paid a high price for a hotel. If it sells at today's price, a loss appears in the books. People will say, wait a little and the price will come back. The cost of repairs and interest during the wait is harder to see.{{ホテルの売買でも、同じことが起きていると思う。高い値段で買ったホテルを、いまの市場の値段で手放すと、帳簿に損が出る。担当者は「もう少し待てば戻る」と言いたくなる。待つ間の修繕費や借入の利息は、損として目に見えにくい。}} So when you decide whether to sell, ask a different question. If we did not own it, would we buy it at this price? If the answer is no, the old price may be pulling you.{{だから、売るかどうかを決める場では、「いま持っていないとしたら、この値段で買うか」と聞き直すとよい。買わないと思うなら、買ったときの値段に引っぱられているだけかもしれない。}}"
+ },
+ "charts": [
+  {
+   "after": {
+    "ja": "売り手の約4割は、自分では住まない投資家だ。",
+    "en": "About 40% of the owners were investors who did not live there."
+   },
+   "plain": true,
+   "title": {
+    "ja": "損のうち、どれだけを売り出し価格に上乗せしたか",
+    "en": "How much of the loss sellers added to the asking price"
+   },
+   "unit": {
+    "ja": "見込まれる損に対する%（大きめの見積もり）",
+    "en": "% of the expected loss (high estimate)"
+   },
+   "series": [
+    {
+     "ja": "上乗せ",
+     "en": "Added"
+    }
+   ],
+   "groups": [
+    {
+     "label": {
+      "ja": "住んでいた人",
+      "en": "Lived there"
+     },
+     "values": [
+      50
+     ]
+    },
+    {
+     "label": {
+      "ja": "投資家",
+      "en": "Investors"
+     },
+     "values": [
+      24
+     ]
+    },
+    {
+     "label": {
+      "ja": "売れずに引っ込めた人",
+      "en": "Gave up"
+     },
+     "values": [
+      45
+     ]
+    },
+    {
+     "label": {
+      "ja": "売れた人",
+      "en": "Sold"
+     },
+     "values": [
+      27
+     ]
+    }
+   ],
+   "source": {
+    "ja": "論文の、住む人と投資家の比較、売れた人と売れなかった人の比較の表から作成",
+    "en": "Made for this article from two tables in the paper"
+   }
+  },
+  {
+   "after": {
+    "ja": "売り出し価格は、希望にすぎない。",
+    "en": "The asking price is only a wish."
+   },
+   "type": "table",
+   "title": {
+    "ja": "損を抱えた売り手に起きること",
+    "en": "What happens to sellers with a loss"
+   },
+   "cols": [
+    {
+     "ja": "小さめの見積もり",
+     "en": "Low estimate"
+    },
+    {
+     "ja": "大きめの見積もり",
+     "en": "High estimate"
+    }
+   ],
+   "rows": [
+    {
+     "ja": "売り出し価格の上乗せ（損に対して）",
+     "en": "Added to the asking price (of the loss)",
+     "cells": [
+      {
+       "ja": "25%",
+       "en": "25%"
+      },
+      {
+       "ja": "35%",
+       "en": "35%"
+      }
+     ]
+    },
+    {
+     "ja": "売れた値段の上乗せ（損に対して）",
+     "en": "Added to the final price (of the loss)",
+     "cells": [
+      {
+       "ja": "3%（はっきりしない）",
+       "en": "3% (not clear)"
+      },
+      {
+       "ja": "18%",
+       "en": "18%"
+      }
+     ]
+    },
+    {
+     "ja": "1週間に売れる見込み（損が10%のとき）",
+     "en": "Chance of sale in a week (loss of 10%)",
+     "cells": [
+      {
+       "ja": "3%減",
+       "en": "3% lower"
+      },
+      {
+       "ja": "6%減",
+       "en": "6% lower"
+      }
+     ]
+    }
+   ],
+   "source": {
+    "ja": "論文をもとに作成",
+    "en": "Made for this article from the paper"
+   }
+  }
+ ],
+ "paper": {
+  "title": "Loss Aversion and Seller Behavior: Evidence from the Housing Market",
+  "info": [
+   [
+    "著者",
+    "David Genesove（ヘブライ大学）、Christopher Mayer（ペンシルベニア大学ウォートン校）"
+   ],
+   [
+    "雑誌",
+    "Quarterly Journal of Economics 116巻4号、1233〜1260ページ（査読あり）"
+   ],
+   [
+    "発表",
+    "2001年11月"
+   ],
+   [
+    "読んだ版",
+    "ウォートン校の不動産センターが公開している2000年3月1日の原稿の全文。主な数字と結びは、コロンビア大学が公開している雑誌の版と照らした"
+   ],
+   [
+    "資金",
+    "イスラエルのモーリス・ファルク経済研究所（雑誌の版の記載）"
+   ],
+   [
+    "利害関係",
+    "記載は見当たらない"
+   ],
+   [
+    "ライセンス",
+    "著作権は出版社にある。図は論文の数字から作った。"
+   ]
+  ],
+  "links": [
+   [
+    "論文（DOI）",
+    "https://doi.org/10.1162/003355301753265561"
+   ],
+   [
+    "読んだ原稿（PDF、2000年3月）",
+    "https://realestate.wharton.upenn.edu/wp-content/uploads/2017/03/323.pdf"
+   ],
+   [
+    "デンマークの研究（2022年）",
+    "https://www.aeaweb.org/doi/10.1257/aer.20191766"
+   ],
+   [
+    "事業用の不動産の研究（2011年、MITの保管庫）",
+    "https://dspace.mit.edu/handle/1721.1/77150"
+   ]
+  ]
+ }
+}
