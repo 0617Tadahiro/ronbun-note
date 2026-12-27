@@ -1,0 +1,196 @@
+{
+ "id": "2026-12-28-hotel-entry-location",
+ "week": "2026-12-28",
+ "headline": "安いホテルは格上の隣に建ちたがり、格上は安いホテル街を避ける　テキサスの570軒",
+ "summary": "1990年代に開業した570軒の立地を分析。どのホテルも上位ブランドの多い場所に集まるが、上位ブランドは手ごろなブランドの多い場所を避けていた。",
+ "fields": [
+  "ホテル経営",
+  "経営戦略と競争"
+ ],
+ "kind": "有名な論文",
+ "journal": "Strategic Management Journal",
+ "year": "2004年",
+ "doi": "10.1002/smj.403",
+ "cat": "ホテル・観光",
+ "body": "## 結論\n\n新しいホテルは、どこに建つのか。米国テキサス州で1990年代に開業した570軒を調べると、どのホテルも、上位ブランドのホテルが多い場所に集まっていた。安いホテルほど、格上の隣に建ちたがる。一方、上位ブランドのホテルは、手ごろなブランドのホテルが多い場所を避けていた。自分が集めた客や評判に、ただ乗りされるのを嫌うからだ、と著者は読む。\n\nただし、この論文が見たのは「どこを選んだか」だけだ。ただ乗りが本当に起きているか、選んだ場所でもうかったかは、直接は測っていない。\n\n## 論文の背景\n\n著者は、カルニンズ氏（当時は南カリフォルニア大学）とチャン氏（当時はペンシルベニア大学）。経営戦略の代表的な査読誌、Strategic Management Journalに2004年に載った。2人は2001年にも、同じテキサスのホテルで、集まることと売上の関係を調べている。\n\n### 集まると、客は増える\n\n車の販売店や飲食店は、同じ場所に固まることが多い。競争相手の隣など避けたいはずなのに、なぜか。客は、見比べられる場所に行きたいからだ。1軒ずつ離れているより、並んでいるほうが、全体で呼べる客が増える。ホテルも同じで、着いてみたら古かった、うるさかった、高かった、ということがある。近くにほかのホテルがあれば、客は安心して来られる。\n\n### だが、得をする量は同じではない\n\nこれまでの理論は、集まればみんなが同じように得をすると考えていた。2000年に、別の研究者たちが、工場の立地を調べて、それに疑問を出した。技術や働き手の面で強い会社は、周りに真似されて損をするので、固まる場所を避けるというのだ。\n\n著者は、この考えをホテルに持ち込んだ。違いは、来る側だけでなく、すでにそこにいる側の強さも分けて見たことだ。強い相手の隣なら、強いホテルも行くのではないか。避けるのは、弱い相手の隣だけではないか。\n\n### 安いホテルが、格上の隣で得るもの\n\nブランドには、宣伝と検査で積み上げた、客を呼ぶ力がある。1990年に、ホリデイ・インは1軒あたり1万9,000ドル以上を宣伝に使い、ハワード・ジョンソンは9,000ドルだった。安いホテルは、その力のおこぼれにあずかれる。著者が安いホテルの支配人たちに聞いた話も入っている。格上のホテルが満室なら、あふれた客が流れてくる。名の通ったホテルが近くにあると、治安の良い場所だと思ってもらえる。まわりに何もない土地でも、隣に行けばレストランや売店がある。\n\n**用語**：〈スピルオーバー（こぼれ出る利益）〉ある会社がお金をかけて作った良さ（技術、評判、客を呼ぶ力など）が、頼んでもいないのに、近くのほかの会社にも及ぶこと。受け取る側は得をするが、作った側にお金は入らない。\n\n## 問いとデータ\n\n問いは2つ。新しいホテルは、すでにホテルの多い場所を選ぶのか。それは、来るホテルの格と、そこにいるホテルの格の組み合わせで変わるのか。\n\nテキサス州の税の役所が持つ、州内すべてのホテルの記録を使う。開業と廃業の日、持ち主の名前と本拠地、ブランド、住所が分かる。1992〜1999年に、すでにホテルを持っている人が新しく開いた570軒を取り出した。初めてホテルを開いた人は入っていない。\n\nホテルは3つに分ける。上位ブランドが296軒、手ごろなブランドが161軒、ブランドなしが113軒。線引きは、米国自動車協会の格付けの平均が2.5つ星より上か下かだ。上位のいちばん下がコンフォート・イン、手ごろのいちばん上がラマダになる。だから、ここでの「上位」は高級ホテルという意味ではない。ごくふつうのチェーンも入っている。\n\n場所の単位は郵便番号の区域で、州内に候補が378ある。選ばれた場所には、開業の2年前に、平均で5.6軒のホテルがあった。\n\n## 分析の方法\n\n570軒が、378の区域のうちどこを選んだかを見る。選ばれた区域には何が多く、選ばれなかった区域には何が少なかったかを比べれば、何が引き付け、何が遠ざけたかが分かる。\n\nもちろん、にぎやかな街には、もともとホテルが集まりやすい。そこで、人口、住民の所得、店と飲食店の数、その増え方を計算に入れた。持ち主の本拠地や、ほかに持つホテルからの遠さも入れている。目の届く範囲に建てたがるからだ。\n\n## 明らかになったこと\n\n### ひとまとめに数えると、本当の姿が見えない\n\nまず、近くのホテルを格で分けずに数えた。すると、手ごろなブランドとブランドなしのホテルは、ホテルの多い場所を選ぶ傾向があった。上位ブランドには、その傾向が見えない。強い者は群れない、という2000年の工場の研究と同じ形だ。\n\nところが、近くのホテルを3つの格に分けて数えると、見え方が変わる。上位ブランドのホテルは、同じ上位ブランドが多い場所には集まり、手ごろなブランドが多い場所は避けていた。2つが打ち消し合って、何もないように見えていただけだった。\n\n### 引き付けるのは、いつも上位ブランド\n\n表の数字を読みかえると、こうなる。区域に上位ブランドのホテルが1軒多いと、上位ブランドの新しいホテルから見た選ばれやすさは約22%上がる。手ごろなブランドから見ると約14%、ブランドなしから見ると約25%上がる。逆に、手ごろなブランドが1軒多いと、上位ブランドからの選ばれやすさは約14%下がる。\n\n意外だったのは、安いホテルどうしは引き合わなかったことだ。手ごろなブランドも、ブランドなしのホテルも、自分と同じ種類が多い場所をとくに選んではいない。見比べられるから客が集まる、というだけなら、同じ種類の隣でもよいはずだ。著者はここから、ホテルでは、隣からこぼれてくる利益のほうが大事なのだろうと考える。\n\n持ち主の都合も大きい。どの種類のホテルも、持ち主の本拠地や、すでに持っているホテルの近くを選ぶ。同じチェーンのホテルがある区域は、客を食い合うので避けられていた。\n\n### ほかの説明では、つじつまが合わない\n\n著者は、別の説明を5つ並べて、結果と見比べている。競争を避けているだけなら、上位どうしが集まるはずがない。格の違いを目立たせたいのなら、上位は安いホテルの隣を選ぶはずだ。客層がまったく別なら、安いホテルが上位の隣に行く理由も、上位が避ける理由もない。場所そのものが良いだけなら、どのホテルも、ホテルの多い場所を同じように好むはずだ。残る1つは、種類の違うホテルどうしが助け合うという説明で、これも、上位が上位に集まることと合わない。\n\n## 結果の確かさ\n\n### 強いところと弱いところ\n\n州のすべてのホテルの記録を使い、確かめ方も多い。格の代わりに部屋数で分けても、同じ形になった。100室を超える大きなホテルは、小さなホテルの多い場所を強く避け、大きなホテルの多い場所を選ぶ。観光名所のような郡ごとの良さを差し引いても、線引きの位置を変えても、結果は変わらなかったという。\n\nいちばんの弱点は、こぼれ出る利益そのものを見ていないことだ。場所の選び方から、理由を推し量っている。同じ区域の中の細かい事情、たとえば高速道路の出口や、土地の値段、建ててよい建物の決まりは入っていない。上位ブランドが、安いホテル街を避けたのではなく、そこに広い土地がなかっただけかもしれない。\n\n### 本文と表で、合わない所がある\n\n著者は、上位ブランドは店や飲食店が増えている街を選ぶのに、安いホテルはそうした伸びる街を先取りしない、と書いている。だが表では、手ごろなブランドも、飲食店が増えている区域を選ぶ傾向がはっきり出ている。店の増え方では差が見えないので、「安いホテルは伸びる街を見ていない」とまでは言えない。\n\n調べた期間も、要旨では1992〜2000年、本文では1992〜1999年となっている。この記事は本文に合わせた。\n\n### では、もうかったのか\n\nその答えに近い研究が、翌年の2005年に、別の3人からAcademy of Management Journalに出ている。米国のホテル1万4,995軒を調べたものだ（要旨で確認）。安いホテルは、質の高いホテルの近くにいると、自分ではお金をかけなくても得をする。質の高いホテルは、安いホテルが多い場所にいると成績が落ちる。新しいホテルの場所の選び方は、この損得とよく合っている。\n\n一方、2025年のベネチアの研究では、近くに競争相手が多いホテルほど、立地の良さを値段に乗せにくかった。集まる良さと取り合いの苦しさのどちらが勝つかは、街や時代で変わる。テキサスの1990年代には、ネットで値段を見比べる客はほとんどいなかった、という違いもある。\n\n### 日本ではどうか\n\n日本で、新しいホテルが場所を選ぶときに、近くのホテルの格がどう効くかを調べた研究は、探した範囲では見つからなかった。\n\n## 実務への示唆\n\n著者の助言は、強いホテルに向けたものだ。安いホテルのいない場所を選んでも、あとから隣に建たれるのは止められない。それなら、こぼれる利益を自分で受け取る仕組みを作る。例に挙がるのはマリオットだ。旗艦のマリオットのそばに、手ごろなコートヤードやフェアフィールド・インを自分で並べ、あふれた客をよそに渡さない。\n\nショッピングモールでは、客を呼ぶ大きな店の家賃が安くなっている。周りの店のために客を連れてくる分を、家賃で返してもらっている形だ。自治体が大きな会社に税の優遇をするのも、あとから来る会社まで見込んでいるからだという。強いホテルも、開発する側や自治体に、同じ交渉ができる。\n\n著者は、こうした動きがくり返されるとも書く。強いホテルが新しい場所を開き、安いホテルが集まり、強いホテルにとって魅力が薄れ、また別の場所へ行く。自分の街が今どの段階にいるのかを考える助けになる。\n\n**補足**：〈Claudeの考え（論文には書かれていない）〉用地を探すとき、「近くに競合が何軒あるか」という表をよく作る。この論文に従うなら、軒数の横に格の列を足したい。同じ5軒でも、自分より上が5軒なのか、下が5軒なのかで、意味が反対になる。ただ、いまは客が予約サイトで先に値段を見比べる。治安の目印や、満室であふれた客といった、この論文の頃のこぼれ方は、弱くなっていると思う。代わりに、地図の画面で並んで表示されることが、新しい「隣」になっているのかもしれない。",
+ "en": {
+  "level": 1,
+  "headline": "Cheap hotels want a better neighbor. Better hotels avoid cheap areas",
+  "body": "## Conclusion\n\nWhere do new hotels go? A study looked at 570 hotels that opened in Texas in the 1990s. All types chose places with many hotels of the better brands. Cheaper hotels also want a better hotel next door.{{新しいホテルは、どこに建つのか。米国テキサス州で1990年代に開業した570軒を調べると、どのホテルも、上位ブランドのホテルが多い場所に集まっていた。安いホテルほど、格上の隣に建ちたがる。}} But hotels of the better brands stayed away from places with many budget brand hotels. The authors read it this way. They do not want others to use their guests and good name for free.{{一方、上位ブランドのホテルは、手ごろなブランドのホテルが多い場所を避けていた。自分が集めた客や評判に、ただ乗りされるのを嫌うからだ、と著者は読む。}}\n\nBut this paper looks only at the choice of place. It does not directly measure if others really get something for free. It also does not show if the hotels made money there.{{ただし、この論文が見たのは「どこを選んだか」だけだ。ただ乗りが本当に起きているか、選んだ場所でもうかったかは、直接は測っていない。}}\n\n## Background of the paper\n\nThe authors are Arturs Kalnins, then at the University of Southern California, and Wilbur Chung, then at the University of Pennsylvania. It came out in 2004 in the Strategic Management Journal, a leading journal with peer review. In 2001, they also studied Texas hotels, looking at groups of hotels and their sales.{{著者は、カルニンズ氏（当時は南カリフォルニア大学）とチャン氏（当時はペンシルベニア大学）。経営戦略の代表的な査読誌、Strategic Management Journalに2004年に載った。2人は2001年にも、同じテキサスのホテルで、集まることと売上の関係を調べている。}}\n\n### A group brings more guests\n\nCar dealers and restaurants often stand together. Why do they choose to be next to a rival? Guests like to compare. Shops in a row bring more people in total than shops far apart. Hotels are the same. A hotel may turn out to be old, noisy or too expensive. If there are others nearby, guests can come without worry.{{車の販売店や飲食店は、同じ場所に固まることが多い。競争相手の隣など避けたいはずなのに、なぜか。客は、見比べられる場所に行きたいからだ。1軒ずつ離れているより、並んでいるほうが、全体で呼べる客が増える。ホテルも同じで、着いてみたら古かった、うるさかった、高かった、ということがある。近くにほかのホテルがあれば、客は安心して来られる。}}\n\n### But not everyone gains the same\n\nEarlier theory said that all members of a group gain in the same way. In 2000, other researchers looked at factories and raised a doubt. Strong firms have better technology and workers. Others nearby can copy them. So strong firms avoid such places.{{これまでの理論は、集まればみんなが同じように得をすると考えていた。2000年に、別の研究者たちが、工場の立地を調べて、それに疑問を出した。技術や働き手の面で強い会社は、周りに真似されて損をするので、固まる場所を避けるというのだ。}}\n\nThe authors brought this idea to hotels. What is new is that they looked at both sides, the hotel that comes and the hotels already there. A strong hotel may still go next to strong ones. Perhaps it avoids only weak neighbors.{{著者は、この考えをホテルに持ち込んだ。違いは、来る側だけでなく、すでにそこにいる側の強さも分けて見たことだ。強い相手の隣なら、強いホテルも行くのではないか。避けるのは、弱い相手の隣だけではないか。}}\n\n### What a cheap hotel gets from a better neighbor\n\nA brand has the power to bring guests. It builds this with advertising and checks. In 1990, Holiday Inn spent more than 19,000 dollars per hotel on advertising. Howard Johnson spent 9,000. A cheap hotel nearby can share the benefit.{{ブランドには、宣伝と検査で積み上げた、客を呼ぶ力がある。1990年に、ホリデイ・インは1軒あたり1万9,000ドル以上を宣伝に使い、ハワード・ジョンソンは9,000ドルだった。安いホテルは、その力のおこぼれにあずかれる。}} The authors also talked with managers of cheap hotels. When the better hotel is full, its extra guests come to them. A famous name nearby tells people that the area is safe. Even in an empty place, guests can use the restaurant and shop next door.{{著者が安いホテルの支配人たちに聞いた話も入っている。格上のホテルが満室なら、あふれた客が流れてくる。名の通ったホテルが近くにあると、治安の良い場所だと思ってもらえる。まわりに何もない土地でも、隣に行けばレストランや売店がある。}}\n\n**Term**: 〈Spillover〉One firm pays to build something good, such as technology, a good name or the power to bring guests. Without any deal, firms nearby also benefit. The receiver gains, but the maker is not paid.{{ある会社がお金をかけて作った良さ（技術、評判、客を呼ぶ力など）が、頼んでもいないのに、近くのほかの会社にも及ぶこと。受け取る側は得をするが、作った側にお金は入らない。}}\n\n## Question and data\n\nThere are two questions. Do new hotels choose places that already have many hotels? Does it depend on the class of the new hotel and the class of the hotels there?{{問いは2つ。新しいホテルは、すでにホテルの多い場所を選ぶのか。それは、来るホテルの格と、そこにいるホテルの格の組み合わせで変わるのか。}}\n\nThe data comes from the tax office of Texas. It covers all hotels in the state. It shows the opening and closing dates, the owner, the brand and the address. The authors took 570 hotels that opened from 1992 to 1999. All the owners already had a hotel. First-time owners are not included.{{テキサス州の税の役所が持つ、州内すべてのホテルの記録を使う。開業と廃業の日、持ち主の名前と本拠地、ブランド、住所が分かる。1992〜1999年に、すでにホテルを持っている人が新しく開いた570軒を取り出した。初めてホテルを開いた人は入っていない。}}\n\nHotels are in three groups. There are 296 of better brands, 161 of budget brands, and 113 with no brand. The line is an average of 2.5 stars in the guide of the American Automobile Association. The lowest of the better brands is Comfort Inn. The highest of the budget brands is Ramada. So better does not mean luxury here. Ordinary chains are included.{{ホテルは3つに分ける。上位ブランドが296軒、手ごろなブランドが161軒、ブランドなしが113軒。線引きは、米国自動車協会の格付けの平均が2.5つ星より上か下かだ。上位のいちばん下がコンフォート・イン、手ごろのいちばん上がラマダになる。だから、ここでの「上位」は高級ホテルという意味ではない。ごくふつうのチェーンも入っている。}}\n\nA place means one postal code area. There were 378 possible areas in the state. The chosen areas had 5.6 hotels on average, two years before the opening.{{場所の単位は郵便番号の区域で、州内に候補が378ある。選ばれた場所には、開業の2年前に、平均で5.6軒のホテルがあった。}}\n\n## Method\n\nThe study looks at which of the 378 areas each of the 570 hotels chose. We can compare the chosen areas with the others. This shows what pulled hotels in and what pushed them away.{{570軒が、378の区域のうちどこを選んだかを見る。選ばれた区域には何が多く、選ばれなかった区域には何が少なかったかを比べれば、何が引き付け、何が遠ざけたかが分かる。}}\n\nOf course, busy towns attract hotels anyway. So the authors added the population, income, and the number and growth of shops and restaurants. They also added the distance from the owner's head office and from the owner's other hotels. Owners like to build where they can keep an eye on things.{{もちろん、にぎやかな街には、もともとホテルが集まりやすい。そこで、人口、住民の所得、店と飲食店の数、その増え方を計算に入れた。持ち主の本拠地や、ほかに持つホテルからの遠さも入れている。目の届く範囲に建てたがるからだ。}}\n\n## Findings\n\n### Counting all hotels together hides the truth\n\nFirst, the authors counted nearby hotels without classes. Budget brands and hotels with no brand tended to choose places with many hotels. Better brands did not. This is the same as the 2000 study of factories. The strong do not join a group.{{まず、近くのホテルを格で分けずに数えた。すると、手ごろなブランドとブランドなしのホテルは、ホテルの多い場所を選ぶ傾向があった。上位ブランドには、その傾向が見えない。強い者は群れない、という2000年の工場の研究と同じ形だ。}}\n\nThen they counted the three classes separately, and the picture changed. Better brands did gather where there were many others like them. They avoided places with many budget brands. The two had cancelled each other, so nothing could be seen before.{{ところが、近くのホテルを3つの格に分けて数えると、見え方が変わる。上位ブランドのホテルは、同じ上位ブランドが多い場所には集まり、手ごろなブランドが多い場所は避けていた。2つが打ち消し合って、何もないように見えていただけだった。}}\n\n### The better brands always attract\n\nWe can put the table into simple words. Suppose that an area has one more better-brand hotel. For a new hotel of a better brand, the area becomes about 22% more likely to be chosen. For a budget brand, it is about 14%, and for a hotel with no brand, about 25%. But one more budget brand hotel makes a better brand about 14% less likely to choose it.{{表の数字を読みかえると、こうなる。区域に上位ブランドのホテルが1軒多いと、上位ブランドの新しいホテルから見た選ばれやすさは約22%上がる。手ごろなブランドから見ると約14%、ブランドなしから見ると約25%上がる。逆に、手ごろなブランドが1軒多いと、上位ブランドからの選ばれやすさは約14%下がる。}}\n\nOne result was a surprise. Cheap hotels did not attract each other. Neither budget brands nor hotels with no brand chose places with many of their own kind. If guests come only to compare, any neighbor should do. So the authors think that, for hotels, the benefit from a better neighbor matters more.{{意外だったのは、安いホテルどうしは引き合わなかったことだ。手ごろなブランドも、ブランドなしのホテルも、自分と同じ種類が多い場所をとくに選んではいない。見比べられるから客が集まる、というだけなら、同じ種類の隣でもよいはずだ。著者はここから、ホテルでは、隣からこぼれてくる利益のほうが大事なのだろうと考える。}}\n\nThe owner's situation also matters a lot. All types chose places near the owner's head office or other hotels. Areas with a hotel of the same chain were avoided, because the two would take each other's guests.{{持ち主の都合も大きい。どの種類のホテルも、持ち主の本拠地や、すでに持っているホテルの近くを選ぶ。同じチェーンのホテルがある区域は、客を食い合うので避けられていた。}}\n\n### Other stories do not fit\n\nThe authors list five other stories and compare them with the results. If hotels only avoid rivals, better brands would not gather. If they want to look better by contrast, they would choose cheap neighbors. If their guests are totally different, cheap hotels have no reason to go near them, and they have no reason to run away. If the place itself is good, all hotels would like the same busy areas.{{著者は、別の説明を5つ並べて、結果と見比べている。競争を避けているだけなら、上位どうしが集まるはずがない。格の違いを目立たせたいのなら、上位は安いホテルの隣を選ぶはずだ。客層がまったく別なら、安いホテルが上位の隣に行く理由も、上位が避ける理由もない。場所そのものが良いだけなら、どのホテルも、ホテルの多い場所を同じように好むはずだ。}} The last story is that different types help each other. This also does not fit, because better brands gather with better brands.{{残る1つは、種類の違うホテルどうしが助け合うという説明で、これも、上位が上位に集まることと合わない。}}\n\n## How sure are the results?\n\n### Strong and weak points\n\nThe study uses records of all hotels in the state, and it has many checks. The authors also used the number of rooms, not the brand. The shape was the same. Large hotels, with about 100 rooms or more, strongly avoided places with many small ones and chose places with large ones. They removed the good points of each county, such as tourist spots. They moved the line between classes. The results did not change.{{州のすべてのホテルの記録を使い、確かめ方も多い。格の代わりに部屋数で分けても、同じ形になった。100室を超える大きなホテルは、小さなホテルの多い場所を強く避け、大きなホテルの多い場所を選ぶ。観光名所のような郡ごとの良さを差し引いても、線引きの位置を変えても、結果は変わらなかったという。}}\n\nThe largest weak point is that spillover itself is not measured. The authors guess the reason from the choice of place. Small details inside an area are also missing. Examples are highway exits, land prices and building rules. Perhaps better brands did not avoid cheap areas. There may have been no large land there.{{いちばんの弱点は、こぼれ出る利益そのものを見ていないことだ。場所の選び方から、理由を推し量っている。同じ区域の中の細かい事情、たとえば高速道路の出口や、土地の値段、建ててよい建物の決まりは入っていない。上位ブランドが、安いホテル街を避けたのではなく、そこに広い土地がなかっただけかもしれない。}}\n\n### Where the text and the table do not match\n\nThe authors write that better brands choose towns where shops and restaurants are growing, and that cheap hotels do not. But in the table, budget brands also clearly choose areas with more and more restaurants. With shops, there is no clear link. So we cannot say that cheap hotels do not look at growing towns.{{著者は、上位ブランドは店や飲食店が増えている街を選ぶのに、安いホテルはそうした伸びる街を先取りしない、と書いている。だが表では、手ごろなブランドも、飲食店が増えている区域を選ぶ傾向がはっきり出ている。店の増え方では差が見えないので、「安いホテルは伸びる街を見ていない」とまでは言えない。}}\n\nThe period also differs. The summary says 1992 to 2000, and the text says 1992 to 1999. This article follows the text.{{調べた期間も、要旨では1992〜2000年、本文では1992〜1999年となっている。この記事は本文に合わせた。}}\n\n### So did they make money?\n\nA study close to this question came out one year later, in 2005. Three other researchers published it in the Academy of Management Journal, with 14,995 U.S. hotels. We checked its summary. Cheap hotels near high-quality hotels gain, even without spending more. High-quality hotels do worse when many cheap hotels are around.{{その答えに近い研究が、翌年の2005年に、別の3人からAcademy of Management Journalに出ている。米国のホテル1万4,995軒を調べたものだ（要旨で確認）。安いホテルは、質の高いホテルの近くにいると、自分ではお金をかけなくても得をする。質の高いホテルは、安いホテルが多い場所にいると成績が落ちる。}} The way new hotels chose their places fits this well.{{新しいホテルの場所の選び方は、この損得とよく合っている。}}\n\nBut a 2025 study of Venice found that hotels with more rivals nearby earned less from a good location. The good side and the bad side of a group change with the city and the time. Also, in Texas in the 1990s, hardly anyone compared prices on the internet.{{一方、2025年のベネチアの研究では、近くに競争相手が多いホテルほど、立地の良さを値段に乗せにくかった。集まる良さと取り合いの苦しさのどちらが勝つかは、街や時代で変わる。テキサスの1990年代には、ネットで値段を見比べる客はほとんどいなかった、という違いもある。}}\n\n### What about Japan?\n\nWe found no study on how the class of nearby hotels affects where new hotels open in Japan.{{日本で、新しいホテルが場所を選ぶときに、近くのホテルの格がどう効くかを調べた研究は、探した範囲では見つからなかった。}}\n\n## Lessons for work\n\nThe advice is for strong hotels. You can choose a place with no cheap hotels. But you cannot stop them from coming later. So build a way to keep the benefit yourself. The example is Marriott. Near its main hotel, it puts its own cheaper brands, Courtyard and Fairfield Inn. Extra guests stay inside the group.{{著者の助言は、強いホテルに向けたものだ。安いホテルのいない場所を選んでも、あとから隣に建たれるのは止められない。それなら、こぼれる利益を自分で受け取る仕組みを作る。例に挙がるのはマリオットだ。旗艦のマリオットのそばに、手ごろなコートヤードやフェアフィールド・インを自分で並べ、あふれた客をよそに渡さない。}}\n\nIn shopping malls, the large famous stores pay lower rent. They bring guests for the other shops, and the low rent pays them back. Local governments give tax cuts to strong firms, because other firms will follow. Strong hotels can make the same case to developers and governments.{{ショッピングモールでは、客を呼ぶ大きな店の家賃が安くなっている。周りの店のために客を連れてくる分を、家賃で返してもらっている形だ。自治体が大きな会社に税の優遇をするのも、あとから来る会社まで見込んでいるからだという。強いホテルも、開発する側や自治体に、同じ交渉ができる。}}\n\nThe authors also describe a cycle. A strong hotel opens a new place. Cheap hotels gather. The place becomes less attractive for strong hotels, so the next one goes somewhere else. This helps you ask which step your town is at.{{著者は、こうした動きがくり返されるとも書く。強いホテルが新しい場所を開き、安いホテルが集まり、強いホテルにとって魅力が薄れ、また別の場所へ行く。自分の街が今どの段階にいるのかを考える助けになる。}}\n\n**Note**: 〈Claude's view (not in the paper)〉When people look for hotel land, they often make a list of rivals nearby. This paper suggests one more column, for the class. Five better hotels and five cheaper hotels have opposite meanings.{{用地を探すとき、「近くに競合が何軒あるか」という表をよく作る。この論文に従うなら、軒数の横に格の列を足したい。同じ5軒でも、自分より上が5軒なのか、下が5軒なのかで、意味が反対になる。}} But today, guests compare prices on booking sites first. The old benefits, such as a sign of a safe area or guests from a full hotel, are probably weaker. Now, being side by side on a map screen may be the new way to be neighbors.{{ただ、いまは客が予約サイトで先に値段を見比べる。治安の目印や、満室であふれた客といった、この論文の頃のこぼれ方は、弱くなっていると思う。代わりに、地図の画面で並んで表示されることが、新しい「隣」になっているのかもしれない。}}"
+ },
+ "charts": [
+  {
+   "after": {
+    "ja": "表の数字を読みかえると、こうなる。",
+    "en": "We can put the table into simple words."
+   },
+   "type": "table",
+   "title": {
+    "ja": "区域にホテルが1軒多いと、新しいホテルから選ばれやすくなるか",
+    "en": "Does one more hotel make an area more likely to be chosen?"
+   },
+   "cols": [
+    {
+     "ja": "上位ブランドが1軒多い",
+     "en": "One more better brand"
+    },
+    {
+     "ja": "手ごろなブランドが1軒多い",
+     "en": "One more budget brand"
+    },
+    {
+     "ja": "ブランドなしが1軒多い",
+     "en": "One more with no brand"
+    }
+   ],
+   "rows": [
+    {
+     "ja": "上位ブランドの新しいホテル",
+     "en": "New better-brand hotel",
+     "cells": [
+      {
+       "ja": "約22%上がる",
+       "en": "About 22% up"
+      },
+      {
+       "ja": "約14%下がる",
+       "en": "About 14% down"
+      },
+      {
+       "ja": "差は見えない",
+       "en": "Not clear"
+      }
+     ]
+    },
+    {
+     "ja": "手ごろなブランドの新しいホテル",
+     "en": "New budget-brand hotel",
+     "cells": [
+      {
+       "ja": "約14%上がる",
+       "en": "About 14% up"
+      },
+      {
+       "ja": "差は見えない",
+       "en": "Not clear"
+      },
+      {
+       "ja": "差は見えない",
+       "en": "Not clear"
+      }
+     ]
+    },
+    {
+     "ja": "ブランドなしの新しいホテル",
+     "en": "New hotel with no brand",
+     "cells": [
+      {
+       "ja": "約25%上がる",
+       "en": "About 25% up"
+      },
+      {
+       "ja": "差は見えない",
+       "en": "Not clear"
+      },
+      {
+       "ja": "差は見えない",
+       "en": "Not clear"
+      }
+     ]
+    }
+   ],
+   "source": {
+    "ja": "論文の表3の係数から計算。ほかの区域と比べた選ばれやすさ（オッズ）の変化",
+    "en": "Worked out from Table 3. Change in the odds of being chosen over other areas"
+   }
+  },
+  {
+   "after": {
+    "ja": "著者は、こうした動きがくり返されるとも書く。",
+    "en": "The authors also describe a cycle."
+   },
+   "type": "flow",
+   "title": {
+    "ja": "ホテルの集まり方のくり返し",
+    "en": "The cycle of hotel places"
+   },
+   "cols": [
+    {
+     "head": {
+      "ja": "場所の移り変わり",
+      "en": "How a place changes"
+     },
+     "steps": [
+      {
+       "ja": "上位ブランドのホテルが、新しい場所に建つ",
+       "en": "A better-brand hotel opens in a new place"
+      },
+      {
+       "ja": "同じ上位ブランドも、安いホテルも集まる",
+       "en": "Other better brands and cheap hotels come"
+      },
+      {
+       "ja": "安いホテルが増え、上位ブランドには魅力が薄れる",
+       "en": "More cheap hotels make it less attractive"
+      },
+      {
+       "ja": "次の上位ブランドは、別の新しい場所を選ぶ",
+       "en": "The next better-brand hotel chooses a new place"
+      }
+     ]
+    }
+   ],
+   "source": {
+    "ja": "論文の結びの説明をもとに作成",
+    "en": "Made for this article from the paper's conclusion"
+   }
+  }
+ ],
+ "paper": {
+  "title": "Resource-seeking agglomeration: a study of market entry in the lodging industry",
+  "info": [
+   [
+    "著者",
+    "Arturs Kalnins（南カリフォルニア大学）、Wilbur Chung（ペンシルベニア大学）。所属は発表時"
+   ],
+   [
+    "雑誌",
+    "Strategic Management Journal 25巻7号、689〜699ページ（査読あり）"
+   ],
+   [
+    "発表",
+    "2004年7月"
+   ],
+   [
+    "読んだ版",
+    "コーネル大学の保管庫が無料で公開している著者の原稿の全文と表。雑誌の組版とは照らしていない"
+   ],
+   [
+    "資金",
+    "記載なし"
+   ],
+   [
+    "利害関係",
+    "記載なし"
+   ],
+   [
+    "ライセンス",
+    "著作権は出版社にある。図は論文の数字から作った。"
+   ]
+  ],
+  "links": [
+   [
+    "論文（DOI）",
+    "https://doi.org/10.1002/smj.403"
+   ],
+   [
+    "読んだ全文（PDF、コーネル大学）",
+    "https://ecommons.cornell.edu/bitstream/1813/71524/1/Kalnins12_Resource_Seeking_Agglomeration.pdf"
+   ],
+   [
+    "もうけを調べた2005年の研究（要旨）",
+    "https://scholarship.richmond.edu/management-faculty-publications/83"
+   ]
+  ]
+ }
+}
