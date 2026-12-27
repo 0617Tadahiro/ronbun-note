@@ -1,6 +1,18 @@
 {
  "books": [
   {
+   "title": "The Routledge Handbook of Hotel Chain Management",
+   "author": "マヤ・イワノワ、スタニスラフ・イワノフ、ビンセント・P・マグニーニ 編（Maya Ivanova, Stanislav Ivanov, Vincent P. Magnini）",
+   "biblio": "原著 2016年／邦訳なし（見つからなかった）",
+   "about": "ホテルチェーンの理論、広げ方、戦略と運営、加盟する1軒ずつのホテルから見た利点と負担を、分野ごとの研究者が解説した582ページの専門書。",
+   "links": [
+    {
+     "id": "2026-12-27-hotel-brand-value-uk",
+     "why": "論文が引用している本。著者のホダリ氏は、この本で運営委託契約の章を書いている。"
+    }
+   ]
+  },
+  {
    "title": "ハーバードのフランチャイズ組織論",
    "author": "ジェフリー・L・ブラダック",
    "biblio": "原著 Franchise Organizations 1998年／邦訳あり（文眞堂、2006年）",
