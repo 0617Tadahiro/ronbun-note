@@ -1,0 +1,201 @@
+{
+ "id": "2026-12-27-drip-pricing-stubhub",
+ "week": "2026-12-27",
+ "headline": "手数料を最後に見せると、売上は21%増えた　慣れた客も引っかかる",
+ "summary": "米国のチケット売買サイトが、数百万人をくじで分けて実験。買う人が14%増え、しかも高い席を選んだ。米国はその後、この見せ方をホテルとチケットで禁じた。",
+ "fields": [
+  "マーケティングと消費者",
+  "ビジネスに使える心理学"
+ ],
+ "kind": "有名な論文",
+ "journal": "Marketing Science",
+ "year": "2021年",
+ "doi": "10.1287/mksc.2020.1261",
+ "cat": "心理・消費者",
+ "body": "## 結論\n\nチケットの売買サイトが、15%の手数料をいつ見せるかを変えてみた。最初から込みで見せる場合と、支払いの直前で足す場合だ。あとから足すほうが、売上は約21%多かった。買う人が14%増えただけではない。買った人が、より高い席を選ぶようにもなっていた。手数料があると知っているはずの常連でも、効果は残った。つまり、慣れれば気づく、というものではない。米国ではその後、この見せ方がホテルとイベントのチケットで禁じられた。\n\n## 論文の背景\n\n著者は、ブレイク氏（イーベイの研究部門）、モシャリー氏（シカゴ大学）、スウィーニー氏（インスタカート）、タデリス氏（カリフォルニア大学バークレー校）。マーケティングの一流誌、Marketing Scienceの2021年7・8月号に、査読を経て載った。舞台はStubHub。行けなくなった人などがチケットを売り、ほかの人が買う、米国の大手サイトだ。当時はイーベイの子会社だった。会社の中のデータを使えたからこそできた研究だが、会社に近い人が書いている点は頭に置いて読みたい。\n\n### 店の棚では分かっていた\n\n教科書の客は、手数料も税金も全部足してから決める。本物の客はそうではない。2009年の有名な研究では、スーパーの棚の値札に、レジで足される7.35%の税を書き加えただけで、売上が8%減った。ただ、ネットの買い物でも同じかどうかは、意見が分かれていた。ドイツの映画館で3万4,000人を調べた研究では、あとから足すと買い始める人は増えるが、支払いの所でやめる人も増え、差し引きは変わらなかった。ネットなら「戻る」を押すだけでやめられるから、というのがその説明だった。\n\nこの論文は、2つの点で新しい。数百万人という規模で確かめたこと。そして、買うかどうかだけでなく「何を買うか」まで変わることを示したことだ。\n\n**用語**：〈ドリップ・プライシング〉最初に安い値段を見せ、買い手が手続きを進めるにつれて、必ずかかる手数料を少しずつ足していく売り方。日本の消費者庁も、買い手を惑わせる画面の作りの1つとして挙げている。\n\n## 問いとデータ\n\n問いは4つ。手数料を遅く見せると、買う人は増えるのか。選ぶ席は変わるのか。何度も使えば慣れるのか。チケットを売る側は、どう動くのか。StubHubは2014年1月から、手数料込みの値段を最初から見せていた。2015年8月19日から31日まで、米国の利用者の半分だけに、手数料を最後の画面で足す形を見せた。買い手の手数料は、チケットの値段の15%と送料だ。\n\nどちらを見るかは、パソコンや電話のブラウザごとに、くじで決めた。訪れた人は数百万人。会社の秘密を守るため、論文は人数や売上の実額を出さず、2つの組の差を%で示している。\n\n## 分析の方法\n\nくじで分けたので、2つの組の違いは、手数料を見せる場所だけだ。売る人は相手がどちらの組かを知らず、値段を変えることもできない。だから、2つの組の売上や買った割合をそのまま比べればよい。\n\n難しいのは「より高い席を選ぶようになったか」だ。遅く見せる組には、ふだんなら買わない人まで入ってくる。そういう人は安い席を選びがちなので、平均の値段は下がるはずだ。それでも平均が上がったなら、もともと買う人が高い席に移った分は、見た目の差より大きいことになる。著者はこの考えで、少なくともこれだけ、という控えめな数字を出した。\n\n確かめのために、2012年に行った別の実験も使った。プロサッカーの99試合のうち33試合だけを、込みの値段で見せたものだ。こちらは人ではなく試合をくじで分けたので、途中で電話からパソコンに替えても、見え方は変わらない。\n\n## 明らかになったこと\n\n### 買う人が増え、しかも高い席を買う\n\n手数料を最後に見せた組では、10日間の売上が20.64%多かった。1度でも買った人の割合は14.1%高い。買った人だけを比べても、使った金額は5.42%多い。席の数はわずかに少ないので、1席あたりの値段が上がっている。選んだ列を見ると、A〜D列という最前列の近くが多くなっていた。\n\n15%の手数料は、高い席ほど額が大きい。100ドルの席なら15ドル、300ドルの席なら45ドル。それが隠れていると、良い席に上げるときの追加の負担まで軽く見える。だから、買う人が増えるだけでなく、選ぶものも変わる。売上が増えた分の、少なくとも28%はこの効果だった。\n\n### 最後に気づいても、引き返す人は少ない\n\n画面ごとに見ると、何が起きたかがよく分かる。遅く見せる組は、チケットを選んで次へ進む割合が約19%高い。最後の画面で手数料を見ると、買う割合は約45%低くなる。やめる人は確かに増えた。それでも、最初に入ってくる人が多かった分のほうが大きい。\n\n最後まで来て戻り、席を選び直した人は、遅く見せる組でも4人に1人に届かない。戻った人は、選び直した席の手数料をまた自分で計算しなければならない。遅く見せる組には、席の詳しい画面を何度も行き来する人が多かった。著者は、隠すことが見比べるのを面倒にしている、とみる。\n\n### 常連でも、15%多く使う\n\n実験の前に10回以上訪れていた常連では、売上の差は15.09%。初めての人の21.52%より小さいが、消えてはいない。実験のあと、サイト全体が「最後に見せる」形に変わった。すでに10日間それを経験した人と、初めて経験する人を3か月追うと、使う額に差はなかった。1度痛い目を見ても、次に賢くなるわけではなかった。\n\n2012年のサッカーの実験でも、込みの値段の試合は買われる割合が約12%低かった。このときのサイトは、ふだんから最後に見せる形だった。もとの形がどちらでも、同じ向きの結果が出たことになる。\n\n### 売る側も変わった\n\nサイト全体が切り替わると、売りに出る席は、前のほうの良い席が増えた。高い席が売れやすくなったからだろう。値段の付け方も変わり、最後が「.00」か「.99」の、きりのよい値段が約5ポイント増えた。買い手の目に入るのが、手数料を足す前の値段になったからだ。\n\n## 結果の確かさ\n\n### 強いところと弱いところ\n\n数百万人をくじで分け、本物のお金の動きを見ている。3年離れた、分け方の違う2つの実験が同じ答えを出した。証拠としてはかなり強い。弱い点もある。2012年の実験は99試合だけで、統計の基準にはわずかに届いていない。同じ人が別の機械で見たときに、違う組に入ることも防げない。それに、1つのサイトの、たまにしか買わない品の話だ。毎週買う日用品では、慣れがもっと効くかもしれない。\n\n見せ方で会社の売上は増えたが、買い手が得をしたのか損をしたのかを、論文は計算していない。買う気のなかった値段を払った人がいる一方で、良い席が増えて満足した人もいるかもしれない。\n\n### 米国では、この売り方が禁じられた\n\n米国の連邦取引委員会は、2025年5月12日から、イベントのチケットとホテルなどの短い宿泊について、必ずかかる手数料を含む総額を最初からはっきり示すよう求めている。手数料を取ること自体は禁じていない。そして2026年4月、委員会は、規則が始まった直後の3日間に総額を示していなかったとして、ほかでもないStubHubが1,000万ドルを払って返金に充てることで合意したと発表した。\n\n### 日本ではどうか\n\n消費者庁が2026年に公表した調査では、1,600人に動画サービスの申し込み画面を見せて試した。300円の管理費を最後まで伏せた画面では、その額を正しく答えられた人は34.8%で、伏せない画面の56.0%より少なかった。ただし、費用を答えられたのは申し込んだ人だけで、最後まで伏せた組では23人しかいない。申し込む人がはっきり増えたとは言えなかった。日本の客に対して売上がどれだけ動くかは、まだ分かっていない。\n\n## 実務への示唆\n\n売る側にとって、この結果は誘惑でもある。見せる順番を変えるだけで、売上が2割動く。だが、それは買い手の勘違いから来ている部分が大きい。規制が入れば、その分は消える。論文は、不動産、車、大学の学費のように、めったに買わず、買い手が相場を知らないものほど、この効果が大きいだろうとも書いている。\n\n自分だけが正直に込みの値段を出すと、比べる画面では高く見えて不利になる。StubHub自身が、込みの表示を1年半続けたあと、もとに戻した。1社の良心に任せるのは難しく、全員が同じ形で出すという決まりがいる、という話でもある。\n\n**補足**：〈Claudeの考え（論文には書かれていない）〉ホテルでは、宿泊税、入湯税、サービス料、リゾートフィーがこの話にあたる。予約サイトの一覧で税やサービス料を除いた値段を出していると、最後の画面で驚かせることになる。予約の画面で最後にやめた人の割合を、込みの表示と別の表示で比べてみると、自分の宿での大きさが分かる。売上の2割は大きいが、この論文は実験のあとの口コミや苦情を見ていない。泊まりに来て顔を合わせる商売では、「聞いていなかった」という一言の値段は、チケットのサイトより高いと思う。",
+ "en": {
+  "level": 1,
+  "headline": "Showing the fee last raised sales by 21%, and regular users were caught too",
+  "body": "## Conclusion\n\nA ticket site tested when to show its 15% fee. One group saw prices with the fee from the start. The other saw it added just before paying. The second way brought in about 21% more sales.{{チケットの売買サイトが、15%の手数料をいつ見せるかを変えてみた。最初から込みで見せる場合と、支払いの直前で足す場合だ。あとから足すほうが、売上は約21%多かった。}} It was not only that 14% more people bought. Those who bought also picked more expensive seats.{{買う人が14%増えただけではない。買った人が、より高い席を選ぶようにもなっていた。}} The effect stayed even among regular users, who should know about the fee. People do not simply get used to it. Later, the United States banned this practice for hotels and event tickets.{{手数料があると知っているはずの常連でも、効果は残った。つまり、慣れれば気づく、というものではない。米国ではその後、この見せ方がホテルとイベントのチケットで禁じられた。}}\n\n## Background of the paper\n\nThe authors are Tom Blake of eBay's research team and Sarah Moshary of the University of Chicago. Kane Sweeney of Instacart and Steve Tadelis of the University of California, Berkeley wrote it with them. It came out in Marketing Science in 2021 after peer review.{{著者は、ブレイク氏（イーベイの研究部門）、モシャリー氏（シカゴ大学）、スウィーニー氏（インスタカート）、タデリス氏（カリフォルニア大学バークレー校）。マーケティングの一流誌、Marketing Scienceの2021年7・8月号に、査読を経て載った。}} The place is StubHub, a large U.S. site where people resell tickets. eBay owned it at that time. The study was possible because the authors could use data from inside. Keep in mind that some of them worked close to the company.{{舞台はStubHub。行けなくなった人などがチケットを売り、ほかの人が買う、米国の大手サイトだ。当時はイーベイの子会社だった。会社の中のデータを使えたからこそできた研究だが、会社に近い人が書いている点は頭に置いて読みたい。}}\n\n### It was known from shop shelves\n\nIn textbooks, shoppers add up every fee and tax before they decide. Real shoppers do not. A famous study from 2009 added the 7.35% tax to price tags in a supermarket. Sales fell by 8%.{{教科書の客は、手数料も税金も全部足してから決める。本物の客はそうではない。2009年の有名な研究では、スーパーの棚の値札に、レジで足される7.35%の税を書き加えただけで、売上が8%減った。}} But experts did not agree about online shopping. One study looked at 34,000 customers of a German cinema. With a late fee, more people started to buy, but more people quit at the end. The total did not change. The reason given was that online shoppers can simply press the back button.{{ただ、ネットの買い物でも同じかどうかは、意見が分かれていた。ドイツの映画館で3万4,000人を調べた研究では、あとから足すと買い始める人は増えるが、支払いの所でやめる人も増え、差し引きは変わらなかった。ネットなら「戻る」を押すだけでやめられるから、というのがその説明だった。}}\n\nThis paper is new in two ways. It used millions of people. It also showed that late fees change not only whether people buy, but what they buy.{{この論文は、2つの点で新しい。数百万人という規模で確かめたこと。そして、買うかどうかだけでなく「何を買うか」まで変わることを示したことだ。}}\n\n**Term**: 〈Drip pricing〉A way of selling that shows a low price first. Required fees are added bit by bit as the buyer goes on. Japan's consumer agency lists it among web designs that can mislead buyers.{{最初に安い値段を見せ、買い手が手続きを進めるにつれて、必ずかかる手数料を少しずつ足していく売り方。日本の消費者庁も、買い手を惑わせる画面の作りの1つとして挙げている。}}\n\n## Question and data\n\nThere are four questions. Do more people buy when the fee comes late? Do they pick different seats? Do they learn with time? And how do the sellers react?{{問いは4つ。手数料を遅く見せると、買う人は増えるのか。選ぶ席は変わるのか。何度も使えば慣れるのか。チケットを売る側は、どう動くのか。}} Since January 2014, StubHub had shown full prices from the start. From August 19 to 31, 2015, half of U.S. visitors saw something different. For them, the fee appeared only on the last screen. Buyers pay 15% of the ticket price plus shipping.{{StubHubは2014年1月から、手数料込みの値段を最初から見せていた。2015年8月19日から31日まで、米国の利用者の半分だけに、手数料を最後の画面で足す形を見せた。買い手の手数料は、チケットの値段の15%と送料だ。}}\n\nA lottery for each browser decided who saw what. Several million people visited. To protect company secrets, the paper does not give real sales. It shows only the gap between the two groups in percent.{{どちらを見るかは、パソコンや電話のブラウザごとに、くじで決めた。訪れた人は数百万人。会社の秘密を守るため、論文は人数や売上の実額を出さず、2つの組の差を%で示している。}}\n\n## Method\n\nThe lottery made the two groups the same except for the fee screen. Sellers did not know which group a buyer was in, and could not charge different prices. So the authors could simply compare the two groups.{{くじで分けたので、2つの組の違いは、手数料を見せる場所だけだ。売る人は相手がどちらの組かを知らず、値段を変えることもできない。だから、2つの組の売上や買った割合をそのまま比べればよい。}}\n\nThe harder question is whether people moved to better seats. The late-fee group includes people who would not buy otherwise. They tend to choose cheap seats, so the average price should fall. If the average rises anyway, the real move to better seats must be larger than it looks. So the authors give a careful number, a smallest possible effect.{{難しいのは「より高い席を選ぶようになったか」だ。遅く見せる組には、ふだんなら買わない人まで入ってくる。そういう人は安い席を選びがちなので、平均の値段は下がるはずだ。それでも平均が上がったなら、もともと買う人が高い席に移った分は、見た目の差より大きいことになる。著者はこの考えで、少なくともこれだけ、という控えめな数字を出した。}}\n\nThey also used an older test from 2012. Of 99 professional soccer games, 33 showed full prices. Here, the lottery was for games, not people. So a person who moved from phone to computer saw the same thing.{{確かめのために、2012年に行った別の実験も使った。プロサッカーの99試合のうち33試合だけを、込みの値段で見せたものだ。こちらは人ではなく試合をくじで分けたので、途中で電話からパソコンに替えても、見え方は変わらない。}}\n\n## Findings\n\n### More buyers, and better seats\n\nIn the late-fee group, sales over 10 days were 20.64% higher. The share of people who bought at least once was 14.1% higher.{{手数料を最後に見せた組では、10日間の売上が20.64%多かった。1度でも買った人の割合は14.1%高い。}} Among buyers alone, they spent 5.42% more. They bought slightly fewer seats, so the price per seat went up. They also chose more seats in rows A to D, close to the stage.{{買った人だけを比べても、使った金額は5.42%多い。席の数はわずかに少ないので、1席あたりの値段が上がっている。選んだ列を見ると、A〜D列という最前列の近くが多くなっていた。}}\n\nA 15% fee is larger for better seats. It is 15 dollars on a 100-dollar seat and 45 dollars on a 300-dollar seat. When it is hidden, moving up to a better seat also looks cheaper. So people choose different things. At least 28% of the extra sales came from this.{{15%の手数料は、高い席ほど額が大きい。100ドルの席なら15ドル、300ドルの席なら45ドル。それが隠れていると、良い席に上げるときの追加の負担まで軽く見える。だから、買う人が増えるだけでなく、選ぶものも変わる。売上が増えた分の、少なくとも28%はこの効果だった。}}\n\n### People notice at the end, but few go back\n\nThe screens tell the story. In the late-fee group, about 19% more people picked a ticket and went on. On the last screen, they saw the fee and were about 45% less likely to buy. So more people did quit. But the extra people at the start more than made up for it.{{画面ごとに見ると、何が起きたかがよく分かる。遅く見せる組は、チケットを選んで次へ進む割合が約19%高い。最後の画面で手数料を見ると、買う割合は約45%低くなる。やめる人は確かに増えた。それでも、最初に入ってくる人が多かった分のほうが大きい。}}\n\nFewer than one in four in this group went back to choose again. Those who did had to work out the fee for each new seat. Many of them went back and forth several times. The authors think that hiding the fee makes comparing harder.{{最後まで来て戻り、席を選び直した人は、遅く見せる組でも4人に1人に届かない。戻った人は、選び直した席の手数料をまた自分で計算しなければならない。遅く見せる組には、席の詳しい画面を何度も行き来する人が多かった。著者は、隠すことが見比べるのを面倒にしている、とみる。}}\n\n### Even regular users spend 15% more\n\nSome people had visited 10 times or more before the test. Their gap in sales was 15.09%. For new visitors it was 21.52%. So it was smaller, but it did not go away.{{実験の前に10回以上訪れていた常連では、売上の差は15.09%。初めての人の21.52%より小さいが、消えてはいない。}} After the test, the whole site moved to late fees. The authors followed buyers for three months. Some had already seen late fees for 10 days, and others had not. Both spent the same. One bad surprise did not make people wiser.{{実験のあと、サイト全体が「最後に見せる」形に変わった。すでに10日間それを経験した人と、初めて経験する人を3か月追うと、使う額に差はなかった。1度痛い目を見ても、次に賢くなるわけではなかった。}}\n\nThe soccer test from 2012 agreed. Games with full prices were about 12% less likely to be bought. At that time, the site normally used late fees. So the result was the same whichever way the site started from.{{2012年のサッカーの実験でも、込みの値段の試合は買われる割合が約12%低かった。このときのサイトは、ふだんから最後に見せる形だった。もとの形がどちらでも、同じ向きの結果が出たことになる。}}\n\n### Sellers changed, too\n\nAfter the whole site changed, sellers offered more good seats near the front. Such seats had probably become easier to sell. Prices changed as well. Prices ending in .00 or .99 rose by about 5 points. Buyers now saw the price before the fee, so sellers made that one look neat.{{サイト全体が切り替わると、売りに出る席は、前のほうの良い席が増えた。高い席が売れやすくなったからだろう。値段の付け方も変わり、最後が「.00」か「.99」の、きりのよい値段が約5ポイント増えた。買い手の目に入るのが、手数料を足す前の値段になったからだ。}}\n\n## How sure are the results?\n\n### Strong and weak points\n\nThe test split millions of people by lottery and measured real money. Two tests, three years apart and with different designs, gave the same answer. This is strong evidence.{{数百万人をくじで分け、本物のお金の動きを見ている。3年離れた、分け方の違う2つの実験が同じ答えを出した。証拠としてはかなり強い。}} There are weak points. The 2012 test had only 99 games and just missed the usual standard. In 2015, one person could fall into both groups by using two devices. And this is one site, selling things people buy only now and then. For daily goods, people may learn better.{{弱い点もある。2012年の実験は99試合だけで、統計の基準にはわずかに届いていない。同じ人が別の機械で見たときに、違う組に入ることも防げない。それに、1つのサイトの、たまにしか買わない品の話だ。毎週買う日用品では、慣れがもっと効くかもしれない。}}\n\nSales rose for the company. But the paper does not calculate whether buyers gained or lost. Some paid more than they meant to. Others may be happy with a better seat.{{見せ方で会社の売上は増えたが、買い手が得をしたのか損をしたのかを、論文は計算していない。買う気のなかった値段を払った人がいる一方で、良い席が増えて満足した人もいるかもしれない。}}\n\n### The United States banned it\n\nIn the United States, the Federal Trade Commission now has a rule. Since May 12, 2025, sellers of event tickets and short stays must show the total price clearly from the start. Charging a fee is still allowed.{{米国の連邦取引委員会は、2025年5月12日から、イベントのチケットとホテルなどの短い宿泊について、必ずかかる手数料を含む総額を最初からはっきり示すよう求めている。手数料を取ること自体は禁じていない。}} Then, in April 2026, it announced a deal with StubHub itself. It said that the site had not shown total prices in the first three days of the rule. StubHub agreed to pay 10 million dollars for refunds.{{そして2026年4月、委員会は、規則が始まった直後の3日間に総額を示していなかったとして、ほかでもないStubHubが1,000万ドルを払って返金に充てることで合意したと発表した。}}\n\n### What about Japan?\n\nJapan's consumer agency published a study in 2026. It showed 1,600 people a sign-up page for a video service. On one page, a fee of 300 yen was hidden until the end. Only 34.8% later knew the right amount. On the normal page, it was 56.0%. But this counts only people who signed up. In the hidden group, there were just 23.{{消費者庁が2026年に公表した調査では、1,600人に動画サービスの申し込み画面を見せて試した。300円の管理費を最後まで伏せた画面では、その額を正しく答えられた人は34.8%で、伏せない画面の56.0%より少なかった。ただし、費用を答えられたのは申し込んだ人だけで、最後まで伏せた組では23人しかいない。}} The study could not say that more people signed up. We do not yet know how much this practice changes sales in Japan.{{申し込む人がはっきり増えたとは言えなかった。日本の客に対して売上がどれだけ動くかは、まだ分かっていない。}}\n\n## Lessons for work\n\nFor sellers, this result is a temptation. Only changing the order moves sales by 20%. But much of this comes from buyers' mistakes. When rules come, it goes away. The authors add that the effect may be large for homes, cars and college fees. People seldom buy these, and do not know the usual price.{{売る側にとって、この結果は誘惑でもある。見せる順番を変えるだけで、売上が2割動く。だが、それは買い手の勘違いから来ている部分が大きい。規制が入れば、その分は消える。論文は、不動産、車、大学の学費のように、めったに買わず、買い手が相場を知らないものほど、この効果が大きいだろうとも書いている。}}\n\nA seller who shows full prices alone looks expensive next to others. StubHub itself did so for about a year and a half, and then went back. It is hard to leave this to one company's good will. Everyone needs to follow the same rule.{{自分だけが正直に込みの値段を出すと、比べる画面では高く見えて不利になる。StubHub自身が、込みの表示を1年半続けたあと、もとに戻した。1社の良心に任せるのは難しく、全員が同じ形で出すという決まりがいる、という話でもある。}}\n\n**Note**: 〈Claude's view (not in the paper)〉For hotels, this is about local taxes, service charges and resort fees. If the list shows a price without them, the last screen brings a surprise. Try both ways and compare how many people quit on the last screen. Then you will know the size of the effect at your own hotel.{{ホテルでは、宿泊税、入湯税、サービス料、リゾートフィーがこの話にあたる。予約サイトの一覧で税やサービス料を除いた値段を出していると、最後の画面で驚かせることになる。予約の画面で最後にやめた人の割合を、込みの表示と別の表示で比べてみると、自分の宿での大きさが分かる。}} A gain of 20% is large. But the paper did not look at reviews or complaints afterward. At a hotel, you meet the guest face to face. A guest who says that nobody told them costs you more there than on a ticket site.{{売上の2割は大きいが、この論文は実験のあとの口コミや苦情を見ていない。泊まりに来て顔を合わせる商売では、「聞いていなかった」という一言の値段は、チケットのサイトより高いと思う。}}"
+ },
+ "charts": [
+  {
+   "after": {
+    "ja": "画面ごとに見ると、",
+    "en": "The screens tell the story."
+   },
+   "type": "table",
+   "title": {
+    "ja": "買い手は、どの画面でやめたか",
+    "en": "Where buyers quit"
+   },
+   "cols": [
+    {
+     "ja": "最初から込み",
+     "en": "Full price first"
+    },
+    {
+     "ja": "最後に手数料",
+     "en": "Fee at the end"
+    }
+   ],
+   "rows": [
+    {
+     "ja": "一覧からチケットを選んで進んだ人",
+     "en": "Picked a ticket from the list",
+     "cells": [
+      {
+       "ja": "23.56%",
+       "en": "23.56%"
+      },
+      {
+       "ja": "27.96%",
+       "en": "27.96%"
+      }
+     ]
+    },
+    {
+     "ja": "最後の画面まで来て、買った人",
+     "en": "Bought on the last screen",
+     "cells": [
+      {
+       "ja": "33.41%",
+       "en": "33.41%"
+      },
+      {
+       "ja": "18.52%",
+       "en": "18.52%"
+      }
+     ]
+    },
+    {
+     "ja": "10日間の売上",
+     "en": "Sales in 10 days",
+     "cells": [
+      {
+       "ja": "基準",
+       "en": "Base"
+      },
+      {
+       "ja": "20.64%多い",
+       "en": "20.64% more"
+      }
+     ]
+    }
+   ],
+   "source": {
+    "ja": "論文の表3と表5をもとに作成。割合は、1つ前の画面から進んだ人の割合",
+    "en": "Made for this article from Tables 3 and 5. Each share is of people on the screen before"
+   }
+  },
+  {
+   "after": {
+    "ja": "実験の前に10回以上訪れていた常連では、",
+    "en": "Some people had visited 10 times or more"
+   },
+   "plain": true,
+   "title": {
+    "ja": "慣れている人でも、効果は残る",
+    "en": "The effect stays even with experience"
+   },
+   "unit": {
+    "ja": "手数料を最後に見せたときの、売上の増え方（%）",
+    "en": "Extra sales when the fee comes last (%)"
+   },
+   "series": [
+    {
+     "ja": "売上の増え方",
+     "en": "Extra sales"
+    }
+   ],
+   "groups": [
+    {
+     "label": {
+      "ja": "初めての人",
+      "en": "New visitors"
+     },
+     "values": [
+      21.52
+     ]
+    },
+    {
+     "label": {
+      "ja": "1〜9回訪れた人",
+      "en": "1 to 9 visits"
+     },
+     "values": [
+      21.8
+     ]
+    },
+    {
+     "label": {
+      "ja": "10回以上の人",
+      "en": "10 or more visits"
+     },
+     "values": [
+      15.09
+     ]
+    }
+   ],
+   "source": {
+    "ja": "論文の表6をもとに作成",
+    "en": "Made for this article from Table 6"
+   }
+  }
+ ],
+ "paper": {
+  "title": "Price Salience and Product Choice",
+  "info": [
+   [
+    "著者",
+    "Tom Blake（イーベイ研究部門）、Sarah Moshary（シカゴ大学）、Kane Sweeney（インスタカート）、Steve Tadelis（カリフォルニア大学バークレー校、全米経済研究所）"
+   ],
+   [
+    "雑誌",
+    "Marketing Science 40巻4号、619〜636ページ（査読あり）"
+   ],
+   [
+    "発表",
+    "2021年（受理は2020年6月）"
+   ],
+   [
+    "読んだ版",
+    "著者の大学のページが公開している、雑誌の組版の全文"
+   ],
+   [
+    "資金",
+    "記載なし。データはStubHubが提供"
+   ],
+   [
+    "利害関係",
+    "はっきりした申告は見当たらない。著者の1人の所属は、当時StubHubの親会社だったイーベイの研究部門"
+   ],
+   [
+    "ライセンス",
+    "著作権はINFORMS。論文の図表は載せず、図は論文の数字から作った。"
+   ]
+  ],
+  "links": [
+   [
+    "論文（DOI）",
+    "https://doi.org/10.1287/mksc.2020.1261"
+   ],
+   [
+    "読んだ全文（PDF、著者の大学のページ）",
+    "https://faculty.haas.berkeley.edu/stadelis/AIP.pdf"
+   ],
+   [
+    "米国の規則（連邦取引委員会、2025年）",
+    "https://www.ftc.gov/news-events/news/press-releases/2025/05/ftc-rule-unfair-or-deceptive-fees-take-effect-may-12-2025"
+   ],
+   [
+    "StubHubの返金の合意（連邦取引委員会、2026年4月）",
+    "https://www.ftc.gov/news-events/news/press-releases/2026/04/stubhub-refunding-10-million-fees-consumers-after-deceptive-ticket-pricing"
+   ],
+   [
+    "消費者庁の調査（2026年、PDF）",
+    "https://www.caa.go.jp/policies/future/icprc/research_002/assets/caa_futurer_cms201_260618_01.pdf"
+   ]
+  ]
+ }
+}
