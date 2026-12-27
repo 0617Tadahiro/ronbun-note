@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "articles": [
+  {
+   "id": "2026-12-27-market-for-lemons",
+   "week": "2026-12-27",
+   "headline": "売り手だけが中身を知る市場では、良い品から消えていく",
+   "summary": "中古車を例に、品質を見分けられないと取引そのものが消えうることを示した1970年の古典。保険、雇用、金貸しに広げ、保証やブランド、ホテルチェーンがなぜあるのかも説明した。",
+   "fields": [
+    "お金と市場",
+    "経営戦略と競争"
+   ],
+   "kind": "読書カードの本から",
+   "journal": "The Quarterly Journal of Economics",
+   "year": "1970年",
+   "doi": "10.2307/1879431",
+   "book": {
+    "id": "natsume-joho-no-hitaishosei",
+    "title": "情報の非対称性入門",
+    "author": "夏目友吾"
+   }
+  },
   {
    "id": "2026-12-26-hotel-chain-value-reviews",
    "week": "2026-12-20",

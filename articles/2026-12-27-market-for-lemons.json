@@ -1,0 +1,300 @@
+{
+ "id": "2026-12-27-market-for-lemons",
+ "week": "2026-12-27",
+ "headline": "売り手だけが中身を知る市場では、良い品から消えていく",
+ "summary": "中古車を例に、品質を見分けられないと取引そのものが消えうることを示した1970年の古典。保険、雇用、金貸しに広げ、保証やブランド、ホテルチェーンがなぜあるのかも説明した。",
+ "fields": [
+  "お金と市場",
+  "経営戦略と競争"
+ ],
+ "kind": "読書カードの本から",
+ "journal": "The Quarterly Journal of Economics",
+ "year": "1970年",
+ "doi": "10.2307/1879431",
+ "book": {
+  "id": "natsume-joho-no-hitaishosei",
+  "title": "情報の非対称性入門",
+  "author": "夏目友吾"
+ },
+ "body": "## 結論\n\n売り手だけが品質を知っている市場では、良い品から先に消えていき、ひどいときには取引そのものがなくなる。1970年に出たこの短い論文は、中古車を例に、それを簡単な式で示した。保証、ブランド、チェーン店、資格といった仕組みは、この問題を和らげるために生まれた、とも説明している。\n\n## 論文の背景\n\n著者は米カリフォルニア大学バークレー校のジョージ・アカロフ氏。米ハーバード大学が編集する経済学の一流誌、The Quarterly Journal of Economicsの1970年8月号に載った。本文は13ページしかない。「情報の非対称性」という考え方を経済学の中心に押し上げた論文で、夏目友吾『情報の非対称性入門』の軸にもなっている。入門書でよく紹介される話が、もとの論文ではどう書かれているのかを確かめるために選んだ。\n\n**用語**：〈情報の非対称性〉取引をする2人のうち、片方だけが大事なことを知っている状態。中古車なら、売り手は故障のくせを知っていて、買い手は知らない。\n\n**補足**：〈著者のアカロフ氏とはどんな人か〉1940年生まれの経済学者。1966年にマサチューセッツ工科大学で博士号を取り、同じ年にバークレー校の教員になった。この論文は、教員になって最初の年に書いたものだ。その次の1967〜68年は、インドのニューデリーにある統計の研究所で働いた。論文にインドの話が多いのは、この時期と重なる。2001年に、マイケル・スペンス氏、ジョセフ・スティグリッツ氏とともにノーベル経済学賞を受けた。妻は、米国の中央銀行の議長と財務長官を務めたジャネット・イエレン氏。\n\n### 3つの雑誌に断られた\n\nアカロフ氏がのちに書いた回想によると、もとの関心は景気だった。新車の売れ行きは景気を大きく動かす。ではなぜ人は、中古ではなく新車を買うのか。売り手がなぜ手放すのかを買い手が疑うからだ、というのが答えだった。\n\nところが、原稿は3つの雑誌に断られた。2誌の理由は、話題が「ささいすぎる」というものだった。3誌目の審査員は反対に、間違っていると論じた。これが正しければ、卵も農産物も売り買いできないことになってしまう。もし正しいなら、経済学は別のものになる、というのだ。4誌目でようやく載り、その言葉のとおり、経済学は変わった。\n\n### それまでの議論\n\nそれまでの市場の理論は、売り手も買い手も、品物の中身を同じように知っていることを前提にしていた。先が読めないこと（不確実性）を扱う理論はあったが、「片方だけが知っている」場合はふつう入っていなかった、とアカロフ氏は書いている。医療の経済学で有名なケネス・アロー氏の1963年の論文も、この点をはっきりとは述べていない、と注で断っている。保険の教科書には「逆選択」として書かれていたことを、市場全体の話に広げたのがこの論文だ。\n\n**用語**：〈逆選択〉値段や条件が、来てほしくない相手ばかりを引き寄せてしまうこと。保険料を上げると、病気になりそうな人だけが残る、というのが典型だ。\n\n## 問いとデータ\n\n問いは「売り手だけが品質を知っているとき、市場に何が起きるか」。身近な謎から始まる。新車は、店を出たとたんに値段が大きく下がる。ふつうは「新車を持つ喜びの分だ」と説明されるが、アカロフ氏は別の説明を出す。\n\nこれは理論の論文で、中古車の取引データは使っていない。車を選んだのも、大事だからでも現実に近いからでもなく、分かりやすいからだ、と最初に断っている。そのうえで、医療保険、雇用、途上国の商売と金貸しの例を、教科書や統計、歴史の本から集めて、同じ理屈で読み解いている。\n\n## 分析の方法\n\n### まず、4種類の車で考える\n\n話を簡単にするため、車は4種類だけとする。新車と中古車があり、それぞれに良い車と欠陥車がある。米国では欠陥車を「レモン」と呼ぶ。新車を買う時点では、当たりかどうかは誰にも分からない。しばらく乗ると、持ち主には分かってくる。ここで、売り手は知っていて買い手は知らない、という差が生まれる。買い手は見分けられないので、良い車も悪い車も同じ値段で売るしかない。\n\nもし中古車が新車と同じ値段で売れるなら、レモンの持ち主は得をする。レモンを売り、そのお金で新車を買い直せば、今度は当たりを引けるかもしれない。だから中古車の値段は、新車より低くなるしかない。その結果、良い車の持ち主は身動きが取れなくなる。売っても車の本当の値打ちはもらえず、新車1台分の期待される値打ちにも届かない。\n\n### 次に、品質が少しずつ違う車で考える\n\n品質が良いか悪いかの2つだけでなく、少しずつ違うなら、もっとひどいことが起こりうる。これを確かめるために、論文は小さな計算の例を作る。\n\n車の品質は0から2まで、まんべんなく散らばっている。平均は1だ。人は2つの集まりに分かれる。車を持っている人たちは、品質1の車に1の値打ちを感じる。車を持っていない人たちは、同じ車に1.5の値打ちを感じる。つまり、どの車も、持っていない人に売れば必ず両方が得をする。現実の車とは違うところもある。たとえば、2台目の車も1台目と同じだけうれしいことにしてある。情報の差だけの影響を見るために、わざと現実味を落とした、と著者は書いている。\n\n## 明らかになったこと\n\n### どんな値段でも、1台も売れない\n\n値段がpのとき、売りに出てくるのは、持ち主にとって値打ちがp以下の車だけだ。すると、市場に並ぶ車の平均の品質は、いつも値段の半分になる。たとえば値段が1なら、出てくるのは品質0から1の車で、平均は0.5。買い手がその車に感じる値打ちは、1.5倍しても0.75にしかならない。1を払って0.75のものを買う人はいない。値段をどこに動かしても同じことが起きるので、誰も買わず、市場は消える。\n\n値段を下げていくと、良い車から順に抜けていく。最初の値段を2とすると、買い手が払ってよいと思うのは1.5まで。1.5に下げると、品質が1.5を超える車が抜け、買い手の気持ちは約1.13に下がる。値段はいつまでも追いつかない。論文はこれを、悪い品がそこそこ悪い品を追い出し、それが中くらいの品を追い出し、最後は良い品まで追い出す、と表している。\n\n### 両方が同じだけ知っていれば、車は動く\n\n比べるために、論文は、売り手と買い手の知っていることが同じ場合も計算している。たとえば、どちらも1台ごとの品質を知らない場合だ。このときは、買い手も売り手も平均の1を基準に考えるので、値段は1から1.5の間に決まり、車は持っていない人へ渡る。売り買いが消えるのは、情報が足りないからではなく、片方だけが知っているからだ、ということになる。取引が消えて失われる値打ちは、買い手のお金が足りている場合で、車1台あたり0.5になる。\n\n### 「悪貨は良貨を駆逐する」とは、似ているが違う\n\nアカロフ氏は、この現象を「悪貨は良貨を駆逐する」というグレシャムの法則が形を変えて現れたものだと言い、同時に、たとえとしては不完全だと断る。悪い貨幣が良い貨幣と同じ価値で使われるのは、交換の比率がそう決まっているからで、受け取る人も良し悪しは見分けられるはずだ。車の場合は、買い手に見分けがつかない。知っているのは売り手だけだ。\n\n### 医療保険：高齢者が入れない理由\n\n当時の米国では、65歳を超えると民間の医療保険に入るのがとても難しかった。危険が高いなら、その分だけ保険料を上げればよさそうに思える。なぜそうならないのか。保険料を上げるほど、「自分は必ず使う」と分かっている人だけが残る。体の具合は、保険会社より本人のほうがよく知っているからだ。車では値段が下がると品質が落ち、保険では値段が上がると加入者の健康が落ちる。向きは逆だが、仕組みは同じだ。\n\n論文は、2,809世帯・8,898人を調べた1956年の全国調査を引いている。病院の保険に入っている人は、45〜54歳では63%なのに、65歳を超えると31%に減る。男性の医療費も見ている。保険のない人では、55〜64歳の66ドルから65歳超の80ドルに増えるのに、保険のある人では105ドルから70ドルに減っていた。保険会社が高齢者を特に警戒しているように見える、と著者は控えめに書いている。\n\n会社ぐるみの団体保険は、健康でないと雇われないので、自然に健康な人が集まる。裏を返せば、保険をいちばん必要とする人に、いちばん届きにくい。ここからアカロフ氏は、高齢者向けの公的な医療保険（メディケア）を支える理由が1つ増える、と論じる。全員が費用に見合う保険料を払う気でいても、民間の会社には売れないことがありうるからだ。\n\n### 雇用：目印で判断されると、努力が報われない\n\n応募者の実力が分かりにくいとき、会社は人種などの目印で判断してしまうことがある。偏見がなくても、利益だけを考えた結果としてそうなりうる、と論文は言う。すると、不利な立場の人が学んで力をつけても、上がるのは集団の平均の評価で、本人の得にはなりにくい。だから学ぶ意欲もそがれる。学校の成績や卒業の証明は、その代わりになる目印だが、証明を出す学校が信用されていなければ役に立たない。職業訓練の効果を、受けた本人の収入だけで測ると小さく見えてしまう、という注意も付いている。\n\n**補足**：〈この部分を読むときの注意〉個人の力を見ずに集団の平均で判断することは、のちに「統計的差別」と呼ばれ、多くの研究が続いた。論文は、会社がそう動く理由を説明しているのであって、それが正しいと言っているわけではない。米国では、1964年にできた公民権法が、人種を理由に採用を断ることを禁じている。\n\n### 不正直の本当の費用\n\n粗悪な品を良い品だと偽る人がいると、だまされた人が損をするだけでは終わらない。買い手が警戒し、まじめな売り手まで商売ができなくなる。本当の費用には、成り立つはずだった正直な取引が消えた分も入れなければならない、と論文は言う。\n\n著者はこれを、途上国で商売が難しい理由の1つに挙げる。インドでは、市場で買った米に、色も形もそっくりの石がわざと混ぜてあり、主婦が選り分けなければならなかった。輸出品の約85%が、何らかの品質検査の対象になっていた、という新聞記事も引いている。\n\n一方で、品質を見分けられる人には商売の機会がある。それが商人だ。安く買って品質を請け合えば、買い手の付ける値段と売り手の値段の差がもうけになる。産業化の前の商人が、次の世代の最初の起業家になる例として、もっともよく記録されているのは日本だ、とも書いている。ただし、目利きに才能と時間が取られると、その分だけ物づくりに回らなくなる、という弱みもある。\n\n### 金貸し：年50%の金利が残る理由\n\nインドの大きな町の銀行は、優良な相手に年6%、8%、10%で貸していた。村の金貸しの金利は15%、25%、ときに50%だった。それなら、銀行で借りて村で貸せばもうかりそうに見える。ところが、よそから来た人のところには、返せない人ばかりが集まり、損をしやすい。金貸しが商売できるのは、返済を守らせる手段を持っているか、借り手の人柄をよく知っているからだ。\n\nイランの綿の工場の話も出てくる。工場はテヘランの銀行から普通の金利で借り、次の季節のためのお金を貸して稼いでいた。ただし、始めて数年は、土地の事情が分からないために、返ってこないお金が多く出るものとされていた。著者が1968年4月に工場の責任者から直接聞いた話だ。\n\n会社への出資でも同じことが起きる。インドでは、実績のある「経営代理会社」が、株式会社の純資産の65.7%を握っていた。新しい事業を始める人は、信用を借りるために、この会社を頼った。資金の出し手も、同じ共同体の仲間に限られやすかった。1951年の619社のうち、複数の共同体が混ざって経営する会社は79社だけだった。\n\n### 市場を支える4つの仕組み\n\n現実の市場は、消えずに続いているものが多い。それは、品質の不安を減らす仕組みがあるからだ、と論文は最後にまとめる。1つ目は保証。壊れたときの損を、買い手ではなく売り手が引き受ける。2つ目はブランド。品質を示すだけでなく、期待を裏切られた客が「もう買わない」と仕返しできる。3つ目はチェーン店で、論文はホテルとレストランのチェーンを例に挙げる。4つ目は資格や免許。医者、弁護士、理容師の免許のほか、高校の卒業証書や博士号、ノーベル賞まで、ある程度はこの役目を果たしている、と書いている。\n\nチェーンの説明は具体的だ。米国のチェーン店は、都市と都市を結ぶ幹線道路沿いに多く、客に地元の人は少ない。チェーンのハンバーガーは、その土地の平均的な店よりはおいしい。だから、店を知らない旅人はチェーンを選ぶ。地元をよく知る人は、もっと好きな店を選べるので、チェーンには行かない。\n\n## 結果の確かさ\n\n### 言えることと、言えないこと\n\nこの論文が示したのは、市場が消えることが「ありうる」という理屈で、実際の中古車市場が消えたという証拠ではない。1台も売れないという結果は、品質の散らばり方と、買い手が1.5倍の値打ちを感じるという設定から出ている。保険の統計やインドの例も、理屈に合う事実を並べたもので、ほかの原因を取り除いて確かめたわけではない。\n\n### その後の研究：消えはしないが、値引きは残る\n\n中古車で確かめた研究は、結果が分かれている。米国の小型トラックを調べた1982年の研究は、10年未満の車では、中古で買った車と新車で買った車の修理の多さに差がないとした。その後の1984年の分析では、古い車では、最近売られた車のほうが修理が多かった。スイスのバーゼルの車検の記録を使った研究では、個人が売った車には欠陥が多く、業者が売った車には少なかった。\n\n2026年に出た研究は、デンマークのすべての車と家庭の記録を18年分使っている。買って1年で売ると、普通の値下がりのほかに、買った値段の約12%を余分に失う。2年目なら約6%で、その後はさらに小さくなる。論文の最初の謎への、数字での答えになっている。それでも市場が消えないのは、収入が減って良い車を手放す人がいるので、買い手が「売るからには欠陥車だ」と決めつけなくてよいからだ、と説明している。\n\n保険では、2013年の米国の研究がアカロフ氏の理屈を裏づけた。介護、所得補償、生命の3つの保険で、会社が加入を断るような人たちは、自分の危険について会社が知らないことをたしかに知っていた。断られない人たちには、そうした差がはっきり見られなかった。\n\n### 日本ではどうか\n\n日本でよく当てはめられるのは、中古住宅だ。内閣府の2024年度の経済財政白書は、この論文を引いて、買い手が質の悪い家をつかむのを恐れると、良い家の売り手が市場から去る、と説明している。住宅を手に入れた人のうち、中古を選んだ割合は2018年に14.5%。米国、英国、フランスは7割を超える。別の調べ方では、日本でも最近は3割近いという推計もある。差の理由は情報だけではない。白書は、木造の一戸建ての値打ちを早くからゼロとみなす習慣も挙げている。\n\n中古車では、第三者が品質を点数にする仕組みが広がった。オークネットが作った検査会社AISは、独自の10段階の評価を定め、全国を回って車を検査する。このおかげで、業者は車を見ずに、データだけで売り買いできるようになった。売り手だけが知っていることを、お金をかけて見えるようにした例だ。\n\n**補足**：〈『情報の非対称性入門』で読んだ人へ〉本は、良い車が30万円、欠陥車が10万円、買い手が払うのは20万円、という例で説明している。もとの論文にこの金額はなく、品質を0から2の数字で表している。良い車を「ピーチ」と呼ぶ言い方も、論文には出てこない。違いが大きいのは結末だ。本は、良い車が抜けて欠陥車が残り、それをくり返して市場が機能しなくなりうる、と段階を追って語る。論文の計算では、どんな値段を付けても1台も売れない。本の第5章で保証やブランドが対策として語られるが、その考えの多くは、この論文の第4節にすでに短く書かれている。\n\n## 実務への示唆\n\n良い品を持っているだけでは、良い値段は付かない。相手に見分けられない良さは、平均の値段に引き下げられる。保証や検査は費用に見えるが、見分けてもらうための道具でもある。論文の説明では、ブランドが効くのは名前が知られているからだけではない。客が次から買わないという形で仕返しできるからだ。\n\n値段を変えると、来る相手も変わる。保険料を上げれば危険の高い人が残り、買値を下げれば良い品の持ち主が去る。値上げや値下げの計算には、人数だけでなく、誰が残るかも入れておきたい。\n\n**補足**：〈Claudeの考え（論文には書かれていない）〉ホテルのチェーンの話は、このアプリの別の記事とつながる。口コミの広がりで、チェーンの看板の値打ちが約4割減ったという、2018年の研究だ。旅人が知らない土地のホテルの中身を口コミで見られるようになれば、看板で補っていた情報の差は小さくなる。48年前の論文の理屈と合っている。ホテルや土地の売買でも、設備の傷みや過去の修理は売り手がよく知っている。売る理由をはっきり示し、修理の記録を先に見せることは、「欠陥があるから売るのだろう」という疑いを和らげるはずだ。",
+ "en": {
+  "level": 1,
+  "headline": "When only the seller knows, the good products leave first",
+  "body": "## Conclusion\n\nIn some markets, only the seller knows the quality. Good products leave such a market first. In the worst case, nobody trades at all.{{売り手だけが品質を知っている市場では、良い品から先に消えていき、ひどいときには取引そのものがなくなる。}} This short paper from 1970 showed this with used cars and a few simple equations.{{1970年に出たこの短い論文は、中古車を例に、それを簡単な式で示した。}} It also explained why we have guarantees, brands, chain stores and licenses. They make this problem smaller.{{保証、ブランド、チェーン店、資格といった仕組みは、この問題を和らげるために生まれた、とも説明している。}}\n\n## Background of the paper\n\nThe author is George Akerlof of the University of California, Berkeley.{{著者は米カリフォルニア大学バークレー校のジョージ・アカロフ氏。}} The paper came out in August 1970 in The Quarterly Journal of Economics, a top journal edited at Harvard. It is only 13 pages long.{{米ハーバード大学が編集する経済学の一流誌、The Quarterly Journal of Economicsの1970年8月号に載った。本文は13ページしかない。}} It brought the idea of asymmetric information to the center of economics. Yugo Natsume's book on the topic is built around it.{{「情報の非対称性」という考え方を経済学の中心に押し上げた論文で、夏目友吾『情報の非対称性入門』の軸にもなっている。}} Many beginner books tell this story. We chose the paper to see what the original really says.{{入門書でよく紹介される話が、もとの論文ではどう書かれているのかを確かめるために選んだ。}}\n\n**Term**: 〈Asymmetric information〉One side of a deal knows something important and the other side does not. With a used car, the seller knows its problems. The buyer does not.{{取引をする2人のうち、片方だけが大事なことを知っている状態。中古車なら、売り手は故障のくせを知っていて、買い手は知らない。}}\n\n**Note**: 〈Who is George Akerlof?〉Akerlof is an economist born in 1940. He finished his PhD at MIT in 1966 and began to teach at Berkeley the same year.{{1940年生まれの経済学者。1966年にマサチューセッツ工科大学で博士号を取り、同じ年にバークレー校の教員になった。}} He wrote this paper in his first year as a teacher.{{この論文は、教員になって最初の年に書いたものだ。}} In 1967–68 he worked at a statistics institute in New Delhi, India. The paper has many examples from India, and the time matches.{{その次の1967〜68年は、インドのニューデリーにある統計の研究所で働いた。論文にインドの話が多いのは、この時期と重なる。}} In 2001 he shared the Nobel Prize in economics with Michael Spence and Joseph Stiglitz. His wife is Janet Yellen, who led the US central bank and later the Treasury.{{2001年に、マイケル・スペンス氏、ジョセフ・スティグリッツ氏とともにノーベル経済学賞を受けた。妻は、米国の中央銀行の議長と財務長官を務めたジャネット・イエレン氏。}}\n\n### Three journals said no\n\nAkerlof later wrote about how the paper began. At first, he was interested in booms and recessions.{{アカロフ氏がのちに書いた回想によると、もとの関心は景気だった。}} New car sales move the economy a lot. So why do people buy new cars and not used ones?{{新車の売れ行きは景気を大きく動かす。ではなぜ人は、中古ではなく新車を買うのか。}} His answer was that buyers doubt the seller. Why does this person want to sell?{{売り手がなぜ手放すのかを買い手が疑うからだ、というのが答えだった。}}\n\nBut three journals turned the paper down.{{ところが、原稿は3つの雑誌に断られた。}} Two of them said that the topic was too trivial.{{2誌の理由は、話題が「ささいすぎる」というものだった。}} The third said the opposite. Its reviewers argued that the paper was wrong. If it were right, nobody could trade eggs or farm products, and economics would be different.{{3誌目の審査員は反対に、間違っていると論じた。これが正しければ、卵も農産物も売り買いできないことになってしまう。もし正しいなら、経済学は別のものになる、というのだ。}} The fourth journal finally took it. And economics did become different.{{4誌目でようやく載り、その言葉のとおり、経済学は変わった。}}\n\n### What people thought before\n\nOlder theories of markets assumed that sellers and buyers knew the same things about a product.{{それまでの市場の理論は、売り手も買い手も、品物の中身を同じように知っていることを前提にしていた。}} There were theories about an uncertain future. But Akerlof says that they did not usually include cases of hidden quality.{{先が読めないこと（不確実性）を扱う理論はあったが、「片方だけが知っている」場合はふつう入っていなかった、とアカロフ氏は書いている。}} In a note, he adds that Kenneth Arrow's famous 1963 paper on medical care did not state this point clearly.{{医療の経済学で有名なケネス・アロー氏の1963年の論文も、この点をはっきりとは述べていない、と注で断っている。}} Insurance textbooks already knew the problem and called it adverse selection. This paper took the idea to markets in general.{{保険の教科書には「逆選択」として書かれていたことを、市場全体の話に広げたのがこの論文だ。}}\n\n**Term**: 〈Adverse selection〉A price or a rule brings in mostly the people you do not want. For example, an insurer raises its price. Then only people who expect to get sick stay.{{値段や条件が、来てほしくない相手ばかりを引き寄せてしまうこと。保険料を上げると、病気になりそうな人だけが残る、というのが典型だ。}}\n\n## Question and data\n\nThe question is this. What happens to a market when only the seller knows the quality?{{問いは「売り手だけが品質を知っているとき、市場に何が起きるか」。}} The paper starts with a puzzle from daily life. The price of a new car drops a lot as soon as it leaves the shop.{{身近な謎から始まる。新車は、店を出たとたんに値段が大きく下がる。}} People usually say that this is the joy of owning a new car. Akerlof offers another reason.{{ふつうは「新車を持つ喜びの分だ」と説明されるが、アカロフ氏は別の説明を出す。}}\n\nThis is a theory paper. It uses no data on used car sales.{{これは理論の論文で、中古車の取引データは使っていない。}} He says at the start why he chose cars. They are easy to understand. They are not the most important or realistic case.{{車を選んだのも、大事だからでも現実に近いからでもなく、分かりやすいからだ、と最初に断っている。}} He then collects other examples from textbooks, statistics and history books. They cover health insurance, jobs, and trade and lending in poor countries. He reads them all with the same idea.{{そのうえで、医療保険、雇用、途上国の商売と金貸しの例を、教科書や統計、歴史の本から集めて、同じ理屈で読み解いている。}}\n\n## Method\n\n### First, four kinds of cars\n\nTo keep it simple, there are only four kinds of cars. Cars are new or used, and each can be good or bad. In America, a bad car is called a lemon.{{話を簡単にするため、車は4種類だけとする。新車と中古車があり、それぞれに良い車と欠陥車がある。米国では欠陥車を「レモン」と呼ぶ。}} When you buy a new car, nobody knows if it is a good one.{{新車を買う時点では、当たりかどうかは誰にも分からない。}} After some time, the owner learns. Now the seller knows and the buyer does not.{{しばらく乗ると、持ち主には分かってくる。ここで、売り手は知っていて買い手は知らない、という差が生まれる。}} Buyers cannot tell the cars apart. So good cars and bad cars must sell at the same price.{{買い手は見分けられないので、良い車も悪い車も同じ値段で売るしかない。}}\n\nSuppose used cars sold at the price of new ones. Then owners of lemons would win. They could sell the lemon, buy another new car and hope for a good one.{{もし中古車が新車と同じ値段で売れるなら、レモンの持ち主は得をする。レモンを売り、そのお金で新車を買い直せば、今度は当たりを引けるかもしれない。}} So the price of used cars has to be lower than the price of new ones.{{だから中古車の値段は、新車より低くなるしかない。}} This leaves owners of good cars stuck. If they sell, they do not get the true value. They do not even get the value that people expect from a new car.{{その結果、良い車の持ち主は身動きが取れなくなる。売っても車の本当の値打ちはもらえず、新車1台分の期待される値打ちにも届かない。}}\n\n### Next, cars of many different qualities\n\nReal cars are not just good or bad. Quality changes little by little. Then something worse can happen.{{品質が良いか悪いかの2つだけでなく、少しずつ違うなら、もっとひどいことが起こりうる。}} To show this, the paper builds a small example.{{これを確かめるために、論文は小さな計算の例を作る。}}\n\nThe quality of cars runs evenly from 0 to 2. The average is 1.{{車の品質は0から2まで、まんべんなく散らばっている。平均は1だ。}} There are two groups of people. The first group owns the cars. To them, a car of quality 1 is worth 1.{{人は2つの集まりに分かれる。車を持っている人たちは、品質1の車に1の値打ちを感じる。}} The second group has no cars. To them, the same car is worth 1.5.{{車を持っていない人たちは、同じ車に1.5の値打ちを感じる。}} So every car has a deal that is good for both sides.{{つまり、どの車も、持っていない人に売れば必ず両方が得をする。}} Some parts are not realistic. For example, a second car makes people just as happy as the first.{{現実の車とは違うところもある。たとえば、2台目の車も1台目と同じだけうれしいことにしてある。}} The author says he gave up realism on purpose. He wanted to see only the effect of the information gap.{{情報の差だけの影響を見るために、わざと現実味を落とした、と著者は書いている。}}\n\n## Findings\n\n### No car is sold at any price\n\nLet the price be p. Owners will only sell cars that are worth p or less to them.{{値段がpのとき、売りに出てくるのは、持ち主にとって値打ちがp以下の車だけだ。}} So the average quality on the market is always half of the price.{{すると、市場に並ぶ車の平均の品質は、いつも値段の半分になる。}} For example, let the price be 1. The cars on sale have a quality from 0 to 1, and the average is 0.5. To a buyer, that is worth only 0.75.{{たとえば値段が1なら、出てくるのは品質0から1の車で、平均は0.5。買い手がその車に感じる値打ちは、1.5倍しても0.75にしかならない。}} Nobody pays 1 for something worth 0.75.{{1を払って0.75のものを買う人はいない。}} The same thing happens at every price. Nobody buys, and the market disappears.{{値段をどこに動かしても同じことが起きるので、誰も買わず、市場は消える。}}\n\nAs the price goes down, the best cars leave first.{{値段を下げていくと、良い車から順に抜けていく。}} Start with a price of 2. Buyers would pay only 1.5. If the price falls to 1.5, all cars above that quality leave. Then buyers would pay only about 1.13.{{最初の値段を2とすると、買い手が払ってよいと思うのは1.5まで。1.5に下げると、品質が1.5を超える車が抜け、買い手の気持ちは約1.13に下がる。}} The price never catches up.{{値段はいつまでも追いつかない。}} The paper describes a chain. The bad drives out the not-so-bad. That drives out the medium, and in the end even the good.{{論文はこれを、悪い品がそこそこ悪い品を追い出し、それが中くらいの品を追い出し、最後は良い品まで追い出す、と表している。}}\n\n### If both sides know the same, the cars can move\n\nFor comparison, the paper looks at a case where both sides know the same. For example, neither side knows the quality of each car.{{比べるために、論文は、売り手と買い手の知っていることが同じ場合も計算している。たとえば、どちらも1台ごとの品質を知らない場合だ。}} Then both sides think about the average quality, which is 1. The price settles between 1 and 1.5, and cars go to the people who had none.{{このときは、買い手も売り手も平均の1を基準に考えるので、値段は1から1.5の間に決まり、車は持っていない人へ渡る。}} So a lack of information does not kill the market. The problem is that only one side knows.{{売り買いが消えるのは、情報が足りないからではなく、片方だけが知っているからだ、ということになる。}} When the market disappears, something is lost. If buyers have enough money, the loss is 0.5 per car.{{取引が消えて失われる値打ちは、買い手のお金が足りている場合で、車1台あたり0.5になる。}}\n\n### Like bad money driving out good, but different\n\nAkerlof says that Gresham's law has come back in a new form. That law says that bad money drives out good. But he adds that the two are not quite the same.{{アカロフ氏は、この現象を「悪貨は良貨を駆逐する」というグレシャムの法則が形を変えて現れたものだと言い、同時に、たとえとしては不完全だと断る。}} Bad coins pass at the same value as good ones because the rate is fixed. People can probably see which coin is bad.{{悪い貨幣が良い貨幣と同じ価値で使われるのは、交換の比率がそう決まっているからで、受け取る人も良し悪しは見分けられるはずだ。}} With cars, buyers cannot see the difference. Only the seller knows.{{車の場合は、買い手に見分けがつかない。知っているのは売り手だけだ。}}\n\n### Health insurance: why older people could not get it\n\nIn America at that time, people over 65 had great trouble buying health insurance.{{当時の米国では、65歳を超えると民間の医療保険に入るのがとても難しかった。}} If the risk is high, the insurer could just ask for more money. Why did that not work?{{危険が高いなら、その分だけ保険料を上げればよさそうに思える。なぜそうならないのか。}} As the price goes up, only people who feel sure that they will need it stay. People know their own health better than the insurer does.{{保険料を上げるほど、「自分は必ず使う」と分かっている人だけが残る。体の具合は、保険会社より本人のほうがよく知っているからだ。}} With cars, quality falls when the price falls. With insurance, the health of customers falls when the price rises. The direction is opposite, but the logic is the same.{{車では値段が下がると品質が落ち、保険では値段が上がると加入者の健康が落ちる。向きは逆だが、仕組みは同じだ。}}\n\nThe paper cites a national survey from 1956. It covered 2,809 families and 8,898 people.{{論文は、2,809世帯・8,898人を調べた1956年の全国調査を引いている。}} In the 45 to 54 age group, 63% had hospital insurance. Over 65, only 31% did.{{病院の保険に入っている人は、45〜54歳では63%なのに、65歳を超えると31%に減る。}} It also shows medical costs for men. Without insurance, the cost rose from $66 at ages 55 to 64 to $80 over 65. With insurance, it fell from $105 to $70.{{男性の医療費も見ている。保険のない人では、55〜64歳の66ドルから65歳超の80ドルに増えるのに、保険のある人では105ドルから70ドルに減っていた。}} It looks as if insurers were very careful with older people, the author says in a cautious way.{{保険会社が高齢者を特に警戒しているように見える、と著者は控えめに書いている。}}\n\nGroup insurance through a company collects healthy people. You usually need good health to get the job.{{会社ぐるみの団体保険は、健康でないと雇われないので、自然に健康な人が集まる。}} This also means that the people who need insurance most have the least chance of getting it.{{裏を返せば、保険をいちばん必要とする人に、いちばん届きにくい。}} From this, Akerlof finds one more reason to support Medicare, the public insurance for older people.{{ここからアカロフ氏は、高齢者向けの公的な医療保険（メディケア）を支える理由が1つ増える、と論じる。}} Everyone may be willing to pay the fair cost. Even so, a private company may not be able to sell the insurance.{{全員が費用に見合う保険料を払う気でいても、民間の会社には売れないことがありうるからだ。}}\n\n### Jobs: when people are judged by a sign, effort does not pay\n\nWhen it is hard to see a person's ability, a company may judge by an outward sign such as race.{{応募者の実力が分かりにくいとき、会社は人種などの目印で判断してしまうことがある。}} The paper says that this can happen without prejudice, just from the wish for profit.{{偏見がなくても、利益だけを考えた結果としてそうなりうる、と論文は言う。}} Then suppose a person from such a group studies hard. The average of the group goes up, but that person gains little.{{すると、不利な立場の人が学んで力をつけても、上がるのは集団の平均の評価で、本人の得にはなりにくい。}} So people have less reason to study. School grades and diplomas can be a better sign. But they only work if people trust the school.{{だから学ぶ意欲もそがれる。学校の成績や卒業の証明は、その代わりになる目印だが、証明を出す学校が信用されていなければ役に立たない。}} The author adds a warning about job training. Its value looks too small if you only count the income of the people who were trained.{{職業訓練の効果を、受けた本人の収入だけで測ると小さく見えてしまう、という注意も付いている。}}\n\n**Note**: 〈A note on reading this part〉Judging a person by the average of a group was later called statistical discrimination. Many studies followed.{{個人の力を見ずに集団の平均で判断することは、のちに「統計的差別」と呼ばれ、多くの研究が続いた。}} The paper explains why companies may act this way. It does not say that it is right.{{論文は、会社がそう動く理由を説明しているのであって、それが正しいと言っているわけではない。}} In America, the Civil Rights Act of 1964 says that companies may not refuse to hire someone because of race.{{米国では、1964年にできた公民権法が、人種を理由に採用を断ることを禁じている。}}\n\n### The real cost of dishonesty\n\nSome sellers say that bad goods are good. The cost is more than the money the buyer loses.{{粗悪な品を良い品だと偽る人がいると、だまされた人が損をするだけでは終わらない。}} Buyers become careful, and honest sellers lose their business too.{{買い手が警戒し、まじめな売り手まで商売ができなくなる。}} The paper says that we must also count the honest deals that never happened.{{本当の費用には、成り立つはずだった正直な取引が消えた分も入れなければならない、と論文は言う。}}\n\nThe author gives this as one reason why business is hard in poor countries.{{著者はこれを、途上国で商売が難しい理由の1つに挙げる。}} In India, people had mixed stones into the rice at the market on purpose. They had the same color and shape as the rice. Housewives had to pick them out.{{インドでは、市場で買った米に、色も形もそっくりの石がわざと混ぜてあり、主婦が選り分けなければならなかった。}} He also cites a newspaper. About 85% of India's exports were under some kind of quality control.{{輸出品の約85%が、何らかの品質検査の対象になっていた、という新聞記事も引いている。}}\n\nBut this also gives a chance to people who can judge quality. They are the merchants.{{一方で、品質を見分けられる人には商売の機会がある。それが商人だ。}} They buy, promise the quality and sell. The gap between the two prices is their profit.{{安く買って品質を請け合えば、買い手の付ける値段と売り手の値段の差がもうけになる。}} In some countries, merchants later became the first entrepreneurs. The paper says that Japan is the best-documented case.{{産業化の前の商人が、次の世代の最初の起業家になる例として、もっともよく記録されているのは日本だ、とも書いている。}} There is a weak side too. If talented people spend their time judging goods, they have less time to make things.{{ただし、目利きに才能と時間が取られると、その分だけ物づくりに回らなくなる、という弱みもある。}}\n\n### Lending: why a 50% interest rate survives\n\nBig city banks in India lent to their best customers at 6, 8 or 10%. Village moneylenders asked for 15, 25 or even 50%.{{インドの大きな町の銀行は、優良な相手に年6%、8%、10%で貸していた。村の金貸しの金利は15%、25%、ときに50%だった。}} So why not borrow from a bank and lend in the village?{{それなら、銀行で借りて村で貸せばもうかりそうに見える。}} The trouble is that an outsider draws the lemons, the people who will not pay back. So the outsider is likely to lose money.{{ところが、よそから来た人のところには、返せない人ばかりが集まり、損をしやすい。}} The moneylender can do it for two reasons. He can make people pay, or he knows them well.{{金貸しが商売できるのは、返済を守らせる手段を持っているか、借り手の人柄をよく知っているからだ。}}\n\nThere is also a story about cotton mills in Iran. They borrowed from banks in Tehran at the normal rate and lent money for the next season.{{イランの綿の工場の話も出てくる。工場はテヘランの銀行から普通の金利で借り、次の季節のためのお金を貸して稼いでいた。}} But in the first years, they expected big losses, because they did not know the area. The author heard this from a mill manager in April 1968.{{ただし、始めて数年は、土地の事情が分からないために、返ってこないお金が多く出るものとされていた。著者が1968年4月に工場の責任者から直接聞いた話だ。}}\n\nThe same thing happens when people invest in companies. In India, trusted firms called managing agencies controlled 65.7% of the net worth of public companies.{{会社への出資でも同じことが起きる。インドでは、実績のある「経営代理会社」が、株式会社の純資産の65.7%を握っていた。}} People with a new business went to them to borrow their good name.{{新しい事業を始める人は、信用を借りるために、この会社を頼った。}} Money also tended to come from the same community. In 1951, only 79 of 619 firms were run by a mix of communities.{{資金の出し手も、同じ共同体の仲間に限られやすかった。1951年の619社のうち、複数の共同体が混ざって経営する会社は79社だけだった。}}\n\n### Four things that keep markets alive\n\nMost real markets do not disappear. At the end, the paper gives a reason. We have ways to reduce the worry about quality.{{現実の市場は、消えずに続いているものが多い。それは、品質の不安を減らす仕組みがあるからだ、と論文は最後にまとめる。}} The first is a guarantee. If the product breaks, the seller pays, not the buyer.{{1つ目は保証。壊れたときの損を、買い手ではなく売り手が引き受ける。}} The second is a brand. It shows quality. It also lets customers punish a bad product, because they can stop buying.{{2つ目はブランド。品質を示すだけでなく、期待を裏切られた客が「もう買わない」と仕返しできる。}} The third is a chain. The paper names hotel chains and restaurant chains.{{3つ目はチェーン店で、論文はホテルとレストランのチェーンを例に挙げる。}} The fourth is a license or a degree. Doctors, lawyers and barbers have licenses. The paper says that diplomas, PhDs and even the Nobel Prize do this job to some degree.{{4つ目は資格や免許。医者、弁護士、理容師の免許のほか、高校の卒業証書や博士号、ノーベル賞まで、ある程度はこの役目を果たしている、と書いている。}}\n\nThe part about chains is easy to picture. In America, many chain restaurants stand along highways between cities. Few customers are local.{{チェーンの説明は具体的だ。米国のチェーン店は、都市と都市を結ぶ幹線道路沿いに多く、客に地元の人は少ない。}} The chain's hamburger is better than the average local one. So travelers who do not know the area choose the chain.{{チェーンのハンバーガーは、その土地の平均的な店よりはおいしい。だから、店を知らない旅人はチェーンを選ぶ。}} Local people know the area. They can choose a place they like better.{{地元をよく知る人は、もっと好きな店を選べるので、チェーンには行かない。}}\n\n## How sure are the results?\n\n### What it shows and what it does not\n\nThe paper shows that a market can disappear. It is not proof that a real used car market did.{{この論文が示したのは、市場が消えることが「ありうる」という理屈で、実際の中古車市場が消えたという証拠ではない。}} The result of zero sales comes from the setting. It depends on how quality is spread and on the number 1.5.{{1台も売れないという結果は、品質の散らばり方と、買い手が1.5倍の値打ちを感じるという設定から出ている。}} The insurance numbers and the stories from India fit the idea. But the paper did not remove other possible causes.{{保険の統計やインドの例も、理屈に合う事実を並べたもので、ほかの原因を取り除いて確かめたわけではない。}}\n\n### Later studies: the market lives, but at a discount\n\nLater studies tested the idea with real used cars. The results are mixed.{{中古車で確かめた研究は、結果が分かれている。}} A 1982 study looked at pickup trucks in America. For trucks under 10 years old, used ones did not need more repairs. A 1984 follow-up found more repairs for old trucks that had been sold recently.{{米国の小型トラックを調べた1982年の研究は、10年未満の車では、中古で買った車と新車で買った車の修理の多さに差がないとした。その後の1984年の分析では、古い車では、最近売られた車のほうが修理が多かった。}} Another study used car inspection records from Basel, Switzerland. Cars sold by private people had more defects. Cars sold by dealers had fewer.{{スイスのバーゼルの車検の記録を使った研究では、個人が売った車には欠陥が多く、業者が売った車には少なかった。}}\n\nA study from 2026 used 18 years of records on all cars and homes in Denmark.{{2026年に出た研究は、デンマークのすべての車と家庭の記録を18年分使っている。}} If you sell in the first year, you lose about 12% of the price you paid, on top of the normal fall. In the second year it is about 6%. Later it gets smaller.{{買って1年で売ると、普通の値下がりのほかに、買った値段の約12%を余分に失う。2年目なら約6%で、その後はさらに小さくなる。}} This gives a number to the puzzle at the start of the paper.{{論文の最初の謎への、数字での答えになっている。}} Why does the market survive? Some people sell a good car because they lost income. So buyers do not have to think that every car on sale is a lemon.{{それでも市場が消えないのは、収入が減って良い車を手放す人がいるので、買い手が「売るからには欠陥車だ」と決めつけなくてよいからだ、と説明している。}}\n\nFor insurance, a 2013 study in America supported Akerlof's idea.{{保険では、2013年の米国の研究がアカロフ氏の理屈を裏づけた。}} It looked at three kinds of insurance: long-term care, disability and life. Some people would be refused by insurers. They really did know more about their own risk than the insurers could see.{{介護、所得補償、生命の3つの保険で、会社が加入を断るような人たちは、自分の危険について会社が知らないことをたしかに知っていた。}} For people who would not be refused, the study found no clear gap.{{断られない人たちには、そうした差がはっきり見られなかった。}}\n\n### What about Japan?\n\nIn Japan, people often use this idea to talk about used homes.{{日本でよく当てはめられるのは、中古住宅だ。}} A 2024 government white paper on the economy cites this paper. If buyers fear a bad house, it says, sellers of good houses leave the market.{{内閣府の2024年度の経済財政白書は、この論文を引いて、買い手が質の悪い家をつかむのを恐れると、良い家の売り手が市場から去る、と説明している。}} In 2018, 14.5% of the people who got a home chose a used one. In America, Britain and France, it is over 70%.{{住宅を手に入れた人のうち、中古を選んだ割合は2018年に14.5%。米国、英国、フランスは7割を超える。}} Another estimate says that Japan is now close to 30%.{{別の調べ方では、日本でも最近は3割近いという推計もある。}} Information is not the only reason. The white paper also names a custom. Wooden houses are treated as worth nothing after a short time.{{差の理由は情報だけではない。白書は、木造の一戸建ての値打ちを早くからゼロとみなす習慣も挙げている。}}\n\nFor used cars, Japan built a system in which a third party gives points for quality.{{中古車では、第三者が品質を点数にする仕組みが広がった。}} A company called Aucnet set up an inspection firm, AIS. It uses its own 10-level scale and checks cars all over the country.{{オークネットが作った検査会社AISは、独自の10段階の評価を定め、全国を回って車を検査する。}} Thanks to this, dealers can trade cars from data alone, without seeing them. People pay to show what only the seller knew.{{このおかげで、業者は車を見ずに、データだけで売り買いできるようになった。売り手だけが知っていることを、お金をかけて見えるようにした例だ。}}\n\n**Note**: 〈For readers of the book〉The book uses prices. A good car is worth 300,000 yen, a bad one 100,000 yen, and buyers pay 200,000 yen. The paper has no such prices. It uses quality from 0 to 2.{{本は、良い車が30万円、欠陥車が10万円、買い手が払うのは20万円、という例で説明している。もとの論文にこの金額はなく、品質を0から2の数字で表している。}} The paper also does not use the word \"peach\" for a good car.{{良い車を「ピーチ」と呼ぶ言い方も、論文には出てこない。}} The ending is the biggest difference. In the book, good cars leave step by step, bad cars stay, and the market may stop working. In the paper's example, no car is sold at any price.{{違いが大きいのは結末だ。本は、良い車が抜けて欠陥車が残り、それをくり返して市場が機能しなくなりうる、と段階を追って語る。論文の計算では、どんな値段を付けても1台も売れない。}} Chapter 5 of the book gives guarantees and brands as answers. Many of these ideas are already in Section IV of the paper, in a short form.{{本の第5章で保証やブランドが対策として語られるが、その考えの多くは、この論文の第4節にすでに短く書かれている。}}\n\n## Lessons for work\n\nHaving a good product does not bring a good price. If the buyer cannot see that it is good, the price falls to the average.{{良い品を持っているだけでは、良い値段は付かない。相手に見分けられない良さは、平均の値段に引き下げられる。}} Guarantees and inspections look like costs. But they also help buyers see the difference.{{保証や検査は費用に見えるが、見分けてもらうための道具でもある。}} In the paper, a brand works not only because people know the name. It works because customers can punish it by not buying again.{{論文の説明では、ブランドが効くのは名前が知られているからだけではない。客が次から買わないという形で仕返しできるからだ。}}\n\nWhen you change a price, you also change who comes.{{値段を変えると、来る相手も変わる。}} Raise the price of insurance, and high-risk people stay. Lower the price you pay for goods, and the owners of good ones leave.{{保険料を上げれば危険の高い人が残り、買値を下げれば良い品の持ち主が去る。}} So do not only count how many people stay. Think about who stays.{{値上げや値下げの計算には、人数だけでなく、誰が残るかも入れておきたい。}}\n\n**Note**: 〈Claude's view (not in the paper)〉The part about hotel chains connects to another article in this app. It covers a 2018 study. As online reviews spread, the value of a chain name fell by about 40%.{{ホテルのチェーンの話は、このアプリの別の記事とつながる。口コミの広がりで、チェーンの看板の値打ちが約4割減ったという、2018年の研究だ。}} Travelers can now read reviews of hotels in places they do not know. So there is less need for a chain name to fill the gap. This fits the logic of a paper written 48 years earlier.{{旅人が知らない土地のホテルの中身を口コミで見られるようになれば、看板で補っていた情報の差は小さくなる。48年前の論文の理屈と合っている。}} In sales of hotels or land, the seller also knows more about old equipment and past repairs.{{ホテルや土地の売買でも、設備の傷みや過去の修理は売り手がよく知っている。}} It should help to explain clearly why you are selling and to show the repair records early. Buyers may then have less reason to suspect a lemon.{{売る理由をはっきり示し、修理の記録を先に見せることは、「欠陥があるから売るのだろう」という疑いを和らげるはずだ。}}"
+ },
+ "charts": [
+  {
+   "after": {
+    "ja": "値段を下げていくと",
+    "en": "As the price goes down"
+   },
+   "plain": true,
+   "title": {
+    "ja": "値段を下げても、買い手の払う気が追いつかない",
+    "en": "Buyers always want to pay less than the price"
+   },
+   "unit": {
+    "ja": "車の品質と値段の単位（品質は0〜2）",
+    "en": "Units of quality and price (quality runs from 0 to 2)"
+   },
+   "series": [
+    {
+     "ja": "値段",
+     "en": "Price"
+    },
+    {
+     "ja": "買い手が払ってよい額",
+     "en": "What buyers would pay"
+    }
+   ],
+   "groups": [
+    {
+     "label": {
+      "ja": "1回目の値段",
+      "en": "Price 1"
+     },
+     "values": [
+      2.0,
+      1.5
+     ]
+    },
+    {
+     "label": {
+      "ja": "2回目の値段",
+      "en": "Price 2"
+     },
+     "values": [
+      1.5,
+      1.13
+     ]
+    },
+    {
+     "label": {
+      "ja": "3回目の値段",
+      "en": "Price 3"
+     },
+     "values": [
+      1.13,
+      0.84
+     ]
+    },
+    {
+     "label": {
+      "ja": "4回目の値段",
+      "en": "Price 4"
+     },
+     "values": [
+      0.84,
+      0.63
+     ]
+    }
+   ],
+   "source": {
+    "ja": "論文のモデルの式から計算して作成。買い手の払う気に合わせて値段を下げていった場合",
+    "en": "Calculated for this article from the paper's model. At each step, the price falls to what buyers would pay"
+   }
+  },
+  {
+   "after": {
+    "ja": "現実の市場は、消えずに",
+    "en": "Most real markets do not"
+   },
+   "type": "table",
+   "title": {
+    "ja": "同じ問題が、いろいろな市場にある",
+    "en": "The same problem in different markets"
+   },
+   "cols": [
+    {
+     "ja": "片方だけが知ること",
+     "en": "What one side knows"
+    },
+    {
+     "ja": "去っていく相手",
+     "en": "Who leaves"
+    },
+    {
+     "ja": "支える仕組み",
+     "en": "What helps"
+    }
+   ],
+   "rows": [
+    {
+     "ja": "中古車",
+     "en": "Used cars",
+     "cells": [
+      {
+       "ja": "故障のくせ",
+       "en": "Its problems"
+      },
+      {
+       "ja": "良い車の売り手",
+       "en": "Sellers of good cars"
+      },
+      {
+       "ja": "保証",
+       "en": "Guarantees"
+      }
+     ]
+    },
+    {
+     "ja": "医療保険",
+     "en": "Health insurance",
+     "cells": [
+      {
+       "ja": "自分の体の具合",
+       "en": "Their own health"
+      },
+      {
+       "ja": "健康な人",
+       "en": "Healthy people"
+      },
+      {
+       "ja": "団体保険、公的な保険",
+       "en": "Group and public insurance"
+      }
+     ]
+    },
+    {
+     "ja": "雇用",
+     "en": "Jobs",
+     "cells": [
+      {
+       "ja": "自分の実力",
+       "en": "Their own ability"
+      },
+      {
+       "ja": "力をつけようとする人",
+       "en": "People who want to learn"
+      },
+      {
+       "ja": "学校の証明、免許",
+       "en": "Diplomas and licenses"
+      }
+     ]
+    },
+    {
+     "ja": "村の金貸し",
+     "en": "Village loans",
+     "cells": [
+      {
+       "ja": "返す気と返す力",
+       "en": "If they will pay back"
+      },
+      {
+       "ja": "よその貸し手",
+       "en": "Lenders from outside"
+      },
+      {
+       "ja": "人柄を知る地元の貸し手",
+       "en": "Local lenders who know people"
+      }
+     ]
+    },
+    {
+     "ja": "ふだんの商品",
+     "en": "Everyday goods",
+     "cells": [
+      {
+       "ja": "品物の質",
+       "en": "The quality"
+      },
+      {
+       "ja": "正直な売り手",
+       "en": "Honest sellers"
+      },
+      {
+       "ja": "ブランド、チェーン店",
+       "en": "Brands and chains"
+      }
+     ]
+    }
+   ],
+   "source": {
+    "ja": "論文の第3節と第4節をもとに整理して作成",
+    "en": "Made for this article from Sections III and IV of the paper"
+   }
+  }
+ ],
+ "recall": [
+  {
+   "section": "第2章 1節「レモン市場の概要」",
+   "text": "この論文を紹介している節。良い車が30万円、欠陥車が10万円のとき、買い手は20万円を基準にするので、良い車の売り手が去り、欠陥車が残る。それをくり返して市場が機能しなくなりうる、と説明する。"
+  },
+  {
+   "section": "第2章 2節「レモン市場との共通点と違い」",
+   "text": "グレシャムの法則と比べる節。どちらも良いものが消えていくが、レモン市場の原因は情報の差、貨幣の場合は違う質のものを同じ価値で通用させる制度にある、と分ける。"
+  },
+  {
+   "section": "第5章 1節「保証制度」",
+   "text": "保証には、品質の証明と、買い手の危険を減らす効果がある。ただし条件を厳しく絞ると、かえって不信感を持たれるので、中身の透明さと公平さがいる、と述べる。"
+  }
+ ],
+ "reread": [
+  "第2章 レモン市場とグレシャムの法則",
+  "第5章 情報の非対称性を克服する市場の工夫"
+ ],
+ "paper": {
+  "title": "The Market for “Lemons”: Quality Uncertainty and the Market Mechanism",
+  "info": [
+   [
+    "著者",
+    "George A. Akerlof（カリフォルニア大学バークレー校、インド統計研究所）。所属は発表時"
+   ],
+   [
+    "雑誌",
+    "The Quarterly Journal of Economics 84巻3号、488〜500ページ"
+   ],
+   [
+    "発表",
+    "1970年8月"
+   ],
+   [
+    "読んだ版",
+    "雑誌に載った最終版の全文（JSTOR）。無料では公開されておらず、読むには図書館などの契約がいる。その後の研究は、デンマークの研究（2026年）とスイスの研究（2002年の原稿）、保険の研究（2013年）の公開版で要点を確かめた。米国の小型トラックの研究は、スイスの研究での紹介による。"
+   ],
+   [
+    "この論文を取り上げている本",
+    "夏目友吾『情報の非対称性入門』全体（はじめに、第2章）"
+   ],
+   [
+    "資金",
+    "インド統計研究所とフォード財団"
+   ],
+   [
+    "ライセンス",
+    "オックスフォード大学出版局が権利を管理。論文の図表は載せず、図は論文の式と説明をもとに作った。"
+   ]
+  ],
+  "links": [
+   [
+    "論文（DOI）",
+    "https://doi.org/10.2307/1879431"
+   ],
+   [
+    "著者の回想（ノーベル賞の公式サイト）",
+    "https://www.nobelprize.org/prizes/economic-sciences/2001/akerlof/article/"
+   ],
+   [
+    "デンマークの中古車の研究（2026年、PDF）",
+    "https://www.econ.ku.dk/cebi/news/quan200397_Published_version.pdf"
+   ],
+   [
+    "スイスの中古車の研究（2002年の原稿、PDF）",
+    "https://boris.unibe.ch/142431/1/dp0202.pdf"
+   ],
+   [
+    "保険の加入拒否の研究（2013年）",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3812958"
+   ],
+   [
+    "経済財政白書2024年度 第3章第2節（PDF）",
+    "https://www5.cao.go.jp/j-j/wp/wp-je24/pdf/p030002.pdf"
+   ],
+   [
+    "中古車の検査の仕組み（レスポンス、2018年）",
+    "https://response.jp/article/2018/01/15/304716_2.html"
+   ]
+  ]
+ }
+}
