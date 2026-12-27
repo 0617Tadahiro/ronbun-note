@@ -231,15 +231,17 @@
   .pick{display:flex;align-items:center;justify-content:space-between;width:100%;max-width:720px;min-height:44px;margin:0 auto;padding:4px 16px 8px;border:0;background:none;font-family:inherit;font-size:14px;color:var(--tag);cursor:pointer}
   .pick b{color:#333;font-size:15px}.pick span{font-weight:700}
   .pick[hidden]{display:block;visibility:hidden;min-height:0;height:8px;padding:0}
-  .catbox{border:0;padding:0;margin:auto auto 0;width:100%;max-width:720px;max-height:85vh;border-radius:16px 16px 0 0;color:#333;font-family:inherit;overflow:auto;overscroll-behavior:contain}
-  .catbox[open]{animation:catup .22s ease-out}
-  .catbox::backdrop{background:rgba(8,19,26,.38)}
-  @keyframes catup{from{transform:translateY(100%)}to{transform:none}}
-  @media (prefers-reduced-motion:reduce){.catbox[open]{animation:none}}
-  .catbox div{padding:10px 20px calc(env(safe-area-inset-bottom) + 18px)}
+  /* 下から出る一覧と、削除の確認。どちらも画面いっぱいの .ov の中に、暗い幕 .dim と中身を置き、.in を付け外しして動かす（JS の ovOpen・ovClose） */
+  .ov{position:fixed;inset:0;border:0;padding:0;margin:0;width:100%;height:100%;max-width:none;max-height:none;background:none;overflow:hidden;overflow:clip;outline:0;color:#333;font-family:inherit}
+  .ov::backdrop{background:none}
+  .ov .dim{position:absolute;inset:0;background:rgba(8,19,26,.38);opacity:0;transition:opacity .28s ease;touch-action:none}
+  .ov.in .dim{opacity:1;transition-duration:.36s}
+  #catList{position:absolute;left:0;right:0;bottom:0;margin:0 auto;box-sizing:border-box;max-width:720px;max-height:85%;overflow:auto;overscroll-behavior:contain;background:#fff;border-radius:16px 16px 0 0;padding:10px 20px calc(env(safe-area-inset-bottom) + 18px);transform:translateY(100%);transition:transform .28s cubic-bezier(.4,0,.2,1);will-change:transform}
+  .ov.in #catList{transform:none;transition:transform .42s cubic-bezier(.22,.9,.28,1)}
+  @media (prefers-reduced-motion:reduce){.ov .dim,.ov #catList,.ov.in #catList,.ov .dbox,.undo{transition:none!important}}
   .catbox button{display:flex;justify-content:space-between;align-items:center;width:100%;min-height:52px;border:0;border-bottom:1px solid var(--line);background:none;padding:0 2px;font-size:16px;font-weight:700;line-height:1.4;font-family:inherit;color:#333;text-align:left;cursor:pointer}
   .catbox button:last-child{border-bottom:0}.catbox button span{font-weight:400;font-size:14px;color:#888}
-  .catbox button.on{color:var(--tag)}
+  .catbox button{transition:color .18s}.catbox button.on{color:var(--tag)}
   .pick:focus-visible,.catbox button:focus-visible{outline:2px solid #2d5a9a;outline-offset:-2px}
   .wk{font-size:13px;font-weight:700;color:#666;margin:22px 0 0;padding-bottom:6px;border-bottom:1px solid var(--line)}
   .item{width:100%;text-align:left}
@@ -247,15 +249,15 @@
   .item.read .lead{color:#b3b8be}
   .chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 6px}
   .bk{padding:18px 0;border-bottom:1px solid var(--line);-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
-  .delbox{border:0;border-radius:14px;padding:20px;width:min(340px,calc(100vw - 40px));color:#333;font-family:inherit}
-  .delbox::backdrop{background:rgba(8,19,26,.38)}
+  .delbox .dbox{position:absolute;left:50%;top:50%;box-sizing:border-box;background:#fff;border-radius:14px;padding:20px;width:min(340px,calc(100vw - 40px));opacity:0;transform:translate(-50%,-50%) scale(.95);transition:opacity .2s ease,transform .2s ease}
+  .delbox.in .dbox{opacity:1;transform:translate(-50%,-50%);transition:opacity .24s ease,transform .3s cubic-bezier(.22,.9,.28,1)}
   .delbox p{margin:0 0 16px;font-size:15px;line-height:1.7}
-  .delbox div{display:flex;gap:10px}
+  .delbox .dbtn{display:flex;gap:10px}
   .delbox button{flex:1;min-height:44px;border-radius:10px;border:1px solid #d5d9df;background:#fff;color:#333;font:700 14px/1 inherit;font-family:inherit;cursor:pointer}
   .delbox #delYes{background:#a63a2a;border-color:#a63a2a;color:#fff}
   .hint{font-size:12px;color:var(--sub);margin:14px 0 0}
-  .undo{position:fixed;left:16px;right:16px;bottom:calc(env(safe-area-inset-bottom) + 70px);max-width:560px;margin:0 auto;z-index:90;display:flex;align-items:center;gap:14px;background:#222;color:#fff;border-radius:12px;padding:6px 8px 6px 16px;font-size:13px}
-  .undo[hidden]{display:none}
+  .undo{position:fixed;left:16px;right:16px;bottom:calc(env(safe-area-inset-bottom) + 70px);max-width:560px;margin:0 auto;z-index:90;display:flex;align-items:center;gap:14px;background:#222;color:#fff;border-radius:12px;padding:6px 8px 6px 16px;font-size:13px;opacity:0;visibility:hidden;transform:translateY(14px);transition:opacity .24s ease,transform .24s ease,visibility 0s .24s}
+  .undo.show{opacity:1;visibility:visible;transform:none;transition:opacity .28s ease,transform .32s cubic-bezier(.22,.9,.28,1)}
   .undo span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
   .undo button{border:0;background:none;color:#f0c46a;font:700 13px/1 inherit;font-family:inherit;padding:12px 10px;cursor:pointer}
   .bk h3{font-size:18px;line-height:1.5;margin:0 0 4px;color:#333}
@@ -286,9 +288,9 @@
 <div class="bnav" id="bnav">
   <button data-m="feed" class="on">論文</button><button data-m="books">本</button><button data-m="saved">保存</button>
 </div>
-<dialog class="delbox" id="delBox"><p id="delText"></p><div><button id="delNo">やめる</button><button id="delYes">削除する</button></div></dialog>
-<dialog class="catbox" id="catBox" aria-label="分野を選ぶ"><div id="catList"></div></dialog>
-<div class="undo" id="undo" role="status" hidden><span id="undoText"></span><button id="undoBtn">元に戻す</button></div>
+<dialog class="ov delbox" id="delBox" autofocus aria-labelledby="delText"><div class="dim"></div><div class="dbox"><p id="delText"></p><div class="dbtn"><button id="delNo">やめる</button><button id="delYes">削除する</button></div></div></dialog>
+<dialog class="ov catbox" id="catBox" autofocus aria-label="分野を選ぶ"><div class="dim"></div><div id="catList"></div></dialog>
+<div class="undo" id="undo" role="status"><span id="undoText"></span><button id="undoBtn">元に戻す</button></div>
 <div class="toast" id="toast"></div>
 <script>
 /* 一覧は articles.json（全記事の見出しだけ）、本文は articles/<id>.json。過去の記事は消さない。 */
@@ -523,9 +525,18 @@ function bookRow(b){
     <div class="links"><span>つながる論文</span>${(b.links||[]).map(l=>{const a=LIST.find(x=>x.id===l.id);return a?`<button data-open="${esc(l.id)}">${esc(a.headline)}</button><p>${esc(l.why)}</p>`:""}).join("")}</div></div>`;
 }
 function delBook(t){ gone=[t,...gone.filter(x=>x!==t)]; lsSet(GONE,gone); lastGone=t; render(); undoBar(); }
-function undoBar(){ const u=$("undo"); clearTimeout(undoBar.t); u.hidden=!lastGone||mode!=="books"; if(u.hidden)return; $("undoText").textContent="『"+lastGone+"』を削除しました"; undoBar.t=setTimeout(()=>{lastGone=null;u.hidden=true},8000); }
+function undoBar(){ const u=$("undo"); clearTimeout(undoBar.t); const on=!!lastGone&&mode==="books"; u.classList.toggle("show",on); if(!on)return; $("undoText").textContent="『"+lastGone+"』を削除しました"; undoBar.t=setTimeout(()=>{lastGone=null;u.classList.remove("show")},8000); }
+/* 動き。端末の設定で「視差効果を減らす」にしている人には動かさない */
+const calm=()=>matchMedia("(prefers-reduced-motion:reduce)").matches, EASE="cubic-bezier(.22,.9,.28,1)";
+function ovOpen(d){ clearTimeout(d.t0); if(!d.open)d.showModal(); d.scrollTop=0; void d.offsetWidth; d.classList.add("in"); }
+function ovClose(d){ if(!d.open||!d.classList.contains("in"))return; d.classList.remove("in"); d.t0=setTimeout(()=>d.close(),calm()?0:290); }
+function fadeList(){ if(!calm())$("list").animate([{opacity:0,transform:"translateY(8px)"},{opacity:1,transform:"none"}],{duration:320,easing:EASE}); }
+function fold(el,open){   /* 本を1冊消す・戻すとき、行の高さをなめらかに変える */
+  if(!el||calm())return Promise.resolve(); const s=getComputedStyle(el), full={height:s.height,paddingTop:s.paddingTop,paddingBottom:s.paddingBottom,opacity:1,overflow:"hidden",boxSizing:s.boxSizing}, none={height:"0px",paddingTop:"0px",paddingBottom:"0px",opacity:0,overflow:"hidden",boxSizing:s.boxSizing};
+  return el.animate(open?[none,full]:[full,none],{duration:280,easing:"cubic-bezier(.4,0,.2,1)",fill:open?"none":"forwards"}).finished.catch(()=>{}); }
+const bookEl=t=>[...document.querySelectorAll(".bk")].find(x=>x.dataset.book===t);
 const inCat=c=>a=>c===ALL||a.cat===c;
-function openCats(){ $("catList").innerHTML=[ALL,...CATS].map(c=>`<button data-c="${esc(c)}" class="${c===cat?"on":""}"${c===cat?' aria-current="true"':""}>${esc(c)}<span>${LIST.filter(inCat(c)).length}本</span></button>`).join(""); $("catBox").showModal(); }
+function openCats(){ $("catList").innerHTML=[ALL,...CATS].map(c=>`<button data-c="${esc(c)}" class="${c===cat?"on":""}"${c===cat?' aria-current="true"':""}>${esc(c)}<span>${LIST.filter(inCat(c)).length}本</span></button>`).join(""); ovOpen($("catBox")); }
 function render(){
   const el=$("list");
   document.querySelectorAll("#bnav [data-m]").forEach(b=>b.classList.toggle("on",b.dataset.m===mode));
@@ -567,7 +578,7 @@ function chartHTML(c,en){
 }
 async function openArticle(id,push){
   let a=MEM[id]; if(!a){ try{a=MEM[id]=await get("articles/"+encodeURIComponent(id)+".json")}catch(e){toast("記事を読み込めませんでした");return} }
-  cur=id; const p=a.paper;
+  const cur0=cur; cur=id; const p=a.paper;
   $("detailBody").innerHTML=`<div class="dcontent">
     <h1 class="dtitle">${esc(a.headline)}</h1><div class="otitle">原題：${esc(p.title)}</div>
     <div class="dmeta">${esc(a.kind)}　${esc(a.journal)}　${esc(a.year)}</div>
@@ -575,10 +586,11 @@ async function openArticle(id,push){
     <div class="body">${md(a.body,a)}</div>${recallBox(a)}
     <section class="shared sources info"><h4>論文の情報</h4><dl>${p.info.map(x=>`<dt>${esc(x[0])}</dt><dd>${esc(x[1])}</dd>`).join("")}</dl>${p.links.map(x=>ext(x[1],x[0])).join("")}</section>
     <div class="actions"><button class="btn btn-save" id="saveBtn"></button><button class="btn btn-save" id="readBtn"></button></div></div>`;
-  const d=$("detail"); if(!d.classList.contains("on"))listY=window.scrollY;
+  const d=$("detail"), fresh=!cur0; if(leaving){leaving.cancel();leaving=null;d.classList.remove("on","slide")} if(!d.classList.contains("on"))listY=window.scrollY;
   d.classList.add("on"); $("bnav").classList.add("hide"); addEnglish(a);
   (a.charts||[]).forEach(c=>[[".jaview","ja"],[".enview","en"]].forEach(([s,l])=>{ const q=[...d.querySelectorAll(s+" p")].find(x=>x.textContent.startsWith(c.after[l])); if(q)q.insertAdjacentHTML("afterend",chartHTML(c,l==="en")); }));
   marks2(); d.scrollTo(0,0);
+  if(fresh&&!calm()){ d.classList.add("slide"); const v=d.animate([{transform:"translateX(100%)"},{transform:"none"}],{duration:360,easing:EASE}); v.onfinish=v.oncancel=()=>{ if(!d.style.transform&&!leaving)d.classList.remove("slide"); }; }
   if(push!==false){ try{history.pushState({id},"","#"+id)}catch(e){} }
 }
 function marks2(){ const s=saved.includes(cur),r=read.includes(cur),a=$("saveBtn"),b=$("readBtn"); if(!a)return;
@@ -588,8 +600,11 @@ function flip(k,id){
   if(k==="s"){saved=N;lsSet("ronbun_saved_v1",N);toast(on?"保存しました":"保存を解除しました")} else {read=N;lsSet("ronbun_read_v1",N);toast(on?"「読んだ」にしました":"「読んだ」を取り消しました")}
   marks2(); render();
 }
-function closeArticle(){ wpClose(); $("detail").classList.remove("on"); slideReset(); $("bnav").classList.remove("hide"); document.querySelectorAll(".dhead .langsw").forEach(x=>x.remove()); cur=null; render(); lastY=listY; window.scrollTo(0,listY); }
-$("backBtn").onclick=()=>{ if(history.state&&history.state.id)history.back(); else { try{history.replaceState(null,"",location.pathname)}catch(e){} closeArticle(); } };
+let leaving=null, tapBack=false;   /* 戻るボタンを押したときだけ右へ流す。指で払ったときと、端末の戻る操作のときは、もう動いているので流さない */
+function closeArticle(){ wpClose(); const d=$("detail"), go=tapBack&&!d.classList.contains("slide")&&!calm(); tapBack=false; if(!go){ d.classList.remove("on"); slideReset(); }
+  else { d.classList.add("slide"); leaving=d.animate([{transform:"none"},{transform:"translateX(100%)"}],{duration:280,easing:"cubic-bezier(.4,0,.2,1)",fill:"forwards"}); const v=leaving; v.onfinish=()=>{ if(leaving!==v)return; d.classList.remove("on"); slideReset(); v.cancel(); leaving=null; }; }
+  $("bnav").classList.remove("hide"); document.querySelectorAll(".dhead .langsw").forEach(x=>x.remove()); cur=null; render(); lastY=listY; window.scrollTo(0,listY); }
+$("backBtn").onclick=()=>{ if(leaving)return; tapBack=true; if(history.state&&history.state.id)history.back(); else { try{history.replaceState(null,"",location.pathname)}catch(e){} closeArticle(); } };
 /* 記事を右へスライドすると戻る（3つのアプリで同じ作り）。縦に動かし始めた指では動かさない */
 function slideReset(){ const d=document.getElementById("detail"); d.classList.remove("slide"); d.style.transition=d.style.transform=""; }
 (function(){
@@ -607,21 +622,33 @@ function slideReset(){ const d=document.getElementById("detail"); d.classList.re
 })();
 window.addEventListener("popstate",e=>{ const id=e.state&&e.state.id; if(id)openArticle(id,false); else if(cur)closeArticle(); });
 let hold=0, hx=0, hy=0;
-const askDel=t=>{ clearTimeout(hold); held=true; const d=$("delBox"); if(d.open)return; $("delText").textContent="『"+t+"』を一覧から削除しますか？"; d.dataset.t=t; d.showModal(); };
+const askDel=t=>{ clearTimeout(hold); held=true; const d=$("delBox"); if(d.open)return; $("delText").textContent="『"+t+"』を一覧から削除しますか？"; d.dataset.t=t; ovOpen(d); };
 $("list").addEventListener("pointerdown",e=>{ held=false; const b=e.target.closest(".bk"); clearTimeout(hold); if(!b||e.button)return; hx=e.clientX; hy=e.clientY; hold=setTimeout(()=>askDel(b.dataset.book),500); });
 $("list").addEventListener("pointermove",e=>{ if(Math.hypot(e.clientX-hx,e.clientY-hy)>10)clearTimeout(hold); });
 ["pointerup","pointercancel","pointerleave"].forEach(n=>$("list").addEventListener(n,()=>clearTimeout(hold)));
 $("list").addEventListener("contextmenu",e=>{ const b=e.target.closest(".bk"); if(b){e.preventDefault();askDel(b.dataset.book)} });
-$("delNo").onclick=()=>$("delBox").close();
-$("delYes").onclick=()=>{ const d=$("delBox"); d.close(); delBook(d.dataset.t); };
-$("delBox").onpointerdown=e=>{ if(e.target===e.currentTarget)e.currentTarget.close(); };
+$("delNo").onclick=()=>ovClose($("delBox"));
+$("delYes").onclick=()=>{ const d=$("delBox"), k=d.dataset.t; if(!d.classList.contains("in"))return; ovClose(d); fold(bookEl(k),false).then(()=>delBook(k)); };
+$("delBox").onpointerdown=e=>{ if(e.target.className==="dim")ovClose(e.currentTarget); };
 $("pick").onclick=openCats;
-$("catBox").onclick=e=>{ const b=e.target.closest("[data-c]"); if(b){ cat=b.dataset.c; render(); window.scrollTo(0,0); } if(b||e.target===e.currentTarget)$("catBox").close(); };
-(()=>{ const d=$("catBox"); let y=null; d.addEventListener("touchstart",e=>{ y=d.scrollTop?null:e.touches[0].clientY; },{passive:true}); d.addEventListener("touchmove",e=>{ if(y!==null&&e.touches[0].clientY-y>60){ y=null; d.close(); } },{passive:true}); })();
-$("undoBtn").onclick=()=>{ gone=gone.filter(x=>x!==lastGone); lsSet(GONE,gone); lastGone=null; render(); undoBar(); };
+$("catBox").onclick=e=>{ const b=e.target.closest("[data-c]"), d=e.currentTarget; if(!d.classList.contains("in"))return;
+  if(b&&b.dataset.c!==cat){ cat=b.dataset.c; d.querySelectorAll("[data-c]").forEach(x=>x.classList.toggle("on",x===b)); render(); window.scrollTo(0,0); fadeList(); }
+  if(b||e.target.className==="dim")ovClose(d); };
+["delBox","catBox"].forEach(k=>$(k).addEventListener("cancel",e=>{ e.preventDefault(); ovClose($(k)); }));   /* Esc・端末の戻る */
+/* 分野の一覧は、指に付いて下がる。速く払うか、3割より下で放すと閉じ、それより上なら元へ戻る */
+(()=>{ const d=$("catBox"), p=$("catList"), dim=d.querySelector(".dim"); let y0=null, dy=0, py=0, pt=0, v=0, on=false;
+  const clear=()=>{ p.style.transition=p.style.transform=dim.style.transition=dim.style.opacity=""; };
+  d.addEventListener("touchstart",e=>{ y0=e.touches.length===1&&d.classList.contains("in")&&(p.scrollTop<=0||!p.contains(e.target))?e.touches[0].clientY:null; dy=v=0; on=false; py=y0; pt=e.timeStamp; },{passive:true});
+  d.addEventListener("touchmove",e=>{ if(y0===null){ if(!p.contains(e.target)&&e.cancelable)e.preventDefault(); return; } const y=e.touches[0].clientY; dy=y-y0;
+    if(!on){ if(dy<-6&&p.contains(e.target)&&p.scrollHeight>p.clientHeight+1){ y0=null; return; } if(dy>6){ on=true; y0=y; dy=0; } }
+    if(e.cancelable)e.preventDefault(); if(!on)return; dy=Math.max(0,dy); const dt=e.timeStamp-pt; if(dt>0){ v=(y-py)/dt; py=y; pt=e.timeStamp; }
+    p.style.transition=dim.style.transition="none"; p.style.transform="translateY("+dy+"px)"; dim.style.opacity=Math.max(0,1-dy/p.offsetHeight); },{passive:false});
+  const end=ok=>e=>{ if(!on){ y0=null; return; } on=false; y0=null; if(e.timeStamp-pt>90)v=0; const shut=ok&&(v>.45||dy>p.offsetHeight*.3); void p.offsetWidth; clear(); if(shut)ovClose(d); };
+  d.addEventListener("touchend",end(true)); d.addEventListener("touchcancel",end(false)); })();
+$("undoBtn").onclick=()=>{ const k=lastGone; if(!k)return; gone=gone.filter(x=>x!==k); lsSet(GONE,gone); lastGone=null; render(); undoBar(); fold(bookEl(k),true); };
 $("list").onclick=e=>{ if(held){held=false;return}  const o=e.target.closest("[data-open]")||e.target.closest("[data-id]"); if(o)openArticle(o.dataset.open||o.dataset.id); };
 $("list").onkeydown=e=>{ if(e.key==="Enter"&&e.target.matches("[data-id]"))openArticle(e.target.dataset.id); if(e.key==="Delete"&&e.target.matches("[data-book]"))askDel(e.target.dataset.book); };
-$("bnav").onclick=e=>{ const b=e.target.closest("[data-m]"); if(b){mode=b.dataset.m;lastGone=null;render();undoBar();window.scrollTo(0,0)} };
+$("bnav").onclick=e=>{ const b=e.target.closest("[data-m]"); if(b){const same=mode===b.dataset.m;mode=b.dataset.m;lastGone=null;render();undoBar();if(same){window.scrollTo({top:0,behavior:calm()?"auto":"smooth"})}else{window.scrollTo(0,0);fadeList()}} };
 window.addEventListener("scroll",()=>{ if(cur)return; const y=window.scrollY; if(y>lastY+8&&y>120)$("bnav").classList.add("hide"); else if(y<lastY-8)$("bnav").classList.remove("hide"); lastY=y; },{passive:true});
 /* しばらくしてアプリに戻ったとき、一覧を見ていれば読み直す */
 let lastLoad=Date.now();
