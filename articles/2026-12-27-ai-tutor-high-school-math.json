@@ -1,0 +1,204 @@
+{
+ "id": "2026-12-27-ai-tutor-high-school-math",
+ "week": "2026-12-27",
+ "headline": "AIで練習した高校生は、AIなしの試験で17%低い点　答えを写していた",
+ "summary": "トルコの高校生約1,000人をくじで分けた実験。ふつうのチャットAIでは力が落ち、答えを言わずヒントだけ出すAIでは落ちなかった。本人は気づいていない。",
+ "fields": [
+  "AIと仕事",
+  "ビジネスに使える心理学"
+ ],
+ "kind": "新しい論文",
+ "journal": "PNAS（米国科学アカデミー紀要）",
+ "year": "2025年",
+ "doi": "10.1073/pnas.2422633122",
+ "cat": "AI",
+ "body": "## 結論\n\n数学の練習でAIを使えた高校生は、練習の点が48%高かった。ところが、AIを取り上げて同じような問題を解かせると、初めから使わなかった生徒より17%低かった。答えを教えず、ヒントだけを出すように作ったAIでは、練習の点は127%高く、試験の点も落ちなかった。ただし、上がってもいない。そして生徒は、自分が学べていないことに気づいていなかった。\n\n## 論文の背景\n\n著者は、ペンシルベニア大学のハムサ・バスタニ氏、オズバート・バスタニ氏、スング氏ら6人。現地での実験の運営を受け持った、数学の教師も入っている。米国科学アカデミーの雑誌PNASの2025年7月1日号に、査読を経て載った。AIで仕事が速くなるという研究は多い。この論文は、AIを使う人の腕前がどうなるかを、大きなくじ引きの実験で初めて確かめたものの1つなので選んだ。\n\n### 自動操縦と、腕の衰え\n\n機械に任せると、人は経験を積む機会を失う。米国の航空当局は、自動操縦に頼りすぎないよう操縦士に勧めたことがある。ふだんは機械のほうがうまくても、機械が止まったときに飛ばせなければ困るからだ。\n\nAIには、もう1つ事情がある。自信たっぷりに間違えることだ。使う人は、答えを疑い、直さなければならない。その力は、自分で解いて身につけるものだ。AIに任せて力がつかなければ、AIの間違いにも気づけなくなる。一方で、AIを1人1人に付く家庭教師にできるのでは、という期待も大きい。勉強の助けになるのか、じゃまになるのか。実際の教室で確かめた証拠が足りなかった。\n\n## 問いとデータ\n\n問いは、AIを使って練習した生徒は、AIなしの試験でどうなるか。AIの作りを変えると、結果は変わるか。場所は、トルコの大きな高校。2023年の秋学期に、9〜11年生（日本の中学3年から高校2年にあたる）の約50クラス、1,000人近くが参加した。授業は90分で4回。その学期の数学の約15%にあたる。\n\n## 分析の方法\n\n### 教わる、練習する、1人で解く\n\n90分は3つに分かれる。先生が前に習ったところを復習する。生徒が練習問題を解く。最後に、教科書もパソコンも閉じて試験を受ける。試験の問題は、練習した問題とよく似た考え方のものが、1つずつ対応している。どちらの点も成績に入るので、手は抜けない。\n\n違うのは、真ん中の練習だけだ。クラスごとに、くじで3つに分けた。1つは、いつもどおり教科書とノートだけ。1つは、ふつうのチャットAIとほぼ同じもの。もう1つは、先生の知恵を入れた「家庭教師型」のAIだ。中身はどちらもGPT-4で、違うのは裏で与えた指示だけになる。\n\n家庭教師型には、2つの工夫がある。答えを言わず、ヒントで導くこと。そして、問題ごとの正しい解き方と、生徒がよくする間違いを、先生があらかじめ書いて渡しておくこと。手間はかかるが、AIが間違いを教える心配が減る。採点は、学校の外の人に頼んだ。\n\n## 明らかになったこと\n\n### 練習ではできる。1人になると、できない\n\n1点満点に直すと、教科書だけの組の練習の平均は0.28点。ふつうのAIの組はそれより0.137点（48%）、家庭教師型は0.361点（127%）高かった。そのあとの試験では、教科書だけの組が0.32点。ふつうのAIの組は、それより0.054点（17%）低い。家庭教師型の組は、差がなかった。\n\n練習であれだけできたのに、家庭教師型でも試験の点は伸びなかった。練習中に答え合わせまでできてしまうので、練習の点は実力より高く出ているのだろう、と著者は説明する。\n\n### AIの間違いのせいではない。写していたからだ\n\nふつうのAIは、よく間違えた。57問について「答えは？」と10回ずつ聞くと、正しく答えたのは51%だけだった。では、間違いを教えられたから、試験でもできなかったのか。違った。AIがよく間違えた問題では、練習の点は下がっていた。だが、対応する試験の問題で、とくに点が悪くなってはいない。間違った考え方を覚え込んだのなら、試験にも出るはずだ。\n\nもう1つの手がかりは、足し算や掛け算のような単純な計算の間違いだ。生徒が読んで考えていれば、すぐ気づく。ところが、考え方の間違いと同じくらい、そのまま答えに書かれていた。答えを写していただけ、と考えるのが自然だ。\n\n### 聞き方が、使ううちに分かれていった\n\n生徒がAIに送った言葉も調べた。初めての1回目は、ふつうのAIの組の56%、家庭教師型の組の42%が、問題文をそのまま送るか、答えを聞いていた。1回目の授業の全部の問題で見ると、ふつうのAIでは67%に増え、家庭教師型では37%に減った。聞けば答えが出ると分かれば、答えを聞くようになる。出てこないと分かれば、自分の考えを書いたり、どこが分からないかを尋ねたりする。道具の作りが、使う人の習慣を作っていた。\n\n### 本人は気づかない\n\nふつうのAIの組は、試験の点が下がったのに、学びが減ったとは思っていなかった。家庭教師型の組は、点が上がっていないのに、よくできたと感じていた。練習では、AIのおかげで、できる生徒とそうでない生徒の差が縮まった。だが、AIを外した試験では、差はもとに戻っていた。\n\n## 結果の確かさ\n\n### 強いところと弱いところ\n\n1,000人近くをくじで分け、何を調べるかを前もって登録し、外の人が採点した。手続きはしっかりしている。資金はペンシルベニア大学の中の基金で、AIの会社からではない。利害関係もないと申告している。ただし、1つの国の1つの高校の、数学だけの話だ。試験は練習のすぐあとで、何か月もたったあとの力は分からない。17%という低下の大きさにも幅がある。2023年の秋のAIなので、いまのものはずっと正確になり、生徒の慣れも進んだ。\n\n### 作りしだいで、伸びることもある\n\n米国のハーバード大学では、物理の授業で、よく作り込んだAIの家庭教師と、教室での話し合い中心の授業を比べた。学生194人が、両方を1回ずつ受ける形だ。授業の前の点は真ん中で2.75点。授業のあとは、教室の組が3.5点、AIの組が4.5点になった。2025年に査読を経て載った論文だ。こちらも、正しい解き方を先に渡し、順番に1歩ずつ進ませる作りだった。ただし、相手は大学生で、試験は授業の直後。点は成績に入らない。トルコの実験と合わせると、AIだから伸びるのでも、AIだから落ちるのでもない。どう作り、何を生徒にさせるかで分かれる。\n\n### 日本ではどうか\n\n日本の学校で、同じようにくじで分けて学力を比べた研究は、探した範囲では見つからなかった。経済協力開発機構（OECD）の2024年の調査では、中学校でAIを使ったと答えた先生の割合が2割に届かない国の1つに、日本が挙がっている。先生の使い方が決まらないうちに、生徒が家で使い始めている。\n\n## 実務への示唆\n\n著者の結論は、AIを使うなということではない。学ぶことが目的の場面では、答えをすぐに渡さない作りにする。それだけで、害はほとんど消えた。ただ、いまの家庭教師型は、聞かれるのを待つだけだ。良い先生のように、分かっていないところを見つけて問いかけてくるものを作るのが、次の課題だという。\n\n会社の新人教育にも、そのまま当てはまる。AIに下書きをさせれば、1日目から仕事は速い。だが、何年かあとに、AIの間違いを見抜ける人が育っているかは別の話だ。\n\n**補足**：〈Claudeの考え（論文には書かれていない）〉論文を自分の勉強に使うなら、やることは簡単だと思う。先に自分の答えを書いてから、AIに見せる。「答えは言わず、どこで間違えたかだけ教えて」と頼む。最後に、AIを閉じて、似た問題を1つ解いてみる。解けなければ、分かったつもりだったということになる。ホテルの新人なら、苦情への返事や売上の読み方が同じ話になる。初めの1か月は自分で書かせ、AIには添削だけをさせる。月に1度はAIなしで書く日を作る。手間は増えるが、AIの文がおかしいときに気づける人を残すための費用だと考えたい。",
+ "en": {
+  "level": 1,
+  "headline": "Students who practiced with AI scored 17% lower without it. They had copied the answers",
+  "body": "## Conclusion\n\nHigh school students could use AI for math practice. Their practice scores were 48% higher. Then the AI was taken away, and they took a test on similar problems. They did 17% worse than students who never had it.{{数学の練習でAIを使えた高校生は、練習の点が48%高かった。ところが、AIを取り上げて同じような問題を解かせると、初めから使わなかった生徒より17%低かった。}} A second AI gave only hints, not answers. With it, practice scores were 127% higher, and test scores did not fall. But they did not rise, either.{{答えを教えず、ヒントだけを出すように作ったAIでは、練習の点は127%高く、試験の点も落ちなかった。ただし、上がってもいない。}} And the students did not notice that they had learned less.{{そして生徒は、自分が学べていないことに気づいていなかった。}}\n\n## Background of the paper\n\nSix people wrote it, led by Hamsa Bastani, Osbert Bastani and Alp Sungu of the University of Pennsylvania. One of the six is a math teacher who helped to run the study. It came out in PNAS, the journal of the U.S. National Academy of Sciences, in July 2025 after peer review.{{著者は、ペンシルベニア大学のハムサ・バスタニ氏、オズバート・バスタニ氏、スング氏ら6人。現地での実験の運営を受け持った、数学の教師も入っている。米国科学アカデミーの雑誌PNASの2025年7月1日号に、査読を経て載った。}} Many studies show that AI speeds up work. This is one of the first large lottery tests of what happens to the skills of the person who uses it.{{AIで仕事が速くなるという研究は多い。この論文は、AIを使う人の腕前がどうなるかを、大きなくじ引きの実験で初めて確かめたものの1つなので選んだ。}}\n\n### Autopilot and lost skills\n\nWhen a machine does the work, people lose the chance to practice. The U.S. aviation agency once told pilots to use autopilot less. The machine may fly better on most days. But pilots must be able to fly when it stops.{{機械に任せると、人は経験を積む機会を失う。米国の航空当局は、自動操縦に頼りすぎないよう操縦士に勧めたことがある。ふだんは機械のほうがうまくても、機械が止まったときに飛ばせなければ困るからだ。}}\n\nAI has one more problem. It makes mistakes in a confident voice. Users must doubt the answer and fix it. That skill comes from solving problems yourself. If AI does it all, you will not see its mistakes.{{AIには、もう1つ事情がある。自信たっぷりに間違えることだ。使う人は、答えを疑い、直さなければならない。その力は、自分で解いて身につけるものだ。AIに任せて力がつかなければ、AIの間違いにも気づけなくなる。}} Still, many people hope that AI can be a private teacher for every student. Does it help learning, or hurt it? There was little proof from real classrooms.{{一方で、AIを1人1人に付く家庭教師にできるのでは、という期待も大きい。勉強の助けになるのか、じゃまになるのか。実際の教室で確かめた証拠が足りなかった。}}\n\n## Question and data\n\nThe question is simple. After practice with AI, how do students do on a test without it? And does the design of the AI matter?{{問いは、AIを使って練習した生徒は、AIなしの試験でどうなるか。AIの作りを変えると、結果は変わるか。}} It took place at a large high school in Turkey in the fall of 2023. Nearly 1,000 students in about 50 classes took part, in grades 9 to 11. There were four sessions of 90 minutes. They covered about 15% of the term's math.{{場所は、トルコの大きな高校。2023年の秋学期に、9〜11年生（日本の中学3年から高校2年にあたる）の約50クラス、1,000人近くが参加した。授業は90分で4回。その学期の数学の約15%にあたる。}}\n\n## Method\n\n### Learn, practice, then solve alone\n\nEach session had three parts. The teacher reviewed a topic. Students did practice problems. Then they closed books and laptops and took a test. Each test problem matched a practice problem with a very similar idea. Both scores counted for the final grade.{{90分は3つに分かれる。先生が前に習ったところを復習する。生徒が練習問題を解く。最後に、教科書もパソコンも閉じて試験を受ける。試験の問題は、練習した問題とよく似た考え方のものが、1つずつ対応している。どちらの点も成績に入るので、手は抜けない。}}\n\nOnly the practice part differed. A lottery put each class into one of three groups. The first used books and notes as usual. The second used AI much like a normal chatbot. The third used a tutor AI with advice from teachers. Both ran on GPT-4. Only the hidden instructions were different.{{違うのは、真ん中の練習だけだ。クラスごとに、くじで3つに分けた。1つは、いつもどおり教科書とノートだけ。1つは、ふつうのチャットAIとほぼ同じもの。もう1つは、先生の知恵を入れた「家庭教師型」のAIだ。中身はどちらもGPT-4で、違うのは裏で与えた指示だけになる。}}\n\nThe tutor AI had two special points. It gave hints and never the answer. Also, teachers wrote down the right solution and common mistakes for each problem. This took work, but the AI was less likely to teach something wrong. People from outside the school marked the papers.{{家庭教師型には、2つの工夫がある。答えを言わず、ヒントで導くこと。そして、問題ごとの正しい解き方と、生徒がよくする間違いを、先生があらかじめ書いて渡しておくこと。手間はかかるが、AIが間違いを教える心配が減る。採点は、学校の外の人に頼んだ。}}\n\n## Findings\n\n### Good in practice, worse alone\n\nOn a scale from 0 to 1, the book group scored 0.28 in practice. The normal AI group was 0.137 higher, or 48%. The tutor AI group was 0.361 higher, or 127%.{{1点満点に直すと、教科書だけの組の練習の平均は0.28点。ふつうのAIの組はそれより0.137点（48%）、家庭教師型は0.361点（127%）高かった。}} On the test after that, the book group scored 0.32. The normal AI group was 0.054 lower, or 17%. The tutor AI group showed no gap.{{そのあとの試験では、教科書だけの組が0.32点。ふつうのAIの組は、それより0.054点（17%）低い。家庭教師型の組は、差がなかった。}}\n\nThe tutor AI group did so well in practice, yet its test scores did not rise. The authors give one reason. Students could check their answers with it during practice. So the practice score looked better than their real skill.{{練習であれだけできたのに、家庭教師型でも試験の点は伸びなかった。練習中に答え合わせまでできてしまうので、練習の点は実力より高く出ているのだろう、と著者は説明する。}}\n\n### Not AI's mistakes, but copying\n\nThe normal AI was often wrong. The authors asked it for the answer to each of 57 problems, ten times each. It was right only 51% of the time. Did wrong teaching cause the bad test scores?{{ふつうのAIは、よく間違えた。57問について「答えは？」と10回ずつ聞くと、正しく答えたのは51%だけだった。では、間違いを教えられたから、試験でもできなかったのか。}} It did not. On problems where the AI was often wrong, practice scores fell. But the matching test problems were not clearly worse. If students had learned the wrong idea, it would show on the test.{{違った。AIがよく間違えた問題では、練習の点は下がっていた。だが、対応する試験の問題で、とくに点が悪くなってはいない。間違った考え方を覚え込んだのなら、試験にも出るはずだ。}}\n\nThere is another clue. Sometimes the AI made simple mistakes in arithmetic. A student who reads and thinks would notice. But these mistakes hurt practice scores as much as wrong ideas did. The natural reading is that students just copied.{{もう1つの手がかりは、足し算や掛け算のような単純な計算の間違いだ。生徒が読んで考えていれば、すぐ気づく。ところが、考え方の間違いと同じくらい、そのまま答えに書かれていた。答えを写していただけ、と考えるのが自然だ。}}\n\n### Their questions moved apart\n\nThe authors also read the messages. In the very first one, 56% of the normal AI group just sent the problem or asked for the answer. In the tutor AI group, it was 42%.{{生徒がAIに送った言葉も調べた。初めての1回目は、ふつうのAIの組の56%、家庭教師型の組の42%が、問題文をそのまま送るか、答えを聞いていた。}} Over all problems in the first session, it rose to 67% with the normal AI and fell to 37% with the tutor AI. If asking gives you the answer, you keep asking. If it does not, you write your own idea or ask for help. The tool shaped the habit.{{1回目の授業の全部の問題で見ると、ふつうのAIでは67%に増え、家庭教師型では37%に減った。聞けば答えが出ると分かれば、答えを聞くようになる。出てこないと分かれば、自分の考えを書いたり、どこが分からないかを尋ねたりする。道具の作りが、使う人の習慣を作っていた。}}\n\n### They did not notice\n\nThe normal AI group scored lower on the test. But they did not think that they had learned less. The tutor AI group did not score higher, yet they felt that they had done well.{{ふつうのAIの組は、試験の点が下がったのに、学びが減ったとは思っていなかった。家庭教師型の組は、点が上がっていないのに、よくできたと感じていた。}} In practice, AI made the gap between strong and weak students smaller. On the test without AI, the gap was back.{{練習では、AIのおかげで、できる生徒とそうでない生徒の差が縮まった。だが、AIを外した試験では、差はもとに戻っていた。}}\n\n## How sure are the results?\n\n### Strong and weak points\n\nNearly 1,000 students were split by lottery. The plan was registered in advance, and people from outside marked the tests. The method is solid. The money came from funds inside the University of Pennsylvania, not from an AI company. The authors report no conflicts of interest.{{1,000人近くをくじで分け、何を調べるかを前もって登録し、外の人が採点した。手続きはしっかりしている。資金はペンシルベニア大学の中の基金で、AIの会社からではない。利害関係もないと申告している。}} But this is one high school in one country, and only math. The test came right after practice. We do not know about skills months later. The true fall may be larger or smaller than 17%. The AI was from fall 2023. Today's AI is much more exact, and students are more used to it.{{ただし、1つの国の1つの高校の、数学だけの話だ。試験は練習のすぐあとで、何か月もたったあとの力は分からない。17%という低下の大きさにも幅がある。2023年の秋のAIなので、いまのものはずっと正確になり、生徒の慣れも進んだ。}}\n\n### With good design, students can gain\n\nHarvard University tested AI in a physics course. It compared a carefully built AI tutor with an active class full of discussion. The 194 students did both, one each week. The middle score was 2.75 before the lesson. After it, the class group had 3.5 and the AI group had 4.5. This paper came out in 2025 after peer review.{{米国のハーバード大学では、物理の授業で、よく作り込んだAIの家庭教師と、教室での話し合い中心の授業を比べた。学生194人が、両方を1回ずつ受ける形だ。授業の前の点は真ん中で2.75点。授業のあとは、教室の組が3.5点、AIの組が4.5点になった。2025年に査読を経て載った論文だ。}} This AI was also given the right solutions, and it led students step by step. But they were college students, the test came right away, and it did not count for grades. Put the two studies together. AI itself does not raise or lower learning. It depends on the design and on what students must do.{{こちらも、正しい解き方を先に渡し、順番に1歩ずつ進ませる作りだった。ただし、相手は大学生で、試験は授業の直後。点は成績に入らない。トルコの実験と合わせると、AIだから伸びるのでも、AIだから落ちるのでもない。どう作り、何を生徒にさせるかで分かれる。}}\n\n### What about Japan?\n\nWe found no study in Japan that used a lottery in the same way. In an OECD survey from 2024, Japan is among the countries where fewer than 20% of middle school teachers used AI. Students are starting to use it at home before teachers have decided how.{{日本の学校で、同じようにくじで分けて学力を比べた研究は、探した範囲では見つからなかった。経済協力開発機構（OECD）の2024年の調査では、中学校でAIを使ったと答えた先生の割合が2割に届かない国の1つに、日本が挙がっている。先生の使い方が決まらないうちに、生徒が家で使い始めている。}}\n\n## Lessons for work\n\nThe authors do not say that we should stop using AI. When the goal is learning, the tool should not hand over the answer. That alone removed most of the harm. But this tutor AI only waits for questions. A good teacher finds what you do not understand and asks about it. Building such an AI is the next task.{{著者の結論は、AIを使うなということではない。学ぶことが目的の場面では、答えをすぐに渡さない作りにする。それだけで、害はほとんど消えた。ただ、いまの家庭教師型は、聞かれるのを待つだけだ。良い先生のように、分かっていないところを見つけて問いかけてくるものを作るのが、次の課題だという。}}\n\nThe same is true for new workers. With AI, their drafts are fast from day one. Will they see the AI's mistakes some years later? That is another question.{{会社の新人教育にも、そのまま当てはまる。AIに下書きをさせれば、1日目から仕事は速い。だが、何年かあとに、AIの間違いを見抜ける人が育っているかは別の話だ。}}\n\n**Note**: 〈Claude's view (not in the paper)〉How can you use this for your own study? Write your answer first, and then show it to the AI. Ask it to point to the mistake and not to give the answer. Last, close the AI and solve one similar problem. If you cannot, you only felt that you understood.{{論文を自分の勉強に使うなら、やることは簡単だと思う。先に自分の答えを書いてから、AIに見せる。「答えは言わず、どこで間違えたかだけ教えて」と頼む。最後に、AIを閉じて、似た問題を1つ解いてみる。解けなければ、分かったつもりだったということになる。}} For new hotel staff, think of answers to complaints or sales reports. In the first month, let them write by themselves, and use AI only to check. Once a month, have a day without AI. It takes more time. But it is the price of keeping people who notice when the AI is wrong.{{ホテルの新人なら、苦情への返事や売上の読み方が同じ話になる。初めの1か月は自分で書かせ、AIには添削だけをさせる。月に1度はAIなしで書く日を作る。手間は増えるが、AIの文がおかしいときに気づける人を残すための費用だと考えたい。}}"
+ },
+ "charts": [
+  {
+   "after": {
+    "ja": "1点満点に直すと、",
+    "en": "On a scale from 0 to 1,"
+   },
+   "plain": true,
+   "title": {
+    "ja": "教科書だけの組を100としたときの点",
+    "en": "Scores when the book group is 100"
+   },
+   "unit": {
+    "ja": "教科書とノートだけで練習した組＝100",
+    "en": "Group with only books and notes = 100"
+   },
+   "series": [
+    {
+     "ja": "練習",
+     "en": "Practice"
+    },
+    {
+     "ja": "試験",
+     "en": "Test"
+    }
+   ],
+   "groups": [
+    {
+     "label": {
+      "ja": "教科書だけ",
+      "en": "Books only"
+     },
+     "values": [
+      100,
+      100
+     ]
+    },
+    {
+     "label": {
+      "ja": "ふつうのAI",
+      "en": "Normal AI"
+     },
+     "values": [
+      148,
+      83
+     ]
+    },
+    {
+     "label": {
+      "ja": "家庭教師型のAI",
+      "en": "Tutor AI"
+     },
+     "values": [
+      227,
+      99
+     ]
+    }
+   ],
+   "source": {
+    "ja": "論文の表1の数字から計算して作成。家庭教師型の試験の1の差は、偶然の範囲",
+    "en": "Worked out from Table 1. The gap of 1 for the tutor AI on the test may be chance"
+   }
+  },
+  {
+   "after": {
+    "ja": "家庭教師型には、2つの工夫がある。",
+    "en": "The tutor AI had two special points."
+   },
+   "type": "table",
+   "title": {
+    "ja": "2つのAIは、裏の指示だけが違う",
+    "en": "Only the hidden instructions differ"
+   },
+   "cols": [
+    {
+     "ja": "ふつうのAI",
+     "en": "Normal AI"
+    },
+    {
+     "ja": "家庭教師型",
+     "en": "Tutor AI"
+    }
+   ],
+   "rows": [
+    {
+     "ja": "答えを聞かれたら",
+     "en": "If asked for the answer",
+     "cells": [
+      {
+       "ja": "答えを出す",
+       "en": "It gives the answer"
+      },
+      {
+       "ja": "ヒントを出す",
+       "en": "It gives a hint"
+      }
+     ]
+    },
+    {
+     "ja": "正しい解き方",
+     "en": "The right solution",
+     "cells": [
+      {
+       "ja": "渡していない",
+       "en": "Not given to it"
+      },
+      {
+       "ja": "先生が渡してある",
+       "en": "Given by teachers"
+      }
+     ]
+    },
+    {
+     "ja": "答えだけを求める生徒（初回の授業）",
+     "en": "Students who only wanted the answer (first session)",
+     "cells": [
+      {
+       "ja": "56%から67%へ",
+       "en": "56% to 67%"
+      },
+      {
+       "ja": "42%から37%へ",
+       "en": "42% to 37%"
+      }
+     ]
+    }
+   ],
+   "source": {
+    "ja": "論文の本文をもとに作成。割合は、最初の1回と、初回の授業の全部の問題での比較",
+    "en": "Made for this article from the text. The shares compare the very first message with all problems in the first session"
+   }
+  }
+ ],
+ "paper": {
+  "title": "Generative AI without guardrails can harm learning: Evidence from high school mathematics",
+  "info": [
+   [
+    "著者",
+    "Hamsa Bastani、Osbert Bastani、Alp Sungu、Haosen Ge（ペンシルベニア大学）、Özge Kabakcı（ブダペスト英国国際学校）、Rei Mariman（独立の研究者）"
+   ],
+   [
+    "雑誌",
+    "PNAS（米国科学アカデミー紀要） 122巻26号、e2422633122（査読あり）"
+   ],
+   [
+    "発表",
+    "2025年7月1日号（オンライン公開は2025年6月25日）。同年8月に、著者の1人の所属を直す訂正が出ている（結果に関わるものではない）"
+   ],
+   [
+    "読んだ版",
+    "PubMed Centralにある雑誌の版の全文（補足資料は読んでいない）"
+   ],
+   [
+    "資金",
+    "ウォートン校のAI・分析の取り組み、フィッシュマン・デビッドソン・センター、ウォートン・グローバル・イニシアチブ"
+   ],
+   [
+    "利害関係",
+    "ないと申告"
+   ],
+   [
+    "ライセンス",
+    "CC BY-NC-ND 4.0。論文の図は載せず、図は論文の数字から作った。"
+   ]
+  ],
+  "links": [
+   [
+    "論文（DOI）",
+    "https://doi.org/10.1073/pnas.2422633122"
+   ],
+   [
+    "読んだ全文（PubMed Central）",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/"
+   ],
+   [
+    "ハーバード大学の物理の授業の実験（2025年、全文無料）",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12179260/"
+   ],
+   [
+    "OECDデジタル教育アウトルック2026（日本語版、PDF）",
+    "https://edulab.t.u-tokyo.ac.jp/wp-content/uploads/2026/04/OECD-Digital-Education-Outlook-2026-Japanese.pdf"
+   ]
+  ]
+ }
+}
