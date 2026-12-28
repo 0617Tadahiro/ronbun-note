@@ -143,6 +143,10 @@
   .terms .tlabel{display:block;font-size:12.5px;font-weight:700;color:#5E6B7C;letter-spacing:.08em;margin-bottom:4px}
   .terms p{font-size:16px;line-height:1.75;margin:0 0 .6em}
   .terms b{color:#333}
+  .exbox{background:#F1F6F0;border-left:3px solid #6E9470;padding:10px 14px 6px;margin:-.3em 0 1.4em}
+  .exbox .elabel{display:block;font-size:12.5px;font-weight:700;color:#4B6E4E;letter-spacing:.04em;margin-bottom:4px}
+  .exbox .nttl{display:block;font-weight:700;font-size:16.5px;color:#333;margin-bottom:6px;line-height:1.5}
+  .exbox p{font-size:16.5px;line-height:1.75;margin:0 0 .5em}
   .struct{background:#F3F5F8;border-left:3px solid #2d5a9a;padding:10px 14px 8px;margin:0 0 1.6em;font-size:15.5px;line-height:1.7;color:#333}
   .struct .slabel{display:block;font-size:12.5px;font-weight:700;color:#2d5a9a;letter-spacing:.08em;margin-bottom:4px}
   .struct .sitem{padding:3px 0}
@@ -179,7 +183,7 @@
   .enview .enbody h3{font:700 17px/1.5 Georgia,serif;color:var(--navy);margin:1.6em 0 .4em}
   .enview .enbody h2::before{content:"";position:absolute;left:0;top:0;width:4px;height:100%;background:#757575}
   .enview .enbody p{font:18px/1.85 Georgia,"Times New Roman",serif;color:#222;margin:0 0 1em}
-  .enview .enbody .note p,.enview .enbody .terms p{font-size:16.5px;line-height:1.8}
+  .enview .enbody .note p,.enview .enbody .terms p{font-size:16.5px;line-height:1.8} .enview .enbody .exbox p{font-size:16.5px;line-height:1.7;margin:0 0 .6em}
   .enview .eg.on{background:#fff6e3;border-radius:3px}
   .enview .ej{display:block;font:14px/1.7 "Hiragino Sans","Noto Sans JP",sans-serif;color:#5b6470;margin:4px 0 8px;padding-left:10px;border-left:3px solid #e0c48a;cursor:pointer}
   @media (pointer:coarse){ .enview .enbody{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none} }
@@ -326,6 +330,8 @@ function md(src, art){
     endTerms();
     const nm = ln.match(/^\s*\*\*補足\*\*\s*[：:]\s*(?:〈([^〉]+)〉)?\s*(.*)$/);
     if(nm){ if(inList){html+="</ul>";inList=false;} endNote(); const lg=nm[1]?noteLogo(nm[1]):null; html+='<div class="note"><span class="nlabel">補足</span>'+(lg?'<img class="nlogo" src="'+esc(lg.file)+'" alt="'+esc(lg.name||"")+'" loading="lazy">':'')+(nm[1]?'<span class="nttl">'+inline(nm[1])+'</span>':'')+(nm[2]?"<p>"+inline(nm[2])+"</p>":""); noteCredit=lg?'<span class="ncredit">ロゴ：'+esc(lg.name||"")+'（'+esc(lg.from||"公式サイト")+'）</span>':""; inNote=true; continue; }
+    const xm = ln.match(/^\s*\*\*具体例\*\*\s*[：:]\s*〈([^〉]+)〉\s*(.*)$/);
+    if(xm){ if(inList){html+="</ul>";inList=false;} endNote(); html+='<div class="exbox"><span class="elabel">具体例（この記事で作ったもの）</span><span class="nttl">'+inline(xm[1])+'</span>'+(xm[2]?"<p>"+inline(xm[2])+"</p>":""); inNote=true; continue; }
     if(inNote && (/^\s*$/.test(ln) || /^\s*#{2,3}\s+/.test(ln))) endNote();
     if(inNote){ html+="<p>"+inline(ln.replace(/^[\s　]+/,""))+"</p>"; continue; }
     if(/^\s*##\s+/.test(ln)){ if(inList){html+="</ul>";inList=false;} html+="<h2>"+inline(ln.replace(/^\s*##\s+/,""))+"</h2>"; continue; }
@@ -356,13 +362,15 @@ function enHTML(a){
     endTerms();
     const nm=ln.match(/^\s*\*\*Note\*\*\s*:\s*(?:〈([^〉]+)〉)?\s*(.*)$/);
     if(nm){ endNote(); html+='<div class="note"><span class="nlabel">Note</span>'+(nm[1]?'<span class="nttl">'+inl(nm[1])+'</span>':'')+(nm[2]?"<p>"+sent(nm[2])+"</p>":""); inNote=true; continue; }
+    const xm=ln.match(/^\s*\*\*Example\*\*\s*:\s*〈([^〉]+)〉\s*(.*)$/);
+    if(xm){ endNote(); html+='<div class="exbox"><span class="elabel">Example (made for this article)</span><span class="nttl">'+inl(xm[1])+'</span>'+(xm[2]?"<p>"+sent(xm[2])+"</p>":""); inNote=true; continue; }
     if(/^\s*$/.test(ln)){ endNote(); continue; }
     if(/^\s*###\s+/.test(ln)){ endNote(); html+="<h3>"+inl(ln.replace(/^\s*###\s+/,""))+"</h3>"; continue; }
     if(/^\s*##\s+/.test(ln)){ endNote(); html+="<h2>"+inl(ln.replace(/^\s*##\s+/,""))+"</h2>"; continue; }
     html+="<p>"+sent(ln)+"</p>";
   }
   endNote(); endTerms();
-  const n=String(e.body||"").replace(/\{\{[^}]*\}\}/g,"").replace(/\[\[([^|\]]+)\|[^\]]*\]\]/g,"$1").replace(/^##.*$/mg,"").replace(/\*\*(Term|Note)\*\*:/g,"").split(/\s+/).filter(w=>/[A-Za-z0-9]/.test(w)).length;
+  const n=String(e.body||"").replace(/\{\{[^}]*\}\}/g,"").replace(/\[\[([^|\]]+)\|[^\]]*\]\]/g,"$1").replace(/^##.*$/mg,"").replace(/\*\*(Term|Note|Example)\*\*:/g,"").split(/\s+/).filter(w=>/[A-Za-z0-9]/.test(w)).length;
   return '<h1 class="entitle">'+esc(e.headline||"")+'</h1><div class="enmeta">English'+(e.level?' ・ Level '+esc(String(e.level)):'')+' ・ 約'+n+'語'+(matchMedia('(pointer:coarse)').matches?' ・ 単語をタップで意味'+(J.length?' ・ 文を長押しで訳':''):' ・ 単語をクリックで意味'+(J.length?' ・ 文を右クリックで訳':''))+'</div><div class="enbody">'+html+'</div>';
 }
 function addEnglish(a){
@@ -382,7 +390,7 @@ function addEnglish(a){
      画面の上端がどの区切りの何割まで来ているかを、もう片方の同じ区切りの同じ割合に移す */
   const det=document.getElementById("detail");
   const marks=(view,box)=>{ const b=view.querySelector(box); if(!b) return null;
-    const all=[...b.querySelectorAll("h2,.note,.terms")]; const els=all.filter(x=>!all.some(y=>y!==x&&y.contains(x)));
+    const all=[...b.querySelectorAll("h2,.note,.terms,.exbox")]; const els=all.filter(x=>!all.some(y=>y!==x&&y.contains(x)));
     const y=el=>el.getBoundingClientRect().top-det.getBoundingClientRect().top+det.scrollTop;
     return {start:y(view), end:y(b)+b.offsetHeight, pts:els.map(y)}; };
   const seg=(m,i)=>[i<0?m.start:m.pts[i], i+1<m.pts.length?m.pts[i+1]:m.end];
