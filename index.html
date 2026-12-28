@@ -373,9 +373,10 @@ function addEnglish(a){
   const ja=document.createElement("div"); ja.className="jaview";
   [...dc.childNodes].forEach(n=>{ if(n!==act&&!(n.classList&&n.classList.contains("shared"))) ja.appendChild(n); });
   const first=dc.querySelector(".shared")||act;
-  const en=document.createElement("div"); en.className="enview"; en.hidden=true; en.innerHTML=enHTML(a);
-  const sw=document.createElement("div"); sw.className="langsw"; sw.innerHTML='<span class="seg"><button data-l="ja" class="on">日本語</button><button data-l="en">English</button></span>';
+  const en=document.createElement("div"); en.className="enview"; en.innerHTML=enHTML(a);
+  const sw=document.createElement("div"); sw.className="langsw"; sw.innerHTML='<span class="seg"><button data-l="ja">日本語</button><button data-l="en" class="on">English</button></span>';
   document.querySelector(".dhead").appendChild(sw); dc.insertBefore(ja, first); dc.insertBefore(en, first);
+  ja.hidden=true; wpWrap(en);   /* 記事は英語で開く（2026-12-28から。日本語はボタンで） */
   const closePop=wpClose;
   /* 切り替えても読んでいた場所のまま：見出し・補足・用語の箱は日本語と英語で同じ数・同じ順なので、
      画面の上端がどの区切りの何割まで来ているかを、もう片方の同じ区切りの同じ割合に移す */
