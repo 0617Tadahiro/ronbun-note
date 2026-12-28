@@ -104,6 +104,7 @@ def check_en(a, lv=None):
             p.append("年 %s が日本語の本文に無い（数字を確かめる）" % y)
     p += check_ja(b, jb)
     p += check_pairs(b)
+    p += check_fine(b)
     return p
 
 
@@ -174,6 +175,19 @@ def check_pairs(b):
                 bad.append(m.group(1)[:20])
             prev = i
     return ["英文と {{日本語}} の数字が続けて合わない。組が1つずつずれていないか確かめる: " + " / ".join(bad[:3])] if bad else []
+
+
+def check_fine(b):
+    """{{ }} の1つに日本語を1文だけ入れているか（長押しで1文ずつ訳を見るため。2026-12-28から）。"""
+    js = [m.group(1) for m in JA.finditer(b)]
+    many = [j for j in js if len(re.findall(r"。(?![」』）])", j)) > 1]
+    big = [j for j in js if len(re.findall(r"。(?![」』）])", j)) > 4]
+    p = []
+    if js and len(many) > len(js) * 0.2:
+        p.append("{{ }} に2文以上入っているものが多い（%d個のうち%d個）。日本語1文ごとに分ける: %s" % (len(js), len(many), many[0][:25]))
+    if big:
+        p.append("{{ }} に5文以上入っている: " + big[0][:25])
+    return p
 
 
 def stats(a):
