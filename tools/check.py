@@ -6,6 +6,7 @@ sys.path.insert(0, os.path.join(R, "tools"))
 from en_check import check_en, HEADS
 L = lambda p: json.load(open(os.path.join(R, p), encoding="utf-8"))
 bad = []
+ODD = ["くじで分け", "値打ち", "物差し", "片寄", "ならすと", "向きは同じ", "まん中の値", "効き目", "待たされた感じ"]
 arts, books = L("articles.json")["articles"], L("books.json")["books"]
 ids = [a["id"] for a in arts]
 for k in ("id", "doi"):
@@ -18,6 +19,10 @@ for h in arts:
     a = L("articles/%s.json" % h["id"]); b = a["body"]
     bad += ["%s: %s" % (h["id"], x) for x in check_en(a)]
     bad += ["%s: 一覧と本文で %s が違う" % (h["id"], k) for k in h if h[k] != a.get(k)]
+    # 読んだ人の指摘のくり返しを防ぐ（final_check.md）
+    for j in re.findall(r"\{\{(.+?)\}\}", a["en"]["body"], re.S):
+        if len(re.findall(r"。(?=.)", re.sub(r"「[^「」]*」|『[^』]*』|（[^）]*）", "", re.sub(r"「[^「」]*」|（[^（）]*）", "", j)))) > 0: bad.append(h["id"] + ": 長押しで2文以上出る: " + j[:30])
+    bad += ["%s: 型5で直した言い方「%s」" % (h["id"], w) for w in ODD if w in b or w in h["summary"]]
     if re.findall(r"^## (.+)$", b, re.M) != list(HEADS): bad.append(h["id"] + ": 見出しの並びが決まりと違う")
     n = len(re.sub(r"\s|\*\*", "", re.sub(r"^##+ .*$", "", b, flags=re.M)))
     print(h["id"], "本文%d字" % n)

@@ -34,7 +34,7 @@ def level():
 def plain(t):
     t = JA.sub("", t)
     t = GLOSS.sub(lambda m: m.group(1), t)
-    return re.sub(r"\*\*(Term|Note)\*\*:\s*〈([^〉]*)〉", r"\2.", t).replace("**", "")
+    return re.sub(r"\*\*(Term|Note|Example)\*\*:\s*〈([^〉]*)〉", r"\2.", t).replace("**", "")
 
 
 def words(t):
@@ -65,13 +65,13 @@ def check_en(a, lv=None):
                 p.append("見出し「%s」は「%s」にする（今は「%s」）" % (j, HEADS[j.strip()], x))
     if len(re.findall(r"^### ", jb, re.M)) != len(re.findall(r"^### ", b, re.M)):
         p.append("小見出し（###）の数が日本語と英語で違う")
-    for jk, ek in (("用語", "Term"), ("補足", "Note")):
+    for jk, ek in (("用語", "Term"), ("補足", "Note"), ("具体例", "Example")):
         nj = len(re.findall(r"^\*\*%s\*\*：" % jk, jb, re.M))
         ne = len(re.findall(r"^\*\*%s\*\*: 〈[^〉]+〉 ?\S" % ek, b, re.M))
         if nj != ne:
             p.append("%sの箱が日本語 %d・英語 %d（形は **%s**: 〈題〉本文）" % (jk, nj, ne, ek))
     for l in b.split("\n"):
-        if re.match(r"^\*\*(Term|Note)\*\*", l) and not re.match(r"^\*\*(Term|Note)\*\*: 〈[^〉]+〉 ?\S", l):
+        if re.match(r"^\*\*(Term|Note|Example)\*\*", l) and not re.match(r"^\*\*(Term|Note|Example)\*\*: 〈[^〉]+〉 ?\S", l):
             p.append("箱の形: " + l[:40])
         if re.search(r"[ぁ-んァ-ヶ一-龠]", JA.sub("", GLOSS.sub("", l)).replace("〈", "").replace("〉", "")):
             p.append("英文に日本語が混じっている: " + l[:40])
@@ -119,7 +119,7 @@ def check_ja(b, jb):
     for l in b.split("\n"):
         if not l.strip() or l.startswith("#"):
             continue
-        t = re.sub(r"^\*\*(Term|Note)\*\*: 〈[^〉]*〉", "", l)
+        t = re.sub(r"^\*\*(Term|Note|Example)\*\*: 〈[^〉]*〉", "", l)
         tail = JA.split(t)[-1]
         if words(GLOSS.sub(lambda m: m.group(1), tail)):
             p.append("{{日本語}} が付いていない英文がある: " + tail.strip()[:40])
@@ -132,7 +132,7 @@ def check_ja(b, jb):
                 p.append("{{%s}} が日本語の本文にそのまま無いか、順番が前後している" % m.group(1)[:25])
             else:
                 pos = k + len(j)
-    body = "\n".join(re.sub(r"^\*\*(用語|補足)\*\*：〈[^〉]*〉", "", l) for l in jb.split("\n")
+    body = "\n".join(re.sub(r"^\*\*(用語|補足|具体例)\*\*：〈[^〉]*〉", "", l) for l in jb.split("\n")
                      if l.strip() and not l.startswith("#") and not re.match(r"^\*\*体制\*\*\s*$", l))
     got = sum(len(norm(m.group(1))) for m in JA.finditer(b))
     if got < len(norm(body)) * 0.95:
